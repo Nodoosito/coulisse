@@ -406,3 +406,15 @@ Steps to view always hidden icons:
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "Coulisse icon";
+
+/* Coulisse: macOS « icons, icon changes, suggestions */
+"In macOS's « button" = "In macOS's « button";
+"Your menu bar is full. The icons macOS keeps in its « button are listed below too." = "Your menu bar is full. The icons macOS keeps in its « button are listed below too.";
+"when its icon changes" = "when its icon changes";
+"A change of text or size, such as a timer or a counter. A badge drawn on the icon cannot be seen." = "A change of text or size, such as a timer or a counter. A badge drawn on the icon cannot be seen.";
+"Suggestions" = "Suggestions";
+"From the icons you click in the menu bar. Coulisse keeps only which app and when, on this Mac." = "From the icons you click in the menu bar. Coulisse keeps only which app and when, on this Mac.";
+"Hide %@" = "Hide %@";
+"Not opened for %d days" = "Not opened for %d days";
+"Keep %@ shown" = "Keep %@ shown";
+"Opened %d times this week" = "Opened %d times this week";

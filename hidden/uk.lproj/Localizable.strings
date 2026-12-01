@@ -407,3 +407,15 @@
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "Значок Coulisse";
+
+/* Coulisse: macOS « icons, icon changes, suggestions */
+"In macOS's « button" = "У кнопці « macOS";
+"Your menu bar is full. The icons macOS keeps in its « button are listed below too." = "Смуга меню заповнена. Значки, які macOS тримає у своїй кнопці «, також перелічено нижче.";
+"when its icon changes" = "коли її значок змінюється";
+"A change of text or size, such as a timer or a counter. A badge drawn on the icon cannot be seen." = "Зміна тексту чи розміру, як-от таймер або лічильник. Наліпку, намальовану на значку, побачити неможливо.";
+"Suggestions" = "Пропозиції";
+"From the icons you click in the menu bar. Coulisse keeps only which app and when, on this Mac." = "За значками, які ви клацаєте на смузі меню. Coulisse зберігає лише програму й час, на цьому Mac.";
+"Hide %@" = "Приховати %@";
+"Not opened for %d days" = "Не відкривали %d дн.";
+"Keep %@ shown" = "Залишити %@ видимою";
+"Opened %d times this week" = "Відкрито %d раз цього тижня";

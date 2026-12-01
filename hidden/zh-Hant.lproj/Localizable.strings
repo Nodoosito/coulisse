@@ -422,3 +422,15 @@
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "Coulisse 圖示";
+
+/* Coulisse: macOS « icons, icon changes, suggestions */
+"In macOS's « button" = "在 macOS 的 « 按鈕中";
+"Your menu bar is full. The icons macOS keeps in its « button are listed below too." = "選單列已滿。macOS 放在 « 按鈕中的圖示也列在下方。";
+"when its icon changes" = "當其圖示變化時";
+"A change of text or size, such as a timer or a counter. A badge drawn on the icon cannot be seen." = "文字或尺寸的變化，例如計時器或計數器。圖示上繪製的標記無法辨識。";
+"Suggestions" = "建議";
+"From the icons you click in the menu bar. Coulisse keeps only which app and when, on this Mac." = "根據你在選單列中點按的圖示。Coulisse 只在這部 Mac 上記錄 App 和時間。";
+"Hide %@" = "隱藏 %@";
+"Not opened for %d days" = "已 %d 天未打開";
+"Keep %@ shown" = "保持 %@ 顯示";
+"Opened %d times this week" = "本週打開了 %d 次";

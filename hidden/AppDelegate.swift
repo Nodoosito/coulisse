@@ -45,7 +45,11 @@ class AppDelegate: NSObject, NSApplicationDelegate{
         guard AppDefaults.allowsHostSideEffects else { return }
         #if HIDDENBAR_NATIVE_VISIBILITY
         // Coulisse: switch icon profiles when displays or power change.
-        if MenuBarEngineFactory.usesNativeEngine() { IconProfileManager.shared.start() }
+        if MenuBarEngineFactory.usesNativeEngine() {
+            IconProfileManager.shared.start()
+            // Coulisse: which icons get clicked, for Settings › Icons › Suggestions.
+            IconUsageTracker.shared.start()
+        }
         #endif
         // Coulisse: the menu bar tint, when turned on.
         MenuBarTintController.shared.start()

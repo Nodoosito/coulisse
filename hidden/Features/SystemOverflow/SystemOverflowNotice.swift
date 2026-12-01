@@ -77,6 +77,8 @@ enum SystemOverflowExpandMatcher {
         if !displays.isEmpty, MenuBarDisplay.containing(accessibilityFrame: frame, in: displays) == nil { return true }
         guard let maxY = primaryScreenMaxY else { return false }
         let cocoa = SystemOverflowMatcher.cocoaFrame(fromAccessibilityFrame: frame, primaryScreenMaxY: maxY)
+        // Coulisse: an item the « lists among its children is in it.
+        if indicators.contains(where: { $0.itemFrames.contains { SystemOverflowMatcher.sameItem($0, cocoa) } }) { return true }
         let centre = CGPoint(x: cocoa.midX, y: cocoa.midY)
         return indicators.contains { button in
             guard let buttonFrame = button.frame else { return false }
@@ -180,6 +182,23 @@ final class SystemOverflowNotice {
                                                                     hasScreen: window.screen != nil,
                                                                     occlusionVisible: window.occlusionState.contains(.visible),
                                                                     indicators: buttons))
+        }
+    }
+
+    /// Coulisse: whether macOS shows its « button, and which of `visible` it keeps
+    /// there (apps Accessibility lists under the button). Main queue.
+    func readVisibleInOverflow(_ visible: Set<String>, inventory: MenuBarInventoryProviding = AccessibilityMenuBarInventory(),
+                               completion: @escaping (Bool, Set<String>) -> Void) {
+        indicator.readButtons { buttons in
+            guard !buttons.isEmpty else { return completion(false, []) }
+            guard !visible.isEmpty, inventory.isAuthorized else { return completion(true, []) }
+            inventory.snapshot { items in
+                let listed = Set(items.compactMap(\.bundleIdentifier))
+                let moved = SystemOverflowExpandMatcher.bundlesInOverflow(
+                    hidden: visible.intersection(listed), running: listed, inventory: items, indicators: buttons,
+                    displays: MenuBarDisplay.current(), primaryScreenMaxY: NSScreen.screens.first?.frame.maxY)
+                completion(true, moved)
+            }
         }
     }
 

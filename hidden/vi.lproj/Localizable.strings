@@ -407,3 +407,15 @@ Các bước xem biểu tượng luôn ẩn:
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "Biểu tượng Coulisse";
+
+/* Coulisse: macOS « icons, icon changes, suggestions */
+"In macOS's « button" = "Trong nút « của macOS";
+"Your menu bar is full. The icons macOS keeps in its « button are listed below too." = "Thanh menu đã đầy. Các biểu tượng macOS giữ trong nút « cũng được liệt kê bên dưới.";
+"when its icon changes" = "khi biểu tượng của nó thay đổi";
+"A change of text or size, such as a timer or a counter. A badge drawn on the icon cannot be seen." = "Thay đổi về chữ hoặc kích thước, như bộ hẹn giờ hay bộ đếm. Huy hiệu vẽ trên biểu tượng thì không thấy được.";
+"Suggestions" = "Gợi ý";
+"From the icons you click in the menu bar. Coulisse keeps only which app and when, on this Mac." = "Dựa trên các biểu tượng bạn nhấp trên thanh menu. Coulisse chỉ lưu ứng dụng và thời gian, trên máy Mac này.";
+"Hide %@" = "Ẩn %@";
+"Not opened for %d days" = "Chưa mở trong %d ngày";
+"Keep %@ shown" = "Giữ %@ hiển thị";
+"Opened %d times this week" = "Đã mở %d lần trong tuần này";

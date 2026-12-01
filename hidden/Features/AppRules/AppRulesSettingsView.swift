@@ -46,7 +46,7 @@ final class AppRulesSettingsView: NSStackView {
     /// Apps that can be in front: the regular apps running now, plus any a rule names.
     static func frontChoices(running: [String], named: [String], excluding own: String?) -> [String] {
         var bundles: [String] = []
-        for bundle in running + named where bundle != own && !bundles.contains(bundle) { bundles.append(bundle) }
+        for bundle in running + named where bundle != own && bundle != AppRule.whenItChanges && !bundles.contains(bundle) { bundles.append(bundle) }
         return bundles
     }
 
@@ -99,9 +99,12 @@ final class AppRulesSettingsView: NSStackView {
         let frontPopup = RulePopUp(frame: .zero, pullsDown: false)
         frontPopup.controlSize = .small
         frontPopup.ruleID = rule.id
-        frontPopup.bundles = [rule.bundle] + fronts.filter { $0 != rule.bundle }
+        // Then (Coulisse) "when its icon changes", then the other apps.
+        frontPopup.bundles = [rule.bundle, AppRule.whenItChanges] + fronts.filter { $0 != rule.bundle }
         frontPopup.addItem(withTitle: "when it is in front".localized)
-        for bundle in frontPopup.bundles.dropFirst() {
+        frontPopup.addItem(withTitle: "when its icon changes".localized)
+        frontPopup.lastItem?.toolTip = "A change of text or size, such as a timer or a counter. A badge drawn on the icon cannot be seen.".localized
+        for bundle in frontPopup.bundles.dropFirst(2) {
             frontPopup.addItem(withTitle: String(format: "when %@ is in front".localized, name(of: bundle)))
         }
         frontPopup.selectItem(at: frontPopup.bundles.firstIndex(of: rule.frontApp) ?? 0)

@@ -407,3 +407,15 @@
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "Ikona Coulissea";
+
+/* Coulisse: macOS « icons, icon changes, suggestions */
+"In macOS's « button" = "U gumbu « sustava macOS";
+"Your menu bar is full. The icons macOS keeps in its « button are listed below too." = "Traka izbornika je puna. Ikone koje macOS drži u gumbu « navedene su i ispod.";
+"when its icon changes" = "kad se njezina ikona promijeni";
+"A change of text or size, such as a timer or a counter. A badge drawn on the icon cannot be seen." = "Promjena teksta ili veličine, poput mjerača vremena ili brojača. Značka nacrtana na ikoni ne može se vidjeti.";
+"Suggestions" = "Prijedlozi";
+"From the icons you click in the menu bar. Coulisse keeps only which app and when, on this Mac." = "Prema ikonama koje kliknete na traci izbornika. Coulisse pamti samo aplikaciju i vrijeme, na ovom Macu.";
+"Hide %@" = "Sakrij %@";
+"Not opened for %d days" = "Nije otvorena %d dana";
+"Keep %@ shown" = "Zadrži %@ vidljivom";
+"Opened %d times this week" = "Otvorena %d puta ovaj tjedan";

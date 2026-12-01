@@ -287,6 +287,13 @@
 		E63B4E695188D7BC621E77C6 /* KeepArrowVisible.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A376D77510D42FA10A4282D /* KeepArrowVisible.swift */; };
 		8E86FD979C5F5039AD776F01 /* KeepArrowVisible.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A376D77510D42FA10A4282D /* KeepArrowVisible.swift */; };
 		F8C88EF9379E9FE5FBD26CB9 /* KeepArrowVisibleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ED07698A33DB8BEDC8BA028 /* KeepArrowVisibleTests.swift */; };
+		477C8D2FE142801DD547D3E6 /* ChangeWatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = AED7946291C70B2A673917BB /* ChangeWatcher.swift */; };
+		684522EFEEBBBF029EB57E15 /* ChangeWatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = AED7946291C70B2A673917BB /* ChangeWatcher.swift */; };
+		21B2EDFE8113D9B371A541B8 /* IconUsage.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6831E5872B905D7E4A27179 /* IconUsage.swift */; };
+		F1370140F728F1B12F8FB4BD /* IconUsage.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6831E5872B905D7E4A27179 /* IconUsage.swift */; };
+		5F5255B5DFB0D2B8AB2138AA /* IconSuggestionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D328364112C5C74E9CFE9F76 /* IconSuggestionsView.swift */; };
+		884CEED66C296B3B095CA315 /* IconSuggestionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D328364112C5C74E9CFE9F76 /* IconSuggestionsView.swift */; };
+		22A65489D571125CB8833985 /* CoulisseInsightTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 533B87F06060FC1249608F9C /* CoulisseInsightTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -485,6 +492,10 @@
 		8A8A8D8318A43FBA2A0106E8 /* SettingsBackupTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsBackupTests.swift; sourceTree = "<group>"; };
 		2A376D77510D42FA10A4282D /* KeepArrowVisible.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeepArrowVisible.swift; sourceTree = "<group>"; };
 		7ED07698A33DB8BEDC8BA028 /* KeepArrowVisibleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeepArrowVisibleTests.swift; sourceTree = "<group>"; };
+		AED7946291C70B2A673917BB /* ChangeWatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChangeWatcher.swift; sourceTree = "<group>"; };
+		F6831E5872B905D7E4A27179 /* IconUsage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IconUsage.swift; sourceTree = "<group>"; };
+		D328364112C5C74E9CFE9F76 /* IconSuggestionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IconSuggestionsView.swift; sourceTree = "<group>"; };
+		533B87F06060FC1249608F9C /* CoulisseInsightTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoulisseInsightTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -560,6 +571,7 @@
 				282635FDE735789EF0ED567A /* BarAppearance */,
 				5606C4A174839D6F1C680105 /* SettingsBackup */,
 				F1225F5B066DFEC0E1377FAA /* KeepArrowVisible */,
+				F4B31468D70503D60FE1F8D2 /* Usage */,
 				B7E40DE0000000000000F006 /* Presentation */,
 			);
 			path = Features;
@@ -653,6 +665,7 @@
 		82028E09AB3D6FF759D8044C /* HiddenTests */ = {
 			isa = PBXGroup;
 			children = (
+				533B87F06060FC1249608F9C /* CoulisseInsightTests.swift */,
 				7ED07698A33DB8BEDC8BA028 /* KeepArrowVisibleTests.swift */,
 				8A8A8D8318A43FBA2A0106E8 /* SettingsBackupTests.swift */,
 				9122826261F0994769B3F28A /* AppRuleTests.swift */,
@@ -924,6 +937,7 @@
 		A0BB68C0B1F5461F38F52853 /* AppRules */ = {
 			isa = PBXGroup;
 			children = (
+				AED7946291C70B2A673917BB /* ChangeWatcher.swift */,
 				1B26222FDA3152A54657CF58 /* AppRulesSettingsView.swift */,
 				0939322BCA5D12B7860B08A4 /* AppRule.swift */,
 			);
@@ -961,6 +975,15 @@
 				2A376D77510D42FA10A4282D /* KeepArrowVisible.swift */,
 			);
 			path = KeepArrowVisible;
+			sourceTree = "<group>";
+		};
+		F4B31468D70503D60FE1F8D2 /* Usage */ = {
+			isa = PBXGroup;
+			children = (
+				D328364112C5C74E9CFE9F76 /* IconSuggestionsView.swift */,
+				F6831E5872B905D7E4A27179 /* IconUsage.swift */,
+			);
+			path = Usage;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -1212,6 +1235,9 @@
 				1AC7507A4828F7C4F978FA75 /* PalettePlacement.swift in Sources */,
 				5E8A16F800637DA48B25A540 /* PaletteContentView.swift in Sources */,
 				FF12D2A950C4CF2C063CE168 /* PaletteController.swift in Sources */,
+				5F5255B5DFB0D2B8AB2138AA /* IconSuggestionsView.swift in Sources */,
+				21B2EDFE8113D9B371A541B8 /* IconUsage.swift in Sources */,
+				477C8D2FE142801DD547D3E6 /* ChangeWatcher.swift in Sources */,
 				E63B4E695188D7BC621E77C6 /* KeepArrowVisible.swift in Sources */,
 				13AD65328FE9E95FC6B69C2A /* SettingsBackup.swift in Sources */,
 				EB4C0F5E0C0179382BDDD6F7 /* MenuBarTintController.swift in Sources */,
@@ -1257,6 +1283,7 @@
 				08CD9158FCFA204A9A30E774 /* ArrivalsControllerTests.swift in Sources */,
 				66DF0349C38E0ED5CAC21540 /* PaletteSettingsTests.swift in Sources */,
 				794F7B411F8E4C7290BCA1DF /* PalettePanelTests.swift in Sources */,
+				22A65489D571125CB8833985 /* CoulisseInsightTests.swift in Sources */,
 				F8C88EF9379E9FE5FBD26CB9 /* KeepArrowVisibleTests.swift in Sources */,
 				265275BD7E8E49D201D29504 /* SettingsBackupTests.swift in Sources */,
 				4DE9B95CFAD2C9139854CA08 /* AppRuleTests.swift in Sources */,
@@ -1343,6 +1370,9 @@
 				53037AF392CAEEBFA8F60B1A /* PalettePlacement.swift in Sources */,
 				A2AD6DBDA644768ED4A8582F /* PaletteContentView.swift in Sources */,
 				10FD5783E1F35450DBAF8F2F /* PaletteController.swift in Sources */,
+				884CEED66C296B3B095CA315 /* IconSuggestionsView.swift in Sources */,
+				F1370140F728F1B12F8FB4BD /* IconUsage.swift in Sources */,
+				684522EFEEBBBF029EB57E15 /* ChangeWatcher.swift in Sources */,
 				8E86FD979C5F5039AD776F01 /* KeepArrowVisible.swift in Sources */,
 				BEE47DE5588DF3C718CF6DAE /* SettingsBackup.swift in Sources */,
 				13CB66861F1F2E297C7A5531 /* MenuBarTintController.swift in Sources */,

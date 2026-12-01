@@ -409,3 +409,15 @@ Utilisez la fonction de section toujours cachée pour garder vos icônes bien ra
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "Icône Coulisse";
+
+/* Coulisse: macOS « icons, icon changes, suggestions */
+"In macOS's « button" = "Dans le « de macOS";
+"Your menu bar is full. The icons macOS keeps in its « button are listed below too." = "Votre barre des menus est pleine. Les icônes que macOS range dans son bouton « sont aussi listées ci-dessous.";
+"when its icon changes" = "quand son icône change";
+"A change of text or size, such as a timer or a counter. A badge drawn on the icon cannot be seen." = "Un changement de texte ou de taille, comme un minuteur ou un compteur. Un badge dessiné sur l’icône ne peut pas être vu.";
+"Suggestions" = "Suggestions";
+"From the icons you click in the menu bar. Coulisse keeps only which app and when, on this Mac." = "D’après les icônes que vous cliquez dans la barre des menus. Coulisse ne retient que l’app et l’heure, sur ce Mac.";
+"Hide %@" = "Masquer %@";
+"Not opened for %d days" = "Pas ouverte depuis %d jours";
+"Keep %@ shown" = "Garder %@ visible";
+"Opened %d times this week" = "Ouverte %d fois cette semaine";

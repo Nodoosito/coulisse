@@ -128,6 +128,7 @@ final class MenuBarAppsSettingsViewController: SettingsPaneController {
         // Coulisse: profiles keep one copy of this list each.
         addFullWidth(IconProfilesSettingsView())
         addFullWidth(AppRulesSettingsView())
+        addFullWidth(IconSuggestionsView())
         #endif
         addNewAppDefaultRow()
         content.orientation = .vertical

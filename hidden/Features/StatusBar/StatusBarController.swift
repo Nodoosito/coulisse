@@ -968,7 +968,13 @@ extension StatusBarController {
         let host = PaletteHost(
             environment: { [weak self] in self?.paletteEnvironment() ?? PaletteEnvironment(accessibilityTrusted: false, engineAvailable: false) },
             arrowFrame: { [weak self] in self?.btnExpandCollapse.button?.window?.frame },
-            open: { bundle, done in session.open(bundle: bundle, completion: done) },
+            open: { bundle, done in
+                session.open(bundle: bundle) { result in
+                    // Coulisse: an icon opened from here is an icon used.
+                    if result == .opened { IconUsageTracker.shared.record(bundle) }
+                    done(result)
+                }
+            },
             move: { section, bundle in PinnedSectionEdits.set(section, for: bundle, in: UserDefaultsPinnedSections()) },
             openAccessibilitySettings: { AccessibilityPermission.openSystemSettings() },
             openMenuBarApps: {
@@ -987,7 +993,13 @@ extension StatusBarController {
         let host = IconWindowHost(
             environment: { [weak self] in self?.paletteEnvironment() ?? PaletteEnvironment(accessibilityTrusted: false, engineAvailable: false) },
             arrowFrame: { [weak self] in self?.btnExpandCollapse.button?.window?.frame },
-            open: { bundle, done in session.open(bundle: bundle, completion: done) },
+            open: { bundle, done in
+                session.open(bundle: bundle) { result in
+                    // Coulisse: an icon opened from here is an icon used.
+                    if result == .opened { IconUsageTracker.shared.record(bundle) }
+                    done(result)
+                }
+            },
             move: { section, bundle in PinnedSectionEdits.set(section, for: bundle, in: UserDefaultsPinnedSections()) },
             expandBar: { [weak self] in
                 guard let self = self, self.isCollapsed else { return }
@@ -999,7 +1011,7 @@ extension StatusBarController {
                 Util.showPrefWindow()
                 PreferencesWindowController.shared.select(.menuBarApps)
             },
-            readSystemOverflow: { SystemOverflowNotice.shared.readOverflowButtonShown(completion: $0) })
+            readSystemOverflow: { SystemOverflowNotice.shared.readVisibleInOverflow($0, completion: $1) })
         let window = IconWindowController(host: host)
         iconWindowStorage = window
         return window
@@ -1253,11 +1265,86 @@ extension StatusBarController {
             // The menu-bar app catalog as JSON in `out`, instead of the state dump.
             debugWriteInventory(to: note.userInfo?["out"] as? String)
             return
+        case "overflow-probe":
+            // Coulisse: what the icon window's « section would list now, as JSON in `out`.
+            let visible = Set(MenuBarItemCatalog.shared.entries.filter { $0.section == .visible && $0.isRunning }.map(\.bundleIdentifier))
+            let out = note.userInfo?["out"] as? String
+            SystemOverflowNotice.shared.readVisibleInOverflow(visible) { shown, bundles in
+                var agent: [String] = []
+                if let app = NSRunningApplication.runningApplications(withBundleIdentifier: "com.apple.MenuBarAgent").first {
+                    func walk(_ element: AXUIElement, _ depth: Int) {
+                        guard depth < 6 else { return }
+                        var children: CFTypeRef?
+                        AXUIElementCopyAttributeValue(element, kAXChildrenAttribute as CFString, &children)
+                        for child in children as? [AXUIElement] ?? [] {
+                            var identifier: CFTypeRef?, role: CFTypeRef?, description: CFTypeRef?
+                            AXUIElementCopyAttributeValue(child, "AXIdentifier" as CFString, &identifier)
+                            AXUIElementCopyAttributeValue(child, kAXRoleAttribute as CFString, &role)
+                            AXUIElementCopyAttributeValue(child, kAXDescriptionAttribute as CFString, &description)
+                            let frame = AccessibilityMenuBarInventory.frame(of: child).map { NSStringFromRect($0) } ?? "-"
+                            agent.append("\(depth) \(role as? String ?? "?") id=\(identifier as? String ?? "") desc=\(description as? String ?? "") \(frame)")
+                            walk(child, depth + 1)
+                        }
+                    }
+                    walk(AXUIElementCreateApplication(app.processIdentifier), 0)
+                }
+                let json: [String: Any] = ["shown": shown, "inOverflow": bundles.sorted(), "visibleAsked": visible.sorted(), "agent": agent,
+                                           "catalog": MenuBarItemCatalog.shared.entries.map { "\($0.bundleIdentifier)=\($0.section.rawValue),\($0.isRunning)" }]
+                if let out, let data = try? JSONSerialization.data(withJSONObject: json, options: .prettyPrinted) {
+                    try? data.write(to: URL(fileURLWithPath: out))
+                }
+            }
+            return
+        case "ax-probe":
+            // Coulisse: what Accessibility reports of every app's status items right
+            // now (hidden ones included, if macOS lists them), as JSON in `out`.
+            Self.debugWriteAXProbe(to: note.userInfo?["out"] as? String)
+            return
         default:
             NSLog("DebugHooks: unknown command \(command)")
         }
         if let out = note.userInfo?["out"] as? String {
             debugWriteState(to: out)
+        }
+    }
+
+    private static func debugWriteAXProbe(to out: String?) {
+        guard let out else { return }
+        func value(_ element: AXUIElement, _ name: String) -> Any? {
+            var ref: CFTypeRef?
+            guard AXUIElementCopyAttributeValue(element, name as CFString, &ref) == .success, let ref else { return nil }
+            if CFGetTypeID(ref) == AXValueGetTypeID() {
+                let axValue = ref as! AXValue
+                var point = CGPoint.zero, size = CGSize.zero
+                if AXValueGetValue(axValue, .cgPoint, &point) { return "\(point)" }
+                if AXValueGetValue(axValue, .cgSize, &size) { return "\(size)" }
+                return "AXValue"
+            }
+            if let text = ref as? String { return text }
+            if let number = ref as? NSNumber { return number }
+            return String(describing: CFGetTypeID(ref))
+        }
+        var apps: [[String: Any]] = []
+        for app in NSWorkspace.shared.runningApplications where !app.isTerminated {
+            let element = AXUIElementCreateApplication(app.processIdentifier)
+            AXUIElementSetMessagingTimeout(element, 0.3)
+            var barRef: CFTypeRef?
+            guard AXUIElementCopyAttributeValue(element, "AXExtrasMenuBar" as CFString, &barRef) == .success, let bar = barRef,
+                  CFGetTypeID(bar) == AXUIElementGetTypeID() else { continue }
+            var childrenRef: CFTypeRef?
+            AXUIElementCopyAttributeValue(bar as! AXUIElement, kAXChildrenAttribute as CFString, &childrenRef)
+            let children = childrenRef as? [AXUIElement] ?? []
+            let items: [[String: Any]] = children.map { child in
+                var item: [String: Any] = [:]
+                for name in ["AXTitle", "AXDescription", "AXHelp", "AXValue", "AXIdentifier", "AXPosition", "AXSize", "AXEnabled", "AXSelected"] {
+                    if let found = value(child, name) { item[name] = found }
+                }
+                return item
+            }
+            apps.append(["bundle": app.bundleIdentifier ?? "?", "items": items])
+        }
+        if let data = try? JSONSerialization.data(withJSONObject: ["apps": apps], options: [.prettyPrinted, .sortedKeys]) {
+            try? data.write(to: URL(fileURLWithPath: out))
         }
     }
 

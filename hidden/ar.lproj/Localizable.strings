@@ -408,3 +408,15 @@
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "أيقونة Coulisse";
+
+/* Coulisse: macOS « icons, icon changes, suggestions */
+"In macOS's « button" = "في زر « الخاص بـ macOS";
+"Your menu bar is full. The icons macOS keeps in its « button are listed below too." = "شريط القوائم ممتلئ. الأيقونات التي يحتفظ بها macOS في زر « مدرجة أدناه أيضًا.";
+"when its icon changes" = "عندما تتغير أيقونته";
+"A change of text or size, such as a timer or a counter. A badge drawn on the icon cannot be seen." = "تغيّر في النص أو الحجم، مثل مؤقت أو عدّاد. لا يمكن رؤية شارة مرسومة على الأيقونة.";
+"Suggestions" = "اقتراحات";
+"From the icons you click in the menu bar. Coulisse keeps only which app and when, on this Mac." = "بحسب الأيقونات التي تنقر عليها في شريط القوائم. يحتفظ Coulisse بالتطبيق والوقت فقط، على هذا الـ Mac.";
+"Hide %@" = "إخفاء %@";
+"Not opened for %d days" = "لم يُفتح منذ %d أيام";
+"Keep %@ shown" = "إبقاء %@ ظاهرًا";
+"Opened %d times this week" = "فُتح %d مرات هذا الأسبوع";

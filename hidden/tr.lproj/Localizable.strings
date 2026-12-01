@@ -408,3 +408,15 @@ Her zaman gizli simgeleri görüntüleme adımları:
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "Coulisse simgesi";
+
+/* Coulisse: macOS « icons, icon changes, suggestions */
+"In macOS's « button" = "macOS’un « düğmesinde";
+"Your menu bar is full. The icons macOS keeps in its « button are listed below too." = "Menü çubuğunuz dolu. macOS’un « düğmesinde tuttuğu simgeler de aşağıda listelenir.";
+"when its icon changes" = "simgesi değiştiğinde";
+"A change of text or size, such as a timer or a counter. A badge drawn on the icon cannot be seen." = "Zamanlayıcı veya sayaç gibi bir metin ya da boyut değişikliği. Simgeye çizilen bir rozet görülemez.";
+"Suggestions" = "Öneriler";
+"From the icons you click in the menu bar. Coulisse keeps only which app and when, on this Mac." = "Menü çubuğunda tıkladığınız simgelere göre. Coulisse yalnızca uygulamayı ve zamanı bu Mac’te saklar.";
+"Hide %@" = "%@ gizle";
+"Not opened for %d days" = "%d gündür açılmadı";
+"Keep %@ shown" = "%@ görünür kalsın";
+"Opened %d times this week" = "Bu hafta %d kez açıldı";

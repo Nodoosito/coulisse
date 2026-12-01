@@ -67,6 +67,17 @@ enum IconWindowModel {
     }
 
     /// How many columns the grid uses: as many as the longest section needs, up to the maximum.
+    /// Coulisse: shown apps macOS keeps in its « button, filtered by the query like
+    /// the hidden ones. They open the same way.
+    static func overflowTiles(candidates: [PaletteCandidate], inOverflow: Set<String>, query: String) -> [IconWindowTile] {
+        let shown = candidates.filter { $0.section == .visible && $0.isRunning && inOverflow.contains($0.bundleIdentifier) }
+        let typed = query.trimmingCharacters(in: .whitespacesAndNewlines)
+        let ordered = typed.isEmpty
+            ? shown.sorted { $0.name.localizedStandardCompare($1.name) == .orderedAscending }
+            : PaletteRanking.rank(query: typed, in: shown).map(\.candidate)
+        return ordered.map { IconWindowTile(bundleIdentifier: $0.bundleIdentifier, name: $0.name, section: .visible) }
+    }
+
     /// The selection after an arrow key: it stops at the first and last tile.
     static func moveSelection(_ index: Int, by step: Int, count: Int) -> Int {
         guard count > 0 else { return 0 }

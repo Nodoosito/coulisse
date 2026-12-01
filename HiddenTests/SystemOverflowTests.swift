@@ -299,3 +299,26 @@ final class SystemOverflowTests: XCTestCase {
 }
 
 #endif
+
+/// Coulisse: macOS 27.0 has no identifier on «: it is found by its shape, and the
+/// items it holds by its children's frames.
+final class SystemOverflowShapeTests: XCTestCase {
+    func test_unnamedNarrowTallButtonIsTheOverflowButton() {
+        XCTAssertTrue(SystemOverflowMatcher.looksLikeOverflowButton(role: "AXButton", frame: CGRect(x: 900.5, y: 1, width: 17.5, height: 30)))
+        XCTAssertFalse(SystemOverflowMatcher.looksLikeOverflowButton(role: "AXButton", frame: CGRect(x: 880, y: 4.5, width: 37.5, height: 24)),
+                       "a status item is 24 pt tall")
+        XCTAssertFalse(SystemOverflowMatcher.looksLikeOverflowButton(role: "AXMenuBarItem", frame: CGRect(x: 900, y: 1, width: 17, height: 30)))
+        XCTAssertFalse(SystemOverflowMatcher.looksLikeOverflowButton(role: "AXButton", frame: CGRect(x: 18, y: 51, width: 16, height: 16)),
+                       "a window's button is below the menu bar")
+    }
+
+    func test_anItemListedUnderTheButtonIsInIt() {
+        let held = CGRect(x: 880, y: 953.5, width: 37.5, height: 24)
+        let button = SystemOverflowButton(state: .closed, frame: CGRect(x: 900.5, y: 951, width: 17.5, height: 30), itemFrames: [held])
+        XCTAssertTrue(SystemOverflowMatcher.isItemInSystemOverflow(windowFrame: held.offsetBy(dx: 1, dy: 0), hasScreen: true,
+                                                                   occlusionVisible: true, indicators: [button]),
+                      "listed under «, even when macOS calls it visible")
+        XCTAssertFalse(SystemOverflowMatcher.isItemInSystemOverflow(windowFrame: CGRect(x: 1226, y: 953.5, width: 28, height: 24), hasScreen: true,
+                                                                    occlusionVisible: true, indicators: [button]))
+    }
+}

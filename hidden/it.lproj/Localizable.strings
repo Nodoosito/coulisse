@@ -409,3 +409,15 @@ Passi per mostrare le icone sempre nascoste:
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "Icona di Coulisse";
+
+/* Coulisse: macOS « icons, icon changes, suggestions */
+"In macOS's « button" = "Nel pulsante « di macOS";
+"Your menu bar is full. The icons macOS keeps in its « button are listed below too." = "La barra dei menu è piena. Le icone che macOS tiene nel pulsante « sono elencate anche qui sotto.";
+"when its icon changes" = "quando la sua icona cambia";
+"A change of text or size, such as a timer or a counter. A badge drawn on the icon cannot be seen." = "Un cambio di testo o di dimensione, come un timer o un contatore. Un badge disegnato sull’icona non si può vedere.";
+"Suggestions" = "Suggerimenti";
+"From the icons you click in the menu bar. Coulisse keeps only which app and when, on this Mac." = "In base alle icone che clicchi nella barra dei menu. Coulisse conserva solo l’app e l’ora, su questo Mac.";
+"Hide %@" = "Nascondi %@";
+"Not opened for %d days" = "Non aperta da %d giorni";
+"Keep %@ shown" = "Mantieni visibile %@";
+"Opened %d times this week" = "Aperta %d volte questa settimana";

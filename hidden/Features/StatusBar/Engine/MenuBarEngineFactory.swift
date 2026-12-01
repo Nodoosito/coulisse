@@ -37,10 +37,14 @@ enum MenuBarEngineFactory {
                                                 pausesHidingForUnkeepableItems: { Preferences.pauseHidingForUnkeepableItems },
                                                 expandsWhenCaptureStarts: { Preferences.showWholeBarWhenCaptureStarts },
                                                 sensitiveApps: { Preferences.presentationSensitiveApps },
-                                                ruleShownApps: { AppRuleManager.shared.shownNow },
+                                                ruleShownApps: { AppRuleManager.shared.shownNow.union(ChangeWatcher.shared.shownNow) },
                                                 arrowIsOnScreen: { [weak items] in
                                                     guard let window = items?.toggleItem.button?.window else { return true }
-                                                    return window.screen != nil && window.occlusionState.contains(.visible)
+                                                    guard window.screen != nil, window.occlusionState.contains(.visible) else { return false }
+                                                    // macOS 27.0 can report an item in « as visible: ask the « itself.
+                                                    let buttons = SystemOverflowIndicator().buttons
+                                                    return !SystemOverflowMatcher.isItemInSystemOverflow(
+                                                        windowFrame: window.frame, hasScreen: true, occlusionVisible: true, indicators: buttons)
                                                 },
                                                 sectionMemory: UserDefaultsSectionMemory(),
                                                 workspaceNotifications: NSWorkspace.shared.notificationCenter,
@@ -51,6 +55,8 @@ enum MenuBarEngineFactory {
             // Coulisse: per-app rules re-apply the hold when the front app changes.
             AppRuleManager.shared.onChange = { [weak engine] in engine?.appRulesDidChange() }
             AppRuleManager.shared.start()
+            ChangeWatcher.shared.onChange = { [weak engine] in engine?.appRulesDidChange() }
+            ChangeWatcher.shared.start()
             let catalog = MenuBarItemCatalog.shared
             engine.onUnrestrictedRead = { layout, inventory in
                 ArrivalsController.shared.noteInventory(inventory)

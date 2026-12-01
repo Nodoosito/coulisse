@@ -26,12 +26,21 @@ protocol SystemOverflowNode {
     /// Accessibility frame: top-left origin, global.
     var frame: CGRect? { get }
     var children: [SystemOverflowNode] { get }
+    /// Coulisse: the Accessibility role ("AXButton"), nil when unknown.
+    var role: String? { get }
+}
+
+extension SystemOverflowNode {
+    var role: String? { nil }
 }
 
 /// One « button, with its frame already in Cocoa (bottom-left origin) coordinates.
 struct SystemOverflowButton: Equatable {
     let state: SystemOverflowState
     let frame: CGRect?
+    /// Coulisse: the items macOS keeps in this «, as the button's own children
+    /// report them (Cocoa frames). Empty when unknown.
+    var itemFrames: [CGRect] = []
 }
 
 enum SystemOverflowMatcher {
@@ -50,10 +59,29 @@ enum SystemOverflowMatcher {
         }
     }
 
+    /// Coulisse: macOS 27.0 has no identifier on «. It is then the narrow button
+    /// as tall as the menu bar, a size no status item has (they are 24 pt tall).
+    static func looksLikeOverflowButton(role: String?, frame: CGRect?) -> Bool {
+        guard role == "AXButton", let frame else { return false }
+        return frame.width <= 26 && frame.height >= 26 && frame.minY <= 6
+    }
+
+    static func state(of node: SystemOverflowNode) -> SystemOverflowState {
+        let named = state(forIdentifier: node.identifier)
+        if named != .absent { return named }
+        return node.identifier?.isEmpty == false ? .absent
+            : (looksLikeOverflowButton(role: node.role, frame: node.frame) ? .closed : .absent)
+    }
+
+    /// Two frames of the same item: same width, nearly the same place.
+    static func sameItem(_ a: CGRect, _ b: CGRect) -> Bool {
+        abs(a.width - b.width) <= 2 && abs(a.minX - b.minX) <= 3 && abs(a.midY - b.midY) <= 6
+    }
+
     // MenuBarAgent draws one « per display, and a narrow display overflows while
     // the main bar fits, so the first match is not necessarily the right one.
     static func findAll(in root: SystemOverflowNode, depth: Int = 0) -> [(node: SystemOverflowNode, state: SystemOverflowState)] {
-        let state = state(forIdentifier: root.identifier)
+        let state = state(of: root)
         if state != .absent { return [(root, state)] }
         guard depth < maxDepth else { return [] }
         return root.children.flatMap { findAll(in: $0, depth: depth + 1) }
@@ -89,6 +117,8 @@ enum SystemOverflowMatcher {
                                        indicators: [SystemOverflowButton]) -> Bool {
         guard !indicators.isEmpty else { return false }
         if !hasScreen && abs(windowFrame.minX) < 1 && abs(windowFrame.minY + 30) < 1 { return true }
+        // Coulisse: an item the « lists among its children is in it, whatever the occlusion says.
+        if indicators.contains(where: { $0.itemFrames.contains { sameItem($0, windowFrame) } }) { return true }
         guard !occlusionVisible else { return false }
         return indicators.contains { button in
             guard let frame = button.frame else { return false }
@@ -119,7 +149,12 @@ final class SystemOverflowIndicator {
             let frame = found.node.frame.flatMap { axFrame in
                 maxY.map { SystemOverflowMatcher.cocoaFrame(fromAccessibilityFrame: axFrame, primaryScreenMaxY: $0) }
             }
-            return SystemOverflowButton(state: found.state, frame: frame)
+            let items: [CGRect] = maxY.map { top in
+                found.node.children.compactMap { child in
+                    child.frame.map { SystemOverflowMatcher.cocoaFrame(fromAccessibilityFrame: $0, primaryScreenMaxY: top) }
+                }
+            } ?? []
+            return SystemOverflowButton(state: found.state, frame: frame, itemFrames: items)
         }
     }
 
@@ -161,6 +196,12 @@ private struct AccessibilityNode: SystemOverflowNode {
     }
 
     var frame: CGRect? { AccessibilityMenuBarInventory.frame(of: element) }
+
+    var role: String? {
+        var value: CFTypeRef?
+        guard AXUIElementCopyAttributeValue(element, kAXRoleAttribute as CFString, &value) == .success else { return nil }
+        return value as? String
+    }
 
     var children: [SystemOverflowNode] {
         var value: CFTypeRef?

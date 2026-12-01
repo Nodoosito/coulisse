@@ -407,3 +407,15 @@ Jak wyświetlić ikony „Zawsze ukryte”:
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "Ikona Coulisse";
+
+/* Coulisse: macOS « icons, icon changes, suggestions */
+"In macOS's « button" = "W przycisku « systemu macOS";
+"Your menu bar is full. The icons macOS keeps in its « button are listed below too." = "Pasek menu jest pełny. Ikony, które macOS trzyma w przycisku «, są też wymienione poniżej.";
+"when its icon changes" = "gdy jej ikona się zmienia";
+"A change of text or size, such as a timer or a counter. A badge drawn on the icon cannot be seen." = "Zmiana tekstu lub rozmiaru, np. minutnik lub licznik. Plakietki narysowanej na ikonie nie da się zobaczyć.";
+"Suggestions" = "Sugestie";
+"From the icons you click in the menu bar. Coulisse keeps only which app and when, on this Mac." = "Na podstawie ikon klikanych na pasku menu. Coulisse zapisuje tylko aplikację i czas, na tym Macu.";
+"Hide %@" = "Ukryj %@";
+"Not opened for %d days" = "Nieotwierana od %d dni";
+"Keep %@ shown" = "Zostaw %@ widoczną";
+"Opened %d times this week" = "Otwarta %d razy w tym tygodniu";

@@ -407,3 +407,15 @@ Zum Anzeigen der permanent ausgeblendeten Symbole:
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "Coulisse-Symbol";
+
+/* Coulisse: macOS « icons, icon changes, suggestions */
+"In macOS's « button" = "In der «-Taste von macOS";
+"Your menu bar is full. The icons macOS keeps in its « button are listed below too." = "Deine Menüleiste ist voll. Die Symbole, die macOS in seiner «-Taste aufbewahrt, stehen unten ebenfalls.";
+"when its icon changes" = "wenn sich das Symbol ändert";
+"A change of text or size, such as a timer or a counter. A badge drawn on the icon cannot be seen." = "Eine Änderung von Text oder Größe, etwa ein Timer oder Zähler. Ein auf das Symbol gezeichnetes Abzeichen ist nicht erkennbar.";
+"Suggestions" = "Vorschläge";
+"From the icons you click in the menu bar. Coulisse keeps only which app and when, on this Mac." = "Anhand der Symbole, die du in der Menüleiste anklickst. Coulisse speichert nur App und Zeitpunkt, auf diesem Mac.";
+"Hide %@" = "%@ ausblenden";
+"Not opened for %d days" = "Seit %d Tagen nicht geöffnet";
+"Keep %@ shown" = "%@ sichtbar lassen";
+"Opened %d times this week" = "Diese Woche %d-mal geöffnet";
