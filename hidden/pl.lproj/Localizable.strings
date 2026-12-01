@@ -27,10 +27,10 @@ Jak włączyć tę funkcję:
 Jak wyświetlić zawsze ukryte ikony:
 1. Ponownie kliknij ikonę „<” z wciśniętym klawiszem ⌥ Option, aby wyświetlić ukryte ikony. Powtórz tę czynność, aby ponownie je ukryć. Gotowe 😉!
 ";
-"Show all icons while macOS would also hide one right of the arrow" = "Pokaż wszystkie ikony, gdy macOS ukryłby też ikonę po prawej stronie strzałki";
+"Show all icons while macOS would also hide one right of the arrow" = "Pokaż wszystkie ikony, gdy macOS ukryłby też ikonę po prawej stronie ikony Coulisse";
 "Check for Updates..." = "Sprawdź aktualizacje...";
 "Automatically check for updates" = "Automatycznie sprawdzaj aktualizacje";
-"Arrow style" = "Styl strzałki";
+"Arrow style" = "Styl ikony Coulisse";
 "Arrow" = "Strzałka";
 "Chevron" = "Szewron";
 "Dot" = "Kropka";
@@ -43,7 +43,7 @@ Jak wyświetlić zawsze ukryte ikony:
 Użyj funkcji „Zawsze ukryte”, aby uporządkować ikony. Oto jak ją skonfigurować.
 Jak ją włączyć:
 1. Włącz „|” funkcji „Zawsze ukryte” (półprzezroczysty kolorowy pasek).
-2. Przytrzymaj ⌘ i przeciągnij go na lewo od strzałki, a następnie przenieś ikony, które mają zniknąć, na lewo od tego paska.
+2. Przytrzymaj ⌘ i przeciągnij go na lewo od ikony Coulisse, a następnie przenieś ikony, które mają zniknąć, na lewo od tego paska.
 3. Na koniec przytrzymaj ⌥ Option i kliknij ikonę zwijania „<”, aby ikony zniknęły.
 Jak wyświetlić ikony „Zawsze ukryte”:
 1. Ponownie kliknij ikonę „<” z przytrzymanym Option, aby je zobaczyć; powtórz tę czynność, aby ponownie włączyć funkcję. Miłego korzystania 😉!
@@ -56,8 +56,8 @@ Jak wyświetlić ikony „Zawsze ukryte”:
 "Advanced" = "Zaawansowane";
 "About" = "O aplikacji";
 "Coulisse is working" = "Coulisse działa";
-"Click the arrow in the menu bar, or press %@, to show hidden icons." = "Kliknij strzałkę na pasku menu lub naciśnij %@, aby pokazać ukryte ikony.";
-"Click the arrow in the menu bar to show hidden icons." = "Kliknij strzałkę na pasku menu, aby pokazać ukryte ikony.";
+"Click the arrow in the menu bar, or press %@, to show hidden icons." = "Kliknij ikonę Coulisse na pasku menu lub naciśnij %@, aby pokazać ukryte ikony.";
+"Click the arrow in the menu bar to show hidden icons." = "Kliknij ikonę Coulisse na pasku menu, aby pokazać ukryte ikony.";
 "Coulisse needs Accessibility access" = "Coulisse potrzebuje dostępu do funkcji Dostępność";
 "macOS 27 lets Coulisse hide icons only with this permission. Nothing is hidden until you turn it on." = "macOS 27 pozwala Coulisse ukrywać ikony tylko z tym uprawnieniem. Dopóki go nie włączysz, nic nie jest ukrywane.";
 "Open System Settings" = "Otwórz Ustawienia systemowe";
@@ -72,9 +72,9 @@ Jak wyświetlić ikony „Zawsze ukryte”:
 "Hidden" = "Ukryte";
 "Separator" = "Separator";
 "Always shown" = "Zawsze widoczne";
-"Hold ⌘ and drag an icon left of the arrow to hide it." = "Przytrzymaj ⌘ i przeciągnij ikonę na lewo od strzałki, aby ją ukryć.";
+"Hold ⌘ and drag an icon left of the arrow to hide it." = "Przytrzymaj ⌘ i przeciągnij ikonę na lewo od ikony Coulisse, aby ją ukryć.";
 "Hold ⌘ and drag an icon left of the | separator to hide it." = "Przytrzymaj ⌘ i przeciągnij ikonę na lewo od separatora |, aby ją ukryć.";
-"Option-click the arrow to see always-hidden icons." = "Kliknij strzałkę z przytrzymanym Option, aby zobaczyć ikony zawsze ukryte.";
+"Option-click the arrow to see always-hidden icons." = "Kliknij ikonę Coulisse z przytrzymanym Option, aby zobaczyć ikony zawsze ukryte.";
 "Open Coulisse at login" = "Otwieraj Coulisse po zalogowaniu";
 "Could not update the login item" = "Nie udało się zaktualizować elementu otwieranego podczas logowania";
 "Check System Settings > General > Login Items and make sure Coulisse is allowed." = "Sprawdź Ustawienia systemowe > Ogólne > Rzeczy otwierane podczas logowania i upewnij się, że Coulisse jest dozwolony.";
@@ -83,7 +83,7 @@ Jak wyświetlić ikony „Zawsze ukryte”:
 "After %d seconds" = "Po %d s";
 "After 1 minute" = "Po 1 minucie";
 "Always-hidden section" = "Sekcja „Zawsze ukryte”";
-"A second group, left of the hidden icons, that stays hidden when you click the arrow." = "Druga grupa, na lewo od ukrytych ikon, która pozostaje ukryta po kliknięciu strzałki.";
+"A second group, left of the hidden icons, that stays hidden when you click the arrow." = "Druga grupa, na lewo od ukrytych ikon, która pozostaje ukryta po kliknięciu ikony Coulisse.";
 "Keyboard shortcut" = "Skrót klawiszowy";
 "Type a Shortcut…" = "Wpisz skrót…";
 "Clear" = "Wyczyść";
@@ -100,21 +100,21 @@ Jak wyświetlić ikony „Zawsze ukryte”:
 "Allowed" = "Dozwolone";
 "Off" = "Wyłączone";
 "Show all icons when the microphone or camera turns on" = "Pokaż wszystkie ikony po włączeniu mikrofonu lub kamery";
-"So you see which app is using it. Click the arrow to hide again." = "Dzięki temu zobaczysz, która aplikacja z niego korzysta. Kliknij strzałkę, aby znowu ukryć.";
-"Fade the arrow when icons are hidden" = "Wygaszaj strzałkę, gdy ikony są ukryte";
-"The arrow turns almost invisible until you need it. It is still there to click." = "Strzałka staje się prawie niewidoczna, dopóki jej nie potrzebujesz. Nadal można ją kliknąć.";
-"Each preview shows the arrow with icons hidden, then shown." = "Każdy podgląd pokazuje strzałkę z ukrytymi, a potem z widocznymi ikonami.";
+"So you see which app is using it. Click the arrow to hide again." = "Dzięki temu zobaczysz, która aplikacja z niego korzysta. Kliknij ikonę Coulisse, aby znowu ukryć.";
+"Fade the arrow when icons are hidden" = "Wygaszaj ikonę Coulisse, gdy ikony są ukryte";
+"The arrow turns almost invisible until you need it. It is still there to click." = "Ikona Coulisse staje się prawie niewidoczna, dopóki jej nie potrzebujesz. Nadal można ją kliknąć.";
+"Each preview shows the arrow with icons hidden, then shown." = "Każdy podgląd pokazuje ikonę Coulisse z ukrytymi, a potem z widocznymi ikonami.";
 "Show this window when Coulisse opens" = "Pokazuj to okno po uruchomieniu Coulisse";
 "Make room for icons while they are shown" = "Zrób miejsce na ikony, gdy są widoczne";
 "Hides the menus of the app you are using while hidden icons are shown, so more icons fit." = "Ukrywa menu używanej aplikacji, gdy ukryte ikony są widoczne, aby zmieściło się ich więcej.";
 "Reach icons behind the camera notch" = "Dostęp do ikon za wycięciem kamery";
-"Right-click the arrow to list icons the notch covers." = "Kliknij strzałkę prawym przyciskiem, aby wyświetlić listę ikon zasłoniętych przez wycięcie.";
+"Right-click the arrow to list icons the notch covers." = "Kliknij ikonę Coulisse prawym przyciskiem, aby wyświetlić listę ikon zasłoniętych przez wycięcie.";
 "Pause hiding while macOS shows Now Playing, Focus and similar items" = "Wstrzymaj ukrywanie, gdy macOS pokazuje „Odtwarzane”, Tryb skupienia i podobne elementy";
 "macOS 27 hides these items whenever an app hides icons. While one shows, Coulisse hides nothing." = "macOS 27 ukrywa te elementy za każdym razem, gdy aplikacja ukrywa ikony. Gdy któryś jest widoczny, Coulisse niczego nie ukrywa.";
 "Seen on this Mac: %@." = "Wykryto na tym Macu: %@.";
 "Hiding method" = "Metoda ukrywania";
 "macOS 27 visibility" = "Widoczność w macOS 27";
-"The arrow is the edge. Picked for your macOS version." = "Krawędzią jest strzałka. Wybrano dla twojej wersji macOS.";
+"The arrow is the edge. Picked for your macOS version." = "Krawędzią jest ikona Coulisse. Wybrano dla twojej wersji macOS.";
 "The | separator is the edge. Picked for your macOS version." = "Krawędzią jest separator |. Wybrano dla twojej wersji macOS.";
 "Version" = "Wersja";
 "Direct download" = "Pobranie bezpośrednie";
@@ -139,7 +139,7 @@ Jak wyświetlić ikony „Zawsze ukryte”:
 "Turn On" = "Włącz";
 "Pinned sections is off" = "Przypięte sekcje są wyłączone";
 "Icons follow where macOS puts them. Turn on Pinned sections (beta) in Advanced to choose a section for each app." = "Ikony trafiają tam, gdzie umieszcza je macOS. Włącz Przypięte sekcje (beta) w Zaawansowanych, aby wybrać sekcję dla każdej aplikacji.";
-"Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar)." = "Każda aplikacja pozostaje w wybranej sekcji, także po ponownym uruchomieniu. Przeciągnięcie ikony przez strzałkę z przytrzymanym ⌘ również ją przenosi. Opcja Ignoruj przeciągnięcia utrzymuje aplikację w jej sekcji, nawet gdy jej ikona przesuwa się sama (SwiftBar, BitBar).";
+"Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar)." = "Każda aplikacja pozostaje w wybranej sekcji, także po ponownym uruchomieniu. Przeciągnięcie ikony przez ikonę Coulisse z przytrzymanym ⌘ również ją przenosi. Opcja Ignoruj przeciągnięcia utrzymuje aplikację w jej sekcji, nawet gdy jej ikona przesuwa się sama (SwiftBar, BitBar).";
 "No apps yet" = "Brak aplikacji";
 "Apps with a menu bar icon appear here after the bar collapses once." = "Aplikacje z ikoną na pasku menu pojawią się tutaj po jednokrotnym zwinięciu paska.";
 
@@ -165,7 +165,7 @@ Jak wyświetlić ikony „Zawsze ukryte”:
 "Visible" = "Widoczne";
 "Show Everything" = "Pokaż wszystko";
 "Your menu bar is full" = "Twój pasek menu jest pełny";
-"macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow." = "macOS przeniósł strzałkę Coulisse do przycisku «. Kliknij «, aby ją znaleźć, lub użyj skrótu Coulisse. Aby strzałka pozostała na widoku, przenieś część ikon na lewo od strzałki.";
+"macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow." = "macOS przeniósł ikonę Coulisse do przycisku «. Kliknij «, aby ją znaleźć, lub użyj skrótu Coulisse. Aby ikona Coulisse pozostała na widoku, przenieś część ikon na lewo od ikony Coulisse.";
 "Some icons are in the « button" = "Niektóre ikony są w przycisku «";
 "Some icons do not fit in the menu bar, so macOS moved them into its own « button. Click « to see them. To make room, move icons you rarely use to the always-hidden section." = "Niektóre ikony nie mieszczą się na pasku menu, więc macOS przeniósł je do własnego przycisku «. Kliknij «, aby je zobaczyć. Aby zrobić miejsce, przenieś rzadko używane ikony do sekcji „Zawsze ukryte”.";
 "Also used by %@" = "Używane także przez %@";
@@ -174,7 +174,7 @@ Jak wyświetlić ikony „Zawsze ukryte”:
 "Show It" = "Pokaż";
 "Hide It" = "Ukryj";
 "When an app adds a new icon" = "Gdy aplikacja dodaje nową ikonę";
-"Ask puts a dot on the arrow and keeps the icon shown until you choose." = "Opcja Zapytaj dodaje kropkę do strzałki i pozostawia ikonę widoczną, dopóki nie wybierzesz.";
+"Ask puts a dot on the arrow and keeps the icon shown until you choose." = "Opcja Zapytaj dodaje kropkę do ikony Coulisse i pozostawia ikonę widoczną, dopóki nie wybierzesz.";
 "NEW" = "NOWE";
 "Not chosen yet" = "Jeszcze nie wybrano";
 "Not chosen yet. Not running now." = "Jeszcze nie wybrano. Teraz nie działa.";
@@ -199,7 +199,7 @@ Jak wyświetlić ikony „Zawsze ukryte”:
 "Show leaves a new icon where macOS puts it. Nothing is asked." = "Opcja Pokaż zostawia nową ikonę tam, gdzie umieszcza ją macOS. Nic nie jest pytane.";
 "Hide moves a new icon to Hidden at once. Nothing is asked." = "Opcja Ukryj od razu przenosi nową ikonę do sekcji Ukryte. Nic nie jest pytane.";
 "Find a hidden icon" = "Znajdź ukrytą ikonę";
-"Opens a search under the arrow. Type a few letters, then press Return to open that app's menu." = "Otwiera wyszukiwanie pod strzałką. Wpisz kilka liter, a potem naciśnij Return, aby otworzyć menu tej aplikacji.";
+"Opens a search under the arrow. Type a few letters, then press Return to open that app's menu." = "Otwiera wyszukiwanie pod ikoną Coulisse. Wpisz kilka liter, a potem naciśnij Return, aby otworzyć menu tej aplikacji.";
 "Find a Hidden Icon..." = "Znajdź ukrytą ikonę...";
 "Open" = "Otwórz";
 "Opening…" = "Otwieranie…";
@@ -212,14 +212,14 @@ Jak wyświetlić ikony „Zawsze ukryte”:
 "Only hidden icons are listed. Shown icons are already one click away." = "Wyświetlane są tylko ukryte ikony. Widoczne ikony są już w zasięgu jednego kliknięcia.";
 "No hidden icon matches \"%@\"" = "Brak ukrytej ikony pasującej do \"%@\"";
 "Nothing is hidden right now" = "Nic nie jest teraz ukryte";
-"Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings." = "Przytrzymaj ⌘ i przeciągnij ikonę na lewo od strzałki albo wybierz sekcje w Ustawieniach.";
+"Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings." = "Przytrzymaj ⌘ i przeciągnij ikonę na lewo od ikony Coulisse albo wybierz sekcje w Ustawieniach.";
 "Open Menu Bar Apps" = "Otwórz aplikacje z paska menu";
 "It reads which apps are in the menu bar and opens their menus. It never reads what is on your screen." = "Odczytuje, które aplikacje są na pasku menu, i otwiera ich menu. Nigdy nie odczytuje tego, co jest na ekranie.";
 "%@ can't be opened from here" = "Nie można stąd otworzyć: %@";
-"macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything." = "macOS ukrywa Tryb skupienia, Siri i „Odtwarzane”, gdy Coulisse ukrywa ikony. Kliknij strzałkę, aby pokazać wszystko.";
+"macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything." = "macOS ukrywa Tryb skupienia, Siri i „Odtwarzane”, gdy Coulisse ukrywa ikony. Kliknij ikonę Coulisse, aby pokazać wszystko.";
 "Coulisse is not hiding icons right now" = "Coulisse nie ukrywa teraz ikon";
 "Every icon is already in the menu bar, so there is nothing to find. Open Settings to see why." = "Wszystkie ikony są już na pasku menu, więc nie ma czego szukać. Otwórz Ustawienia, aby zobaczyć dlaczego.";
-"Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon." = "Jej ikona nie reaguje na Dostępność. Kliknij strzałkę, aby pokazać wszystko, a potem kliknij jej ikonę.";
+"Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon." = "Jej ikona nie reaguje na Dostępność. Kliknij ikonę Coulisse, aby pokazać wszystko, a potem kliknij jej ikonę.";
 "Presenting" = "Prezentacja";
 "Paused" = "Wstrzymano";
 "Couldn't hide" = "Nie udało się ukryć";
@@ -230,8 +230,8 @@ Jak wyświetlić ikony „Zawsze ukryte”:
 "Started by you. It stays on until you stop it." = "Uruchomiono przez ciebie. Pozostaje włączony, dopóki go nie zatrzymasz.";
 "Hidden now: 1 app" = "Teraz ukryta: 1 aplikacja";
 "Hidden now: %d apps" = "Teraz ukryte aplikacje: %d";
-"1 sensitive app stays hidden even if you click the arrow" = "1 poufna aplikacja pozostaje ukryta, nawet gdy klikniesz strzałkę";
-"%d sensitive apps stay hidden even if you click the arrow" = "Poufne aplikacje (%d) pozostają ukryte, nawet gdy klikniesz strzałkę";
+"1 sensitive app stays hidden even if you click the arrow" = "1 poufna aplikacja pozostaje ukryta, nawet gdy klikniesz ikonę Coulisse";
+"%d sensitive apps stay hidden even if you click the arrow" = "Poufne aplikacje (%d) pozostają ukryte, nawet gdy klikniesz ikonę Coulisse";
 "Stop Presenting" = "Zakończ prezentację";
 "macOS's own items stay." = "Elementy samego macOS pozostają.";
 "Hiding paused: camera or microphone in use" = "Ukrywanie wstrzymane: kamera lub mikrofon w użyciu";
@@ -254,26 +254,26 @@ Jak wyświetlić ikony „Zawsze ukryte”:
 "Turn on automatically" = "Włączaj automatycznie";
 "When a display is mirrored." = "Gdy ekran jest powielany.";
 "Sensitive apps" = "Poufne aplikacje";
-"Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Pozostają ukryte podczas prezentacji, nawet po kliknięciu strzałki, z wyjątkiem czasu, gdy ukrywanie jest wstrzymane z powodu kamery lub mikrofonu.";
+"Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Pozostają ukryte podczas prezentacji, nawet po kliknięciu ikony Coulisse, z wyjątkiem czasu, gdy ukrywanie jest wstrzymane z powodu kamery lub mikrofonu.";
 "Every third-party app icon is hidden. macOS's own items stay." = "Ukryta jest ikona każdej aplikacji innej firmy. Elementy samego macOS pozostają.";
 "Click Presenting to see how many apps are hidden, or to stop." = "Kliknij „Prezentacja”, aby zobaczyć, ile aplikacji jest ukrytych, lub aby zakończyć.";
 "If the camera or microphone turns on, hiding pauses once so macOS can show which app uses it." = "Gdy kamera lub mikrofon zostaną włączone, ukrywanie wstrzymuje się jednorazowo, aby macOS mógł pokazać, która aplikacja z nich korzysta.";
 "Hiding keeps going when the camera or microphone turns on, as set in Settings." = "Ukrywanie trwa nadal po włączeniu kamery lub mikrofonu, zgodnie z ustawieniem w Ustawieniach.";
 "Got it" = "Rozumiem";
 "How it works" = "Jak to działa";
-"Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored." = "Uruchom je skrótem powyżej, menu strzałki pod prawym przyciskiem albo automatycznie, gdy ekran jest powielany.";
+"Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored." = "Uruchom je skrótem powyżej, menu ikony Coulisse pod prawym przyciskiem albo automatycznie, gdy ekran jest powielany.";
 "While it is on, every third-party app icon is hidden. macOS's own items stay. Reveal gestures and the new-app question wait." = "Gdy jest włączony, ukryta jest ikona każdej aplikacji innej firmy. Elementy samego macOS pozostają. Gesty odkrywania i pytanie o nowe aplikacje czekają.";
 "\"Find a hidden icon\" leaves sensitive apps out of its list too." = "\"Znajdź ukrytą ikonę\" pomija na swojej liście także poufne aplikacje.";
 "If \"Show all icons when the microphone or camera turns on\" is on, a camera or microphone that turns on while you present pauses hiding once, so macOS can show which app uses it. Nothing is hidden meanwhile, sensitive apps included. Hiding resumes when you click Hide again or collapse the bar, or when the camera and microphone turn off. A camera or microphone already on when you start does not pause it. With the switch off, hiding never pauses." = "Jeśli włączono \"Pokaż wszystkie ikony po włączeniu mikrofonu lub kamery\", kamera lub mikrofon włączone podczas prezentacji jednorazowo wstrzymują ukrywanie, aby macOS mógł pokazać, która aplikacja z nich korzysta. W tym czasie nic nie jest ukryte, także poufne aplikacje. Ukrywanie wznawia się po kliknięciu „Ukryj ponownie”, po zwinięciu paska lub po wyłączeniu kamery i mikrofonu. Kamera lub mikrofon włączone już przy starcie nie wstrzymują ukrywania. Przy wyłączonym przełączniku ukrywanie nigdy się nie wstrzymuje.";
 "Stop it from the Presenting capsule, the shortcut, or the right-click menu. An automatic start also ends when mirroring stops." = "Zatrzymaj z kapsuły „Prezentacja”, skrótem lub z menu pod prawym przyciskiem. Automatyczny start także kończy się, gdy powielanie ustanie.";
 "Edit..." = "Edytuj...";
 "None" = "Brak";
-"Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Wybierz aplikacje, które pozostają ukryte podczas prezentacji, nawet po kliknięciu strzałki, z wyjątkiem czasu, gdy ukrywanie jest wstrzymane z powodu kamery lub mikrofonu.";
+"Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Wybierz aplikacje, które pozostają ukryte podczas prezentacji, nawet po kliknięciu ikony Coulisse, z wyjątkiem czasu, gdy ukrywanie jest wstrzymane z powodu kamery lub mikrofonu.";
 "Apps with a menu bar icon appear here once Coulisse has seen them." = "Aplikacje z ikoną na pasku menu pojawią się tutaj, gdy Coulisse je zobaczy.";
-"Right-click on the arrow" = "Kliknięcie strzałki prawym przyciskiem";
+"Right-click on the arrow" = "Kliknięcie ikony Coulisse prawym przyciskiem";
 "Show menu" = "Pokaż menu";
 "Show always-hidden icons" = "Pokaż zawsze ukryte ikony";
-"Option-right-click the arrow to open the menu." = "Kliknij strzałkę prawym przyciskiem z przytrzymanym Option, aby otworzyć menu.";
+"Option-right-click the arrow to open the menu." = "Kliknij ikonę Coulisse prawym przyciskiem z przytrzymanym Option, aby otworzyć menu.";
 "Coulisse from the App Store is running. Quit it and switch to this version?" = "Coulisse z App Store jest uruchomiony. Zakończyć go i przełączyć na tę wersję?";
 "Only one Coulisse can run at a time. The App Store version stays installed until you choose otherwise." = "Naraz może działać tylko jeden Coulisse. Wersja z App Store pozostaje zainstalowana, dopóki nie zdecydujesz inaczej.";
 "Coulisse %@ is running. Quit it and switch to this version?" = "Coulisse %@ jest uruchomiony. Zakończyć go i przełączyć na tę wersję?";
@@ -306,21 +306,21 @@ Jak wyświetlić ikony „Zawsze ukryte”:
 "Or install it with Homebrew:" = "Lub zainstaluj przez Homebrew:";
 "Quit this App Store version and move it to the Trash first. Homebrew does not install over it." = "Najpierw zakończ tę wersję z App Store i przenieś ją do kosza. Homebrew nie instaluje się nad nią.";
 "Hiding is paused" = "Ukrywanie jest wstrzymane";
-"macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there." = "macOS ukrywa te ikony niezależnie od tego, na co pozwala Coulisse: %@. Są na prawo od strzałki, więc przełącznik wstrzymywania w Zaawansowanych zachowuje widoczność wszystkiego, dopóki tam są.";
+"macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there." = "macOS ukrywa te ikony niezależnie od tego, na co pozwala Coulisse: %@. Są na prawo od ikony Coulisse, więc przełącznik wstrzymywania w Zaawansowanych zachowuje widoczność wszystkiego, dopóki tam są.";
 "icons with no name" = "ikony bez nazwy";
 "Nothing to hide" = "Nie ma czego ukryć";
-"Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide." = "Wszystkie ikony są na prawo od strzałki, więc nie ma czego ukryć. Przytrzymaj Command i przeciągnij strzałkę na prawo od ikon, które chcesz ukryć.";
+"Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide." = "Wszystkie ikony są na prawo od ikony Coulisse, więc nie ma czego ukryć. Przytrzymaj Command i przeciągnij ikonę Coulisse na prawo od ikon, które chcesz ukryć.";
 
 "Based on Hidden Bar" = "Oparte na Hidden Bar";
 
 /* Coulisse: icon window */
-"Click on the arrow" = "Kliknięcie strzałki";
+"Click on the arrow" = "Kliknięcie ikony Coulisse";
 "Automatic" = "Automatycznie";
 "Open the icon window" = "Otwórz okno ikon";
 "Expand the bar" = "Rozwiń pasek";
 "Opens the icon window when the menu bar has no room for every icon, else expands the bar." = "Otwiera okno ikon, gdy na pasku menu brakuje miejsca na wszystkie ikony, w przeciwnym razie rozwija pasek.";
-"Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar." = "Ukryte ikony otwierają się w małym oknie pod strzałką. Kliknij strzałkę z Shift, aby rozwinąć pasek.";
-"Hidden icons come back in the menu bar. Right-click the arrow for the icon window." = "Ukryte ikony wracają na pasek menu. Kliknij strzałkę prawym przyciskiem, aby otworzyć okno ikon.";
+"Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar." = "Ukryte ikony otwierają się w małym oknie pod ikoną Coulisse. Kliknij ikonę Coulisse z Shift, aby rozwinąć pasek.";
+"Hidden icons come back in the menu bar. Right-click the arrow for the icon window." = "Ukryte ikony wracają na pasek menu. Kliknij ikonę Coulisse prawym przyciskiem, aby otworzyć okno ikon.";
 "Show Icon Window" = "Pokaż okno ikon";
 "Hidden icons" = "Ukryte ikony";
 "Click an icon to open its menu." = "Kliknij ikonę, aby otworzyć jej menu.";
@@ -395,15 +395,15 @@ Jak wyświetlić ikony „Zawsze ukryte”:
 "Curtain" = "Kurtyna";
 "Search hidden icons" = "Szukaj ukrytych ikon";
 "Right-click: section" = "Prawy klik: sekcja";
-"Shift-click the arrow does the same." = "Kliknięcie strzałki z Shift działa tak samo.";
-"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Pasek menu jest pełny: macOS umieszcza część ikon we własnym przycisku « obok strzałki Coulisse.";
+"Shift-click the arrow does the same." = "Kliknięcie ikony Coulisse z Shift działa tak samo.";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Pasek menu jest pełny: macOS umieszcza część ikon we własnym przycisku « obok ikony Coulisse.";
 "Make room" = "Zrób miejsce";
 
 /* Coulisse: keep the arrow visible */
-"Keep the arrow visible" = "Utrzymuj strzałkę widoczną";
-"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "Gdy pasek menu jest pełny, macOS chowa strzałkę do przycisku «. Coulisse ukrywa wtedy widoczną ikonę obok strzałki, aż strzałka wróci.";
-"Coulisse made room for its arrow" = "Coulisse zrobił miejsce na swoją strzałkę";
-"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "Pasek menu był pełny, więc macOS schował strzałkę Coulisse do przycisku «. Te ikony są teraz ukryte: %@. Kliknij strzałkę, aby się do nich dostać.";
+"Keep the arrow visible" = "Utrzymuj ikonę Coulisse widoczną";
+"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "Gdy pasek menu jest pełny, macOS chowa ikonę Coulisse do przycisku «. Coulisse ukrywa wtedy widoczną ikonę obok ikony Coulisse, aż ikona Coulisse wróci.";
+"Coulisse made room for its arrow" = "Coulisse zrobił miejsce na swoją ikonę Coulisse";
+"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "Pasek menu był pełny, więc macOS schował ikonę Coulisse do przycisku «. Te ikony są teraz ukryte: %@. Kliknij ikonę Coulisse, aby się do nich dostać.";
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "Ikona Coulisse";

@@ -28,10 +28,10 @@
 خطوات عرض الأيقونات المخفية دائما:
 انقر مع الضغط على ⌥ Option على أيقونة “<” ثانية للعرض وكرر الإجراء لتمكين الميزة. استمتع 😉!
 ";
-"Show all icons while macOS would also hide one right of the arrow" = "إظهار كل الأيقونات عندما قد يخفي macOS أيضًا أيقونة تقع يسار السهم";
+"Show all icons while macOS would also hide one right of the arrow" = "إظهار كل الأيقونات عندما قد يخفي macOS أيضًا أيقونة تقع يسار أيقونة Coulisse";
 "Check for Updates..." = "التحقق من وجود تحديثات...";
 "Automatically check for updates" = "التحقق تلقائيًا من وجود تحديثات";
-"Arrow style" = "نمط السهم";
+"Arrow style" = "نمط أيقونة Coulisse";
 "Arrow" = "سهم";
 "Chevron" = "رأس سهم";
 "Dot" = "نقطة";
@@ -44,7 +44,7 @@
 استخدم ميزة مخفي دائما لتبقي أيقوناتك مرتبة. إليك كيفية تعيينها
 خطوات التمكين:
 مكن “|” الخاص بمخفي دائما (شريط اللون الشفاف)
-استمر بالضغط على ⌘ واسحبه إلى يمين السهم، ثم حرك أي أيقونات تريد إخفائها إلى يمين هذا الشريط.
+استمر بالضغط على ⌘ واسحبه إلى يمين أيقونة Coulisse، ثم حرك أي أيقونات تريد إخفائها إلى يمين هذا الشريط.
 أخيرا، اضغط مع الاستمرار على ⌥ Option وانقر على أيقونة الطي “<” لجعلها تختفي.
 خطوات عرض الأيقونات المخفية دائما:
 انقر مع الضغط على ⌥ Option على أيقونة “<” ثانية للعرض وكرر الإجراء لتمكين الميزة. استمتع 😉!
@@ -57,8 +57,8 @@
 "Advanced" = "متقدم";
 "About" = "حول";
 "Coulisse is working" = "Coulisse يعمل";
-"Click the arrow in the menu bar, or press %@, to show hidden icons." = "انقر على السهم في شريط القائمة، أو اضغط %@، لإظهار الأيقونات المخفية.";
-"Click the arrow in the menu bar to show hidden icons." = "انقر على السهم في شريط القائمة لإظهار الأيقونات المخفية.";
+"Click the arrow in the menu bar, or press %@, to show hidden icons." = "انقر على أيقونة Coulisse في شريط القائمة، أو اضغط %@، لإظهار الأيقونات المخفية.";
+"Click the arrow in the menu bar to show hidden icons." = "انقر على أيقونة Coulisse في شريط القائمة لإظهار الأيقونات المخفية.";
 "Coulisse needs Accessibility access" = "يحتاج Coulisse إلى صلاحية تسهيلات الاستخدام";
 "macOS 27 lets Coulisse hide icons only with this permission. Nothing is hidden until you turn it on." = "لا يتيح macOS 27 لـ Coulisse إخفاء الأيقونات إلا بهذا الإذن. لن يُخفى أي شيء حتى تفعّله.";
 "Open System Settings" = "فتح إعدادات النظام";
@@ -73,9 +73,9 @@
 "Hidden" = "مخفي";
 "Separator" = "فاصل";
 "Always shown" = "ظاهر دائمًا";
-"Hold ⌘ and drag an icon left of the arrow to hide it." = "استمر بالضغط على ⌘ واسحب أيقونة إلى يمين السهم لإخفائها.";
+"Hold ⌘ and drag an icon left of the arrow to hide it." = "استمر بالضغط على ⌘ واسحب أيقونة إلى يمين أيقونة Coulisse لإخفائها.";
 "Hold ⌘ and drag an icon left of the | separator to hide it." = "استمر بالضغط على ⌘ واسحب أيقونة إلى يمين الفاصل | لإخفائها.";
-"Option-click the arrow to see always-hidden icons." = "انقر على السهم مع الضغط على ⌥ Option لعرض الأيقونات المخفية دائمًا.";
+"Option-click the arrow to see always-hidden icons." = "انقر على أيقونة Coulisse مع الضغط على ⌥ Option لعرض الأيقونات المخفية دائمًا.";
 "Open Coulisse at login" = "فتح Coulisse عند تسجيل الدخول";
 "Could not update the login item" = "تعذّر تحديث عنصر تسجيل الدخول";
 "Check System Settings > General > Login Items and make sure Coulisse is allowed." = "تحقق من إعدادات النظام > عام > عناصر تسجيل الدخول وتأكد من السماح لـ Coulisse.";
@@ -84,7 +84,7 @@
 "After %d seconds" = "بعد %d ثانية";
 "After 1 minute" = "بعد دقيقة واحدة";
 "Always-hidden section" = "القسم المخفي دائمًا";
-"A second group, left of the hidden icons, that stays hidden when you click the arrow." = "مجموعة ثانية، تقع يمين الأيقونات المخفية، تبقى مخفية عند النقر على السهم.";
+"A second group, left of the hidden icons, that stays hidden when you click the arrow." = "مجموعة ثانية، تقع يمين الأيقونات المخفية، تبقى مخفية عند النقر على أيقونة Coulisse.";
 "Keyboard shortcut" = "اختصار لوحة المفاتيح";
 "Type a Shortcut…" = "اكتب اختصارًا…";
 "Clear" = "مسح";
@@ -101,21 +101,21 @@
 "Allowed" = "مسموح";
 "Off" = "إيقاف";
 "Show all icons when the microphone or camera turns on" = "إظهار كل الأيقونات عند تشغيل الميكروفون أو الكاميرا";
-"So you see which app is using it. Click the arrow to hide again." = "لتعرف أي تطبيق يستخدمه. انقر على السهم للإخفاء مجددًا.";
-"Fade the arrow when icons are hidden" = "تلاشي السهم عند إخفاء الأيقونات";
-"The arrow turns almost invisible until you need it. It is still there to click." = "يصبح السهم شبه غير مرئي إلى أن تحتاج إليه. وما زال موجودًا للنقر عليه.";
-"Each preview shows the arrow with icons hidden, then shown." = "تعرض كل معاينة السهم والأيقونات مخفية، ثم ظاهرة.";
+"So you see which app is using it. Click the arrow to hide again." = "لتعرف أي تطبيق يستخدمه. انقر على أيقونة Coulisse للإخفاء مجددًا.";
+"Fade the arrow when icons are hidden" = "تلاشي أيقونة Coulisse عند إخفاء الأيقونات";
+"The arrow turns almost invisible until you need it. It is still there to click." = "تصبح أيقونة Coulisse شبه غير مرئي إلى أن تحتاج إليه. وما زال موجودًا للنقر عليه.";
+"Each preview shows the arrow with icons hidden, then shown." = "تعرض كل معاينة أيقونة Coulisse والأيقونات مخفية، ثم ظاهرة.";
 "Show this window when Coulisse opens" = "إظهار هذه النافذة عند فتح Coulisse";
 "Make room for icons while they are shown" = "توفير مساحة للأيقونات أثناء عرضها";
 "Hides the menus of the app you are using while hidden icons are shown, so more icons fit." = "يخفي قوائم التطبيق الذي تستخدمه أثناء عرض الأيقونات المخفية، لتتسع لأيقونات أكثر.";
 "Reach icons behind the camera notch" = "الوصول إلى الأيقونات خلف شق الكاميرا";
-"Right-click the arrow to list icons the notch covers." = "انقر بالزر الأيمن على السهم لعرض قائمة الأيقونات التي يغطيها الشق.";
+"Right-click the arrow to list icons the notch covers." = "انقر بالزر الأيمن على أيقونة Coulisse لعرض قائمة الأيقونات التي يغطيها الشق.";
 "Pause hiding while macOS shows Now Playing, Focus and similar items" = "إيقاف الإخفاء مؤقتًا أثناء إظهار macOS لـ “قيد التشغيل الآن” و“التركيز” وعناصر مشابهة";
 "macOS 27 hides these items whenever an app hides icons. While one shows, Coulisse hides nothing." = "يخفي macOS 27 هذه العناصر كلما أخفى تطبيق أيقونات. وما دام أحدها ظاهرًا، لا يخفي Coulisse شيئًا.";
 "Seen on this Mac: %@." = "رُصد على هذا الـ Mac: %@.";
 "Hiding method" = "طريقة الإخفاء";
 "macOS 27 visibility" = "الظهور على macOS 27";
-"The arrow is the edge. Picked for your macOS version." = "السهم هو الحد. تم اختياره لإصدار macOS لديك.";
+"The arrow is the edge. Picked for your macOS version." = "أيقونة Coulisse هو الحد. تم اختياره لإصدار macOS لديك.";
 "The | separator is the edge. Picked for your macOS version." = "الفاصل | هو الحد. تم اختياره لإصدار macOS لديك.";
 "Version" = "الإصدار";
 "Direct download" = "تنزيل مباشر";
@@ -140,7 +140,7 @@
 "Turn On" = "تشغيل";
 "Pinned sections is off" = "الأقسام المثبتة متوقفة";
 "Icons follow where macOS puts them. Turn on Pinned sections (beta) in Advanced to choose a section for each app." = "تتبع الأيقونات المكان الذي يضعها فيه macOS. شغّل الأقسام المثبتة (تجريبي) في علامة التبويب متقدم لاختيار قسم لكل تطبيق.";
-"Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar)." = "يبقى كل تطبيق في القسم الذي تختاره، حتى بعد إعادة تشغيله. كما أن سحب أيقونة عبر السهم مع الضغط على ⌘ ينقلها. يُبقي تجاهل السحب التطبيق في قسمه حتى عندما تتحرك أيقونته من تلقاء نفسها (SwiftBar وBitBar).";
+"Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar)." = "يبقى كل تطبيق في القسم الذي تختاره، حتى بعد إعادة تشغيله. كما أن سحب أيقونة عبر أيقونة Coulisse مع الضغط على ⌘ ينقلها. يُبقي تجاهل السحب التطبيق في قسمه حتى عندما تتحرك أيقونته من تلقاء نفسها (SwiftBar وBitBar).";
 "No apps yet" = "لا توجد تطبيقات بعد";
 "Apps with a menu bar icon appear here after the bar collapses once." = "تظهر هنا التطبيقات التي لها أيقونة في شريط القائمة بعد أن يُطوى الشريط مرة واحدة.";
 
@@ -166,7 +166,7 @@
 "Visible" = "ظاهر";
 "Show Everything" = "إظهار كل شيء";
 "Your menu bar is full" = "شريط القائمة ممتلئ";
-"macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow." = "نقل macOS سهم Coulisse إلى الزر «. انقر على « للوصول إليه، أو استخدم اختصار Coulisse. لإبقاء السهم ظاهرًا، انقل بعض الأيقونات إلى يمين السهم.";
+"macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow." = "نقل macOS أيقونة Coulisse إلى الزر «. انقر على « للوصول إليه، أو استخدم اختصار Coulisse. لإبقاء أيقونة Coulisse ظاهرًا، انقل بعض الأيقونات إلى يمين أيقونة Coulisse.";
 "Some icons are in the « button" = "بعض الأيقونات في الزر «";
 "Some icons do not fit in the menu bar, so macOS moved them into its own « button. Click « to see them. To make room, move icons you rarely use to the always-hidden section." = "لا تتسع بعض الأيقونات في شريط القائمة، فنقلها macOS إلى الزر « الخاص به. انقر على « لرؤيتها. لتوفير مساحة، انقل الأيقونات التي نادرًا ما تستخدمها إلى القسم المخفي دائمًا.";
 "Also used by %@" = "يستخدمه أيضًا %@";
@@ -175,7 +175,7 @@
 "Show It" = "إظهارها";
 "Hide It" = "إخفاؤها";
 "When an app adds a new icon" = "عندما يضيف تطبيق أيقونة جديدة";
-"Ask puts a dot on the arrow and keeps the icon shown until you choose." = "يضع خيار اسألني نقطة على السهم ويُبقي الأيقونة ظاهرة إلى أن تختار.";
+"Ask puts a dot on the arrow and keeps the icon shown until you choose." = "يضع خيار اسألني نقطة على أيقونة Coulisse ويُبقي الأيقونة ظاهرة إلى أن تختار.";
 "NEW" = "جديد";
 "Not chosen yet" = "لم يتم الاختيار بعد";
 "Not chosen yet. Not running now." = "لم يتم الاختيار بعد. لا يعمل الآن.";
@@ -200,7 +200,7 @@
 "Show leaves a new icon where macOS puts it. Nothing is asked." = "يترك خيار إظهار الأيقونة الجديدة حيث يضعها macOS. لا يُطرح أي سؤال.";
 "Hide moves a new icon to Hidden at once. Nothing is asked." = "ينقل خيار إخفاء الأيقونة الجديدة إلى المخفي فورًا. لا يُطرح أي سؤال.";
 "Find a hidden icon" = "البحث عن أيقونة مخفية";
-"Opens a search under the arrow. Type a few letters, then press Return to open that app's menu." = "يفتح بحثًا أسفل السهم. اكتب بضعة أحرف، ثم اضغط Return لفتح قائمة ذلك التطبيق.";
+"Opens a search under the arrow. Type a few letters, then press Return to open that app's menu." = "يفتح بحثًا أسفل أيقونة Coulisse. اكتب بضعة أحرف، ثم اضغط Return لفتح قائمة ذلك التطبيق.";
 "Find a Hidden Icon..." = "البحث عن أيقونة مخفية...";
 "Open" = "فتح";
 "Opening…" = "جارٍ الفتح…";
@@ -213,14 +213,14 @@
 "Only hidden icons are listed. Shown icons are already one click away." = "تُعرض الأيقونات المخفية فقط. الأيقونات الظاهرة على بُعد نقرة واحدة أصلًا.";
 "No hidden icon matches \"%@\"" = "لا توجد أيقونة مخفية تطابق \"%@\"";
 "Nothing is hidden right now" = "لا شيء مخفي حاليًا";
-"Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings." = "استمر بالضغط على ⌘ واسحب أيقونة إلى يمين السهم، أو اختر الأقسام في الإعدادات.";
+"Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings." = "استمر بالضغط على ⌘ واسحب أيقونة إلى يمين أيقونة Coulisse، أو اختر الأقسام في الإعدادات.";
 "Open Menu Bar Apps" = "فتح تطبيقات شريط القائمة";
 "It reads which apps are in the menu bar and opens their menus. It never reads what is on your screen." = "يقرأ أي التطبيقات موجودة في شريط القائمة ويفتح قوائمها. ولا يقرأ أبدًا ما يظهر على شاشتك.";
 "%@ can't be opened from here" = "لا يمكن فتح %@ من هنا";
-"macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything." = "يخفي macOS “التركيز” وSiri و“قيد التشغيل الآن” كلما أخفى Coulisse الأيقونات. انقر على السهم لإظهار كل شيء.";
+"macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything." = "يخفي macOS “التركيز” وSiri و“قيد التشغيل الآن” كلما أخفى Coulisse الأيقونات. انقر على أيقونة Coulisse لإظهار كل شيء.";
 "Coulisse is not hiding icons right now" = "Coulisse لا يخفي الأيقونات حاليًا";
 "Every icon is already in the menu bar, so there is nothing to find. Open Settings to see why." = "كل الأيقونات موجودة في شريط القائمة أصلًا، لذا لا يوجد ما يمكن البحث عنه. افتح الإعدادات لمعرفة السبب.";
-"Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon." = "لا تستجيب أيقونته لتسهيلات الاستخدام. انقر على السهم لإظهار كل شيء، ثم انقر على أيقونته.";
+"Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon." = "لا تستجيب أيقونته لتسهيلات الاستخدام. انقر على أيقونة Coulisse لإظهار كل شيء، ثم انقر على أيقونته.";
 "Presenting" = "قيد العرض";
 "Paused" = "متوقف مؤقتًا";
 "Couldn't hide" = "تعذّر الإخفاء";
@@ -231,8 +231,8 @@
 "Started by you. It stays on until you stop it." = "بدأ بواسطتك. يبقى قيد التشغيل إلى أن توقفه.";
 "Hidden now: 1 app" = "المخفي الآن: تطبيق واحد";
 "Hidden now: %d apps" = "المخفي الآن: %d تطبيقات";
-"1 sensitive app stays hidden even if you click the arrow" = "تطبيق حساس واحد يبقى مخفيًا حتى لو نقرت على السهم";
-"%d sensitive apps stay hidden even if you click the arrow" = "%d تطبيقات حساسة تبقى مخفية حتى لو نقرت على السهم";
+"1 sensitive app stays hidden even if you click the arrow" = "تطبيق حساس واحد يبقى مخفيًا حتى لو نقرت على أيقونة Coulisse";
+"%d sensitive apps stay hidden even if you click the arrow" = "%d تطبيقات حساسة تبقى مخفية حتى لو نقرت على أيقونة Coulisse";
 "Stop Presenting" = "إيقاف العرض";
 "macOS's own items stay." = "تبقى عناصر macOS نفسها.";
 "Hiding paused: camera or microphone in use" = "الإخفاء متوقف مؤقتًا: الكاميرا أو الميكروفون قيد الاستخدام";
@@ -255,26 +255,26 @@
 "Turn on automatically" = "التشغيل تلقائيًا";
 "When a display is mirrored." = "عند مطابقة شاشة.";
 "Sensitive apps" = "التطبيقات الحساسة";
-"Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "تبقى مخفية أثناء العرض، حتى عند النقر على السهم، إلا عندما يتوقف الإخفاء مؤقتًا بسبب الكاميرا أو الميكروفون.";
+"Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "تبقى مخفية أثناء العرض، حتى عند النقر على أيقونة Coulisse، إلا عندما يتوقف الإخفاء مؤقتًا بسبب الكاميرا أو الميكروفون.";
 "Every third-party app icon is hidden. macOS's own items stay." = "تُخفى أيقونة كل تطبيق تابع لجهة خارجية. تبقى عناصر macOS نفسها.";
 "Click Presenting to see how many apps are hidden, or to stop." = "انقر على “قيد العرض” لمعرفة عدد التطبيقات المخفية، أو للإيقاف.";
 "If the camera or microphone turns on, hiding pauses once so macOS can show which app uses it." = "إذا تم تشغيل الكاميرا أو الميكروفون، يتوقف الإخفاء مرة واحدة ليتمكن macOS من إظهار التطبيق الذي يستخدمه.";
 "Hiding keeps going when the camera or microphone turns on, as set in Settings." = "يستمر الإخفاء عند تشغيل الكاميرا أو الميكروفون، وفق ما هو معيّن في الإعدادات.";
 "Got it" = "فهمت";
 "How it works" = "كيف يعمل";
-"Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored." = "ابدأه بالاختصار أعلاه، أو من قائمة النقر بالزر الأيمن على السهم، أو تلقائيًا عند مطابقة شاشة.";
+"Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored." = "ابدأه بالاختصار أعلاه، أو من قائمة النقر بالزر الأيمن على أيقونة Coulisse، أو تلقائيًا عند مطابقة شاشة.";
 "While it is on, every third-party app icon is hidden. macOS's own items stay. Reveal gestures and the new-app question wait." = "أثناء تشغيله، تُخفى أيقونة كل تطبيق تابع لجهة خارجية. تبقى عناصر macOS نفسها. وتتوقف إيماءات الإظهار وسؤال التطبيق الجديد مؤقتًا.";
 "\"Find a hidden icon\" leaves sensitive apps out of its list too." = "يستثني \"البحث عن أيقونة مخفية\" التطبيقات الحساسة من قائمته أيضًا.";
 "If \"Show all icons when the microphone or camera turns on\" is on, a camera or microphone that turns on while you present pauses hiding once, so macOS can show which app uses it. Nothing is hidden meanwhile, sensitive apps included. Hiding resumes when you click Hide again or collapse the bar, or when the camera and microphone turn off. A camera or microphone already on when you start does not pause it. With the switch off, hiding never pauses." = "إذا كان خيار \"إظهار كل الأيقونات عند تشغيل الميكروفون أو الكاميرا\" مفعّلًا، فإن تشغيل الكاميرا أو الميكروفون أثناء العرض يوقف الإخفاء مرة واحدة ليتمكن macOS من إظهار التطبيق الذي يستخدمه. لا شيء مخفي خلال ذلك، بما في ذلك التطبيقات الحساسة. يُستأنف الإخفاء عند النقر على “إخفاء مجددًا” أو طيّ الشريط، أو عند إيقاف الكاميرا والميكروفون. ولا تؤدي كاميرا أو ميكروفون يعملان أصلًا عند البدء إلى إيقافه. وعندما يكون المفتاح متوقفًا، لا يتوقف الإخفاء أبدًا.";
 "Stop it from the Presenting capsule, the shortcut, or the right-click menu. An automatic start also ends when mirroring stops." = "أوقفه من كبسولة “قيد العرض” أو بالاختصار أو من قائمة النقر بالزر الأيمن. كما ينتهي البدء التلقائي عند توقف المطابقة.";
 "Edit..." = "تحرير...";
 "None" = "بلا";
-"Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "اختر التطبيقات التي تبقى مخفية أثناء العرض، حتى عند النقر على السهم، إلا عندما يتوقف الإخفاء مؤقتًا بسبب الكاميرا أو الميكروفون.";
+"Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "اختر التطبيقات التي تبقى مخفية أثناء العرض، حتى عند النقر على أيقونة Coulisse، إلا عندما يتوقف الإخفاء مؤقتًا بسبب الكاميرا أو الميكروفون.";
 "Apps with a menu bar icon appear here once Coulisse has seen them." = "تظهر هنا التطبيقات التي لها أيقونة في شريط القائمة بمجرد أن يراها Coulisse.";
-"Right-click on the arrow" = "النقر بالزر الأيمن على السهم";
+"Right-click on the arrow" = "النقر بالزر الأيمن على أيقونة Coulisse";
 "Show menu" = "إظهار القائمة";
 "Show always-hidden icons" = "إظهار الأيقونات المخفية دائمًا";
-"Option-right-click the arrow to open the menu." = "انقر بالزر الأيمن على السهم مع الضغط على ⌥ Option لفتح القائمة.";
+"Option-right-click the arrow to open the menu." = "انقر بالزر الأيمن على أيقونة Coulisse مع الضغط على ⌥ Option لفتح القائمة.";
 "Coulisse from the App Store is running. Quit it and switch to this version?" = "يعمل Coulisse من App Store. هل تريد إنهاءه والتبديل إلى هذا الإصدار؟";
 "Only one Coulisse can run at a time. The App Store version stays installed until you choose otherwise." = "يمكن تشغيل نسخة واحدة فقط من Coulisse في كل مرة. تبقى نسخة App Store مثبتة إلى أن تقرر خلاف ذلك.";
 "Coulisse %@ is running. Quit it and switch to this version?" = "يعمل Coulisse %@. هل تريد إنهاءه والتبديل إلى هذا الإصدار؟";
@@ -307,21 +307,21 @@
 "Or install it with Homebrew:" = "أو ثبّته باستخدام Homebrew:";
 "Quit this App Store version and move it to the Trash first. Homebrew does not install over it." = "أنهِ نسخة App Store هذه وانقلها إلى سلة المحذوفات أولًا. لا يثبّت Homebrew النسخة فوقها.";
 "Hiding is paused" = "الإخفاء متوقف مؤقتًا";
-"macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there." = "يخفي macOS هذه الأيقونات مهما سمح بها Coulisse: %@. توجد إلى يسار السهم، لذلك يُبقي مفتاح الإيقاف المؤقت في «متقدم» كل شيء ظاهرًا ما دامت هناك.";
+"macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there." = "يخفي macOS هذه الأيقونات مهما سمح بها Coulisse: %@. توجد إلى يسار أيقونة Coulisse، لذلك يُبقي مفتاح الإيقاف المؤقت في «متقدم» كل شيء ظاهرًا ما دامت هناك.";
 "icons with no name" = "أيقونات بلا اسم";
 "Nothing to hide" = "لا شيء لإخفائه";
-"Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide." = "كل الأيقونات إلى يسار السهم، لذا لا يوجد ما يمكن إخفاؤه. استمر بالضغط على Command واسحب السهم إلى يسار الأيقونات التي تريد إخفاءها.";
+"Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide." = "كل الأيقونات إلى يسار أيقونة Coulisse، لذا لا يوجد ما يمكن إخفاؤه. استمر بالضغط على Command واسحب أيقونة Coulisse إلى يسار الأيقونات التي تريد إخفاءها.";
 
 "Based on Hidden Bar" = "مبني على Hidden Bar";
 
 /* Coulisse: icon window */
-"Click on the arrow" = "النقر على السهم";
+"Click on the arrow" = "النقر على أيقونة Coulisse";
 "Automatic" = "تلقائي";
 "Open the icon window" = "فتح نافذة الأيقونات";
 "Expand the bar" = "توسيع الشريط";
 "Opens the icon window when the menu bar has no room for every icon, else expands the bar." = "يفتح نافذة الأيقونات عندما لا يتسع شريط القوائم لكل الأيقونات، وإلا يوسّع الشريط.";
-"Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar." = "تُفتح الأيقونات المخفية في نافذة صغيرة أسفل السهم. انقر على السهم مع Shift لتوسيع الشريط.";
-"Hidden icons come back in the menu bar. Right-click the arrow for the icon window." = "تعود الأيقونات المخفية إلى شريط القوائم. انقر بزر الماوس الأيمن على السهم لنافذة الأيقونات.";
+"Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar." = "تُفتح الأيقونات المخفية في نافذة صغيرة أسفل أيقونة Coulisse. انقر على أيقونة Coulisse مع Shift لتوسيع الشريط.";
+"Hidden icons come back in the menu bar. Right-click the arrow for the icon window." = "تعود الأيقونات المخفية إلى شريط القوائم. انقر بزر الماوس الأيمن على أيقونة Coulisse لنافذة الأيقونات.";
 "Show Icon Window" = "إظهار نافذة الأيقونات";
 "Hidden icons" = "الأيقونات المخفية";
 "Click an icon to open its menu." = "انقر على أيقونة لفتح قائمتها.";
@@ -396,15 +396,15 @@
 "Curtain" = "ستارة";
 "Search hidden icons" = "البحث في الأيقونات المخفية";
 "Right-click: section" = "النقر بالزر الأيمن: القسم";
-"Shift-click the arrow does the same." = "النقر على السهم مع Shift يفعل الشيء نفسه.";
-"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "شريط القوائم ممتلئ: يضع macOS بعض الأيقونات في زر « الخاص به بجوار سهم Coulisse.";
+"Shift-click the arrow does the same." = "النقر على أيقونة Coulisse مع Shift يفعل الشيء نفسه.";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "شريط القوائم ممتلئ: يضع macOS بعض الأيقونات في زر « الخاص به بجوار أيقونة Coulisse.";
 "Make room" = "إفساح المجال";
 
 /* Coulisse: keep the arrow visible */
-"Keep the arrow visible" = "إبقاء السهم ظاهرًا";
-"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "عندما يمتلئ شريط القوائم، يضع macOS السهم في زر « الخاص به. عندها يخفي Coulisse الأيقونة الظاهرة بجوار السهم حتى يعود السهم.";
-"Coulisse made room for its arrow" = "أفسح Coulisse المجال لسهمه";
-"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "كان شريط القوائم ممتلئًا، فوضع macOS سهم Coulisse في زر «. هذه الأيقونات مخفية الآن: %@. انقر على السهم للوصول إليها.";
+"Keep the arrow visible" = "إبقاء أيقونة Coulisse ظاهرًا";
+"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "عندما يمتلئ شريط القوائم، يضع macOS أيقونة Coulisse في زر « الخاص به. عندها يخفي Coulisse الأيقونة الظاهرة بجوار أيقونة Coulisse حتى تعود أيقونة Coulisse.";
+"Coulisse made room for its arrow" = "أفسح Coulisse المجال لأيقونته";
+"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "كان شريط القوائم ممتلئًا، فوضع macOS أيقونة Coulisse في زر «. هذه الأيقونات مخفية الآن: %@. انقر على أيقونة Coulisse للوصول إليها.";
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "أيقونة Coulisse";

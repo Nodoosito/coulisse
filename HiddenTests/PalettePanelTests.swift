@@ -318,7 +318,7 @@ final class PalettePanelTests: XCTestCase {
         palette.show()
         palette.setQuery("focus")
         XCTAssertTrue(texts.contains("Focus can't be opened from here"))
-        XCTAssertTrue(texts.contains("macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything."))
+        XCTAssertTrue(texts.contains("macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything.".localized))
     }
 
     // Given an app that quit since the last read

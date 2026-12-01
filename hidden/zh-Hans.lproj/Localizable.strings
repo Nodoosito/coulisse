@@ -29,10 +29,10 @@
 （再次按住 ⌥ Option 键单击 “>” 按钮恢复显示 “持续隐藏区域” 中的图标。）
 祝您使用愉快 😉!
 ";
-"Show all icons while macOS would also hide one right of the arrow" = "当 macOS 也会隐藏箭头右侧的图标时，显示所有图标";
+"Show all icons while macOS would also hide one right of the arrow" = "当 macOS 也会隐藏Coulisse 图标右侧的图标时，显示所有图标";
 "Check for Updates..." = "检查更新...";
 "Automatically check for updates" = "自动检查更新";
-"Arrow style" = "箭头样式";
+"Arrow style" = "Coulisse 图标样式";
 "Arrow" = "箭头";
 "Chevron" = "V 形";
 "Dot" = "圆点";
@@ -45,7 +45,7 @@
 使用“持续隐藏”功能让菜单栏保持整洁。设置方法如下：
 启用步骤：
 1. 启用持续隐藏栏“|”（半透明彩色栏）。
-2. 按住 ⌘ 并将其拖到箭头左侧，然后将所有想让其消失的图标移到该栏的左侧。
+2. 按住 ⌘ 并将其拖到Coulisse 图标左侧，然后将所有想让其消失的图标移到该栏的左侧。
 3. 最后，按住 ⌥ Option 并点按折叠图标“<”，使其消失。
 查看持续隐藏图标的步骤：
 1. 再次按住 Option 点按“<”图标即可查看；重复该操作可再次启用此功能。祝您使用愉快 😉！
@@ -58,8 +58,8 @@
 "Advanced" = "高级";
 "About" = "关于";
 "Coulisse is working" = "Coulisse 正在运行";
-"Click the arrow in the menu bar, or press %@, to show hidden icons." = "点按菜单栏中的箭头，或按 %@，即可显示隐藏的图标。";
-"Click the arrow in the menu bar to show hidden icons." = "点按菜单栏中的箭头即可显示隐藏的图标。";
+"Click the arrow in the menu bar, or press %@, to show hidden icons." = "点按菜单栏中的Coulisse 图标，或按 %@，即可显示隐藏的图标。";
+"Click the arrow in the menu bar to show hidden icons." = "点按菜单栏中的Coulisse 图标即可显示隐藏的图标。";
 "Coulisse needs Accessibility access" = "Coulisse 需要辅助功能权限";
 "macOS 27 lets Coulisse hide icons only with this permission. Nothing is hidden until you turn it on." = "macOS 27 仅在授予此权限后才允许 Coulisse 隐藏图标。在您开启之前不会隐藏任何内容。";
 "Open System Settings" = "打开系统设置";
@@ -74,9 +74,9 @@
 "Hidden" = "隐藏";
 "Separator" = "分隔符";
 "Always shown" = "持续显示";
-"Hold ⌘ and drag an icon left of the arrow to hide it." = "按住 ⌘ 并将图标拖到箭头左侧即可将其隐藏。";
+"Hold ⌘ and drag an icon left of the arrow to hide it." = "按住 ⌘ 并将图标拖到Coulisse 图标左侧即可将其隐藏。";
 "Hold ⌘ and drag an icon left of the | separator to hide it." = "按住 ⌘ 并将图标拖到 | 分隔符左侧即可将其隐藏。";
-"Option-click the arrow to see always-hidden icons." = "按住 Option 点按箭头即可查看持续隐藏的图标。";
+"Option-click the arrow to see always-hidden icons." = "按住 Option 点按Coulisse 图标即可查看持续隐藏的图标。";
 "Open Coulisse at login" = "登录时打开 Coulisse";
 "Could not update the login item" = "无法更新登录项";
 "Check System Settings > General > Login Items and make sure Coulisse is allowed." = "请检查“系统设置”>“通用”>“登录项”，确保已允许 Coulisse。";
@@ -85,7 +85,7 @@
 "After %d seconds" = "%d 秒后";
 "After 1 minute" = "1 分钟后";
 "Always-hidden section" = "持续隐藏区域";
-"A second group, left of the hidden icons, that stays hidden when you click the arrow." = "位于隐藏图标左侧的第二组图标，点按箭头后仍保持隐藏。";
+"A second group, left of the hidden icons, that stays hidden when you click the arrow." = "位于隐藏图标左侧的第二组图标，点按Coulisse 图标后仍保持隐藏。";
 "Keyboard shortcut" = "键盘快捷键";
 "Type a Shortcut…" = "输入快捷键…";
 "Clear" = "清除";
@@ -102,21 +102,21 @@
 "Allowed" = "已允许";
 "Off" = "关闭";
 "Show all icons when the microphone or camera turns on" = "麦克风或摄像头开启时显示所有图标";
-"So you see which app is using it. Click the arrow to hide again." = "这样您可以看到是哪个 App 在使用。点按箭头可再次隐藏。";
-"Fade the arrow when icons are hidden" = "图标隐藏时淡化箭头";
-"The arrow turns almost invisible until you need it. It is still there to click." = "在您需要之前，箭头几乎不可见，但仍可点按。";
-"Each preview shows the arrow with icons hidden, then shown." = "每个预览都会展示图标隐藏、再显示时的箭头。";
+"So you see which app is using it. Click the arrow to hide again." = "这样您可以看到是哪个 App 在使用。点按Coulisse 图标可再次隐藏。";
+"Fade the arrow when icons are hidden" = "图标隐藏时淡化Coulisse 图标";
+"The arrow turns almost invisible until you need it. It is still there to click." = "在您需要之前，Coulisse 图标几乎不可见，但仍可点按。";
+"Each preview shows the arrow with icons hidden, then shown." = "每个预览都会展示图标隐藏、再显示时的Coulisse 图标。";
 "Show this window when Coulisse opens" = "Coulisse 打开时显示此窗口";
 "Make room for icons while they are shown" = "图标显示期间腾出空间";
 "Hides the menus of the app you are using while hidden icons are shown, so more icons fit." = "显示隐藏图标期间，隐藏您正在使用的 App 的菜单，以便容纳更多图标。";
 "Reach icons behind the camera notch" = "访问摄像头刘海后面的图标";
-"Right-click the arrow to list icons the notch covers." = "右键点按箭头可列出被刘海遮住的图标。";
+"Right-click the arrow to list icons the notch covers." = "右键点按Coulisse 图标可列出被刘海遮住的图标。";
 "Pause hiding while macOS shows Now Playing, Focus and similar items" = "当 macOS 显示“播放中”、专注模式等项目时暂停隐藏";
 "macOS 27 hides these items whenever an app hides icons. While one shows, Coulisse hides nothing." = "只要有 App 隐藏图标，macOS 27 就会隐藏这些项目。显示其中任何一项时，Coulisse 不会隐藏任何内容。";
 "Seen on this Mac: %@." = "在此 Mac 上发现：%@。";
 "Hiding method" = "隐藏方式";
 "macOS 27 visibility" = "macOS 27 可见性";
-"The arrow is the edge. Picked for your macOS version." = "箭头即为边界。已按您的 macOS 版本选定。";
+"The arrow is the edge. Picked for your macOS version." = "Coulisse 图标即为边界。已按您的 macOS 版本选定。";
 "The | separator is the edge. Picked for your macOS version." = "| 分隔符即为边界。已按您的 macOS 版本选定。";
 "Version" = "版本";
 "Direct download" = "直接下载";
@@ -141,7 +141,7 @@
 "Turn On" = "开启";
 "Pinned sections is off" = "固定区域已关闭";
 "Icons follow where macOS puts them. Turn on Pinned sections (beta) in Advanced to choose a section for each app." = "图标会遵循 macOS 放置的位置。请在“高级”中开启“固定区域（测试版）”，为每个 App 选择一个区域。";
-"Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar)." = "每个 App 都会保持在您选择的区域，重新启动后也一样。按住 ⌘ 将图标拖过箭头同样可以移动它。“忽略拖动”会让 App 保持在其区域，即使其图标自行移动（SwiftBar、BitBar）。";
+"Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar)." = "每个 App 都会保持在您选择的区域，重新启动后也一样。按住 ⌘ 将图标拖过Coulisse 图标同样可以移动它。“忽略拖动”会让 App 保持在其区域，即使其图标自行移动（SwiftBar、BitBar）。";
 "No apps yet" = "暂无 App";
 "Apps with a menu bar icon appear here after the bar collapses once." = "菜单栏中有图标的 App 会在菜单栏折叠一次后显示在这里。";
 
@@ -167,7 +167,7 @@
 "Visible" = "可见";
 "Show Everything" = "全部显示";
 "Your menu bar is full" = "您的菜单栏已满";
-"macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow." = "macOS 已将 Coulisse 的箭头移到 « 按钮中。点按 « 即可找到它，或使用 Coulisse 的快捷键。要让箭头保持可见，请将一些图标移到箭头左侧。";
+"macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow." = "macOS 已将 Coulisse 的Coulisse 图标移到 « 按钮中。点按 « 即可找到它，或使用 Coulisse 的快捷键。要让Coulisse 图标保持可见，请将一些图标移到Coulisse 图标左侧。";
 "Some icons are in the « button" = "部分图标位于 « 按钮中";
 "Some icons do not fit in the menu bar, so macOS moved them into its own « button. Click « to see them. To make room, move icons you rarely use to the always-hidden section." = "部分图标无法放入菜单栏，因此 macOS 将它们移到了自己的 « 按钮中。点按 « 即可查看。要腾出空间，请将很少使用的图标移到持续隐藏区域。";
 "Also used by %@" = "%@ 也在使用";
@@ -176,7 +176,7 @@
 "Show It" = "显示";
 "Hide It" = "隐藏";
 "When an app adds a new icon" = "当 App 添加新图标时";
-"Ask puts a dot on the arrow and keeps the icon shown until you choose." = "“询问我”会在箭头上显示一个圆点，并在您做出选择之前保持图标显示。";
+"Ask puts a dot on the arrow and keeps the icon shown until you choose." = "“询问我”会在Coulisse 图标上显示一个圆点，并在您做出选择之前保持图标显示。";
 "NEW" = "新";
 "Not chosen yet" = "尚未选择";
 "Not chosen yet. Not running now." = "尚未选择。当前未运行。";
@@ -201,7 +201,7 @@
 "Show leaves a new icon where macOS puts it. Nothing is asked." = "“显示”会将新图标留在 macOS 放置的位置。不会询问。";
 "Hide moves a new icon to Hidden at once. Nothing is asked." = "“隐藏”会立即将新图标移到“隐藏”区域。不会询问。";
 "Find a hidden icon" = "查找隐藏的图标";
-"Opens a search under the arrow. Type a few letters, then press Return to open that app's menu." = "在箭头下方打开搜索栏。输入几个字母，然后按下 Return 键即可打开该 App 的菜单。";
+"Opens a search under the arrow. Type a few letters, then press Return to open that app's menu." = "在Coulisse 图标下方打开搜索栏。输入几个字母，然后按下 Return 键即可打开该 App 的菜单。";
 "Find a Hidden Icon..." = "查找隐藏的图标...";
 "Open" = "打开";
 "Opening…" = "正在打开…";
@@ -214,14 +214,14 @@
 "Only hidden icons are listed. Shown icons are already one click away." = "仅列出隐藏的图标。显示的图标只需点按一次即可。";
 "No hidden icon matches \"%@\"" = "没有与 \"%@\" 匹配的隐藏图标";
 "Nothing is hidden right now" = "当前没有任何隐藏内容";
-"Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings." = "按住 ⌘ 并将图标拖到箭头左侧，或在“设置”中选取区域。";
+"Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings." = "按住 ⌘ 并将图标拖到Coulisse 图标左侧，或在“设置”中选取区域。";
 "Open Menu Bar Apps" = "打开菜单栏 App";
 "It reads which apps are in the menu bar and opens their menus. It never reads what is on your screen." = "它会读取菜单栏中有哪些 App 并打开其菜单。它绝不会读取屏幕上的内容。";
 "%@ can't be opened from here" = "无法从此处打开 %@";
-"macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything." = "只要 Coulisse 隐藏图标，macOS 就会隐藏专注模式、Siri 和“播放中”。点按箭头即可显示所有内容。";
+"macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything." = "只要 Coulisse 隐藏图标，macOS 就会隐藏专注模式、Siri 和“播放中”。点按Coulisse 图标即可显示所有内容。";
 "Coulisse is not hiding icons right now" = "Coulisse 当前未隐藏图标";
 "Every icon is already in the menu bar, so there is nothing to find. Open Settings to see why." = "所有图标都已在菜单栏中，因此没有可查找的内容。打开“设置”查看原因。";
-"Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon." = "其图标不响应辅助功能。点按箭头显示所有内容，然后点按其图标。";
+"Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon." = "其图标不响应辅助功能。点按Coulisse 图标显示所有内容，然后点按其图标。";
 "Presenting" = "演示中";
 "Paused" = "已暂停";
 "Couldn't hide" = "无法隐藏";
@@ -232,8 +232,8 @@
 "Started by you. It stays on until you stop it." = "由您启动。会保持开启，直到您停止。";
 "Hidden now: 1 app" = "当前已隐藏：1 个 App";
 "Hidden now: %d apps" = "当前已隐藏：%d 个 App";
-"1 sensitive app stays hidden even if you click the arrow" = "有 1 个敏感 App，即使点按箭头也保持隐藏";
-"%d sensitive apps stay hidden even if you click the arrow" = "有 %d 个敏感 App，即使点按箭头也保持隐藏";
+"1 sensitive app stays hidden even if you click the arrow" = "有 1 个敏感 App，即使点按Coulisse 图标也保持隐藏";
+"%d sensitive apps stay hidden even if you click the arrow" = "有 %d 个敏感 App，即使点按Coulisse 图标也保持隐藏";
 "Stop Presenting" = "停止演示";
 "macOS's own items stay." = "macOS 自带项目会保留。";
 "Hiding paused: camera or microphone in use" = "隐藏已暂停：摄像头或麦克风正在使用";
@@ -256,26 +256,26 @@
 "Turn on automatically" = "自动开启";
 "When a display is mirrored." = "当显示器处于镜像状态时。";
 "Sensitive apps" = "敏感 App";
-"Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "演示期间保持隐藏，即使点按箭头也是如此，但因摄像头或麦克风而暂停隐藏时除外。";
+"Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "演示期间保持隐藏，即使点按Coulisse 图标也是如此，但因摄像头或麦克风而暂停隐藏时除外。";
 "Every third-party app icon is hidden. macOS's own items stay." = "所有第三方 App 图标都会被隐藏。macOS 自带项目会保留。";
 "Click Presenting to see how many apps are hidden, or to stop." = "点按“演示中”可查看已隐藏的 App 数量，或停止演示。";
 "If the camera or microphone turns on, hiding pauses once so macOS can show which app uses it." = "如果摄像头或麦克风开启，隐藏会暂停一次，以便 macOS 显示是哪个 App 在使用。";
 "Hiding keeps going when the camera or microphone turns on, as set in Settings." = "摄像头或麦克风开启时，隐藏会继续，与“设置”中的选择一致。";
 "Got it" = "知道了";
 "How it works" = "工作原理";
-"Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored." = "可通过上方的快捷键、箭头的右键菜单启动，或在显示器镜像时自动启动。";
+"Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored." = "可通过上方的快捷键、Coulisse 图标的右键菜单启动，或在显示器镜像时自动启动。";
 "While it is on, every third-party app icon is hidden. macOS's own items stay. Reveal gestures and the new-app question wait." = "开启期间，所有第三方 App 图标都会被隐藏。macOS 自带项目会保留。显示手势和新 App 询问会暂缓。";
 "\"Find a hidden icon\" leaves sensitive apps out of its list too." = "\"查找隐藏的图标\" 的列表中也不会出现敏感 App。";
 "If \"Show all icons when the microphone or camera turns on\" is on, a camera or microphone that turns on while you present pauses hiding once, so macOS can show which app uses it. Nothing is hidden meanwhile, sensitive apps included. Hiding resumes when you click Hide again or collapse the bar, or when the camera and microphone turn off. A camera or microphone already on when you start does not pause it. With the switch off, hiding never pauses." = "如果开启了 \"麦克风或摄像头开启时显示所有图标\"，则在您演示期间开启的摄像头或麦克风会让隐藏暂停一次，以便 macOS 显示是哪个 App 在使用。在此期间不会隐藏任何内容，包括敏感 App。当您点按“再次隐藏”或折叠栏，或摄像头和麦克风关闭时，隐藏会恢复。开始时已开启的摄像头或麦克风不会使其暂停。关闭该开关后，隐藏永不暂停。";
 "Stop it from the Presenting capsule, the shortcut, or the right-click menu. An automatic start also ends when mirroring stops." = "可通过“演示中”胶囊、快捷键或右键菜单停止。自动启动的演示也会在镜像停止时结束。";
 "Edit..." = "编辑...";
 "None" = "无";
-"Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "选取演示期间保持隐藏的 App，即使点按箭头也是如此，但因摄像头或麦克风而暂停隐藏时除外。";
+"Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "选取演示期间保持隐藏的 App，即使点按Coulisse 图标也是如此，但因摄像头或麦克风而暂停隐藏时除外。";
 "Apps with a menu bar icon appear here once Coulisse has seen them." = "Coulisse 发现菜单栏中有图标的 App 后，它们会显示在这里。";
-"Right-click on the arrow" = "右键点按箭头";
+"Right-click on the arrow" = "右键点按Coulisse 图标";
 "Show menu" = "显示菜单";
 "Show always-hidden icons" = "显示持续隐藏的图标";
-"Option-right-click the arrow to open the menu." = "按住 Option 右键点按箭头即可打开菜单。";
+"Option-right-click the arrow to open the menu." = "按住 Option 右键点按Coulisse 图标即可打开菜单。";
 "Coulisse from the App Store is running. Quit it and switch to this version?" = "App Store 版 Coulisse 正在运行。要退出它并切换到此版本吗？";
 "Only one Coulisse can run at a time. The App Store version stays installed until you choose otherwise." = "同一时间只能运行一个 Coulisse。在您另作选择之前，App Store 版会保持安装。";
 "Coulisse %@ is running. Quit it and switch to this version?" = "Coulisse %@ 正在运行。要退出它并切换到此版本吗？";
@@ -308,21 +308,21 @@
 "Or install it with Homebrew:" = "或使用 Homebrew 安装：";
 "Quit this App Store version and move it to the Trash first. Homebrew does not install over it." = "请先退出此 App Store 版并将其移到废纸篓。Homebrew 不能覆盖安装。";
 "Hiding is paused" = "已暂停隐藏";
-"macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there." = "无论 Coulisse 是否允许，macOS 都会隐藏这些图标：%@。它们位于箭头右侧，因此只要它们仍在那里，“高级”中的暂停开关就会让所有图标保持可见。";
+"macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there." = "无论 Coulisse 是否允许，macOS 都会隐藏这些图标：%@。它们位于Coulisse 图标右侧，因此只要它们仍在那里，“高级”中的暂停开关就会让所有图标保持可见。";
 "icons with no name" = "没有名称的图标";
 "Nothing to hide" = "没有可隐藏的内容";
-"Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide." = "所有图标都在箭头右侧，因此没有可隐藏的内容。按住 Command 并将箭头拖到要隐藏的图标右侧。";
+"Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide." = "所有图标都在Coulisse 图标右侧，因此没有可隐藏的内容。按住 Command 并将Coulisse 图标拖到要隐藏的图标右侧。";
 
 "Based on Hidden Bar" = "基于 Hidden Bar";
 
 /* Coulisse: icon window */
-"Click on the arrow" = "点按箭头";
+"Click on the arrow" = "点按Coulisse 图标";
 "Automatic" = "自动";
 "Open the icon window" = "打开图标窗口";
 "Expand the bar" = "展开菜单栏";
 "Opens the icon window when the menu bar has no room for every icon, else expands the bar." = "菜单栏放不下所有图标时打开图标窗口，否则展开菜单栏。";
-"Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar." = "隐藏的图标会在箭头下方的小窗口中打开。按住 Shift 点按箭头可展开菜单栏。";
-"Hidden icons come back in the menu bar. Right-click the arrow for the icon window." = "隐藏的图标回到菜单栏。右键点按箭头可打开图标窗口。";
+"Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar." = "隐藏的图标会在Coulisse 图标下方的小窗口中打开。按住 Shift 点按Coulisse 图标可展开菜单栏。";
+"Hidden icons come back in the menu bar. Right-click the arrow for the icon window." = "隐藏的图标回到菜单栏。右键点按Coulisse 图标可打开图标窗口。";
 "Show Icon Window" = "显示图标窗口";
 "Hidden icons" = "隐藏的图标";
 "Click an icon to open its menu." = "点按图标以打开其菜单。";
@@ -397,15 +397,15 @@
 "Curtain" = "幕布";
 "Search hidden icons" = "搜索隐藏的图标";
 "Right-click: section" = "右键：分区";
-"Shift-click the arrow does the same." = "按住 Shift 点按箭头效果相同。";
-"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "菜单栏已满：macOS 把一些图标放进了它自己的 « 按钮，就在 Coulisse 箭头旁边。";
+"Shift-click the arrow does the same." = "按住 Shift 点按Coulisse 图标效果相同。";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "菜单栏已满：macOS 把一些图标放进了它自己的 « 按钮，就在 Coulisse 图标旁边。";
 "Make room" = "腾出空间";
 
 /* Coulisse: keep the arrow visible */
-"Keep the arrow visible" = "保持箭头可见";
-"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "菜单栏已满时，macOS 会把箭头放进它的 « 按钮。Coulisse 会隐藏箭头旁边的显示中图标，直到箭头重新出现。";
-"Coulisse made room for its arrow" = "Coulisse 为箭头腾出了空间";
-"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "你的菜单栏已满，macOS 把 Coulisse 箭头放进了 « 按钮。以下图标现已隐藏：%@。点按箭头即可找到它们。";
+"Keep the arrow visible" = "保持Coulisse 图标可见";
+"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "菜单栏已满时，macOS 会把Coulisse 图标放进它的 « 按钮。Coulisse 会隐藏Coulisse 图标旁边的显示中图标，直到Coulisse 图标重新出现。";
+"Coulisse made room for its arrow" = "Coulisse 为Coulisse 图标腾出了空间";
+"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "你的菜单栏已满，macOS 把 Coulisse 图标放进了 « 按钮。以下图标现已隐藏：%@。点按Coulisse 图标即可找到它们。";
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "Coulisse 图标";

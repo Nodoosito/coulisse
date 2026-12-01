@@ -54,10 +54,10 @@ Steps to enable:
 Steps to view always hidden icons:
 1. Option-click the “<” icon again to view and repeat the action to enable the feature. Enjoy 😉!
 ";
-"Show all icons while macOS would also hide one right of the arrow" = "Show all icons while macOS would also hide one right of the arrow";
+"Show all icons while macOS would also hide one right of the arrow" = "Show all icons while macOS would also hide one right of the Coulisse icon";
 "Check for Updates..." = "Check for Updates...";
 "Automatically check for updates" = "Automatically check for updates";
-"Arrow style" = "Arrow style";
+"Arrow style" = "Coulisse icon style";
 "Arrow" = "Arrow";
 "Chevron" = "Chevron";
 "Dot" = "Dot";
@@ -70,7 +70,7 @@ Steps to view always hidden icons:
 Use the always hidden feature to keep your icons tidy. Here's how to set it
 Steps to enable:
 1. Enable the always hidden “|” (translucent color bar)
-2. Hold  ⌘ and drag it to the left of the arrow, then move any icons you want to disappear on the left of that bar.
+2. Hold  ⌘ and drag it to the left of the Coulisse icon, then move any icons you want to disappear on the left of that bar.
 3. Finally, hold ⌥ Option and click the collapse “<” icon to make it disappear.
 Steps to view always hidden icons:
 1. Option-click the “<” icon again to view and repeat the action to enable the feature. Enjoy 😉!
@@ -83,8 +83,8 @@ Steps to view always hidden icons:
 "Advanced" = "Advanced";
 "About" = "About";
 "Coulisse is working" = "Coulisse is working";
-"Click the arrow in the menu bar, or press %@, to show hidden icons." = "Click the arrow in the menu bar, or press %@, to show hidden icons.";
-"Click the arrow in the menu bar to show hidden icons." = "Click the arrow in the menu bar to show hidden icons.";
+"Click the arrow in the menu bar, or press %@, to show hidden icons." = "Click the Coulisse icon in the menu bar, or press %@, to show hidden icons.";
+"Click the arrow in the menu bar to show hidden icons." = "Click the Coulisse icon in the menu bar to show hidden icons.";
 "Coulisse needs Accessibility access" = "Coulisse needs Accessibility access";
 "macOS 27 lets Coulisse hide icons only with this permission. Nothing is hidden until you turn it on." = "macOS 27 lets Coulisse hide icons only with this permission. Nothing is hidden until you turn it on.";
 "Open System Settings" = "Open System Settings";
@@ -99,9 +99,9 @@ Steps to view always hidden icons:
 "Hidden" = "Hidden";
 "Separator" = "Separator";
 "Always shown" = "Always shown";
-"Hold ⌘ and drag an icon left of the arrow to hide it." = "Hold ⌘ and drag an icon left of the arrow to hide it.";
+"Hold ⌘ and drag an icon left of the arrow to hide it." = "Hold ⌘ and drag an icon left of the Coulisse icon to hide it.";
 "Hold ⌘ and drag an icon left of the | separator to hide it." = "Hold ⌘ and drag an icon left of the | separator to hide it.";
-"Option-click the arrow to see always-hidden icons." = "Option-click the arrow to see always-hidden icons.";
+"Option-click the arrow to see always-hidden icons." = "Option-click the Coulisse icon to see always-hidden icons.";
 "Open Coulisse at login" = "Open Coulisse at login";
 "Could not update the login item" = "Could not update the login item";
 "Check System Settings > General > Login Items and make sure Coulisse is allowed." = "Check System Settings > General > Login Items and make sure Coulisse is allowed.";
@@ -110,7 +110,7 @@ Steps to view always hidden icons:
 "After %d seconds" = "After %d seconds";
 "After 1 minute" = "After 1 minute";
 "Always-hidden section" = "Always-hidden section";
-"A second group, left of the hidden icons, that stays hidden when you click the arrow." = "A second group, left of the hidden icons, that stays hidden when you click the arrow.";
+"A second group, left of the hidden icons, that stays hidden when you click the arrow." = "A second group, left of the hidden icons, that stays hidden when you click the Coulisse icon.";
 "Keyboard shortcut" = "Keyboard shortcut";
 "Type a Shortcut…" = "Type a Shortcut…";
 "Clear" = "Clear";
@@ -127,21 +127,21 @@ Steps to view always hidden icons:
 "Allowed" = "Allowed";
 "Off" = "Off";
 "Show all icons when the microphone or camera turns on" = "Show all icons when the microphone or camera turns on";
-"So you see which app is using it. Click the arrow to hide again." = "So you see which app is using it. Click the arrow to hide again.";
-"Fade the arrow when icons are hidden" = "Fade the arrow when icons are hidden";
-"The arrow turns almost invisible until you need it. It is still there to click." = "The arrow turns almost invisible until you need it. It is still there to click.";
-"Each preview shows the arrow with icons hidden, then shown." = "Each preview shows the arrow with icons hidden, then shown.";
+"So you see which app is using it. Click the arrow to hide again." = "So you see which app is using it. Click the Coulisse icon to hide again.";
+"Fade the arrow when icons are hidden" = "Fade the Coulisse icon when icons are hidden";
+"The arrow turns almost invisible until you need it. It is still there to click." = "The Coulisse icon turns almost invisible until you need it. It is still there to click.";
+"Each preview shows the arrow with icons hidden, then shown." = "Each preview shows the Coulisse icon with icons hidden, then shown.";
 "Show this window when Coulisse opens" = "Show this window when Coulisse opens";
 "Make room for icons while they are shown" = "Make room for icons while they are shown";
 "Hides the menus of the app you are using while hidden icons are shown, so more icons fit." = "Hides the menus of the app you are using while hidden icons are shown, so more icons fit.";
 "Reach icons behind the camera notch" = "Reach icons behind the camera notch";
-"Right-click the arrow to list icons the notch covers." = "Right-click the arrow to list icons the notch covers.";
+"Right-click the arrow to list icons the notch covers." = "Right-click the Coulisse icon to list icons the notch covers.";
 "Pause hiding while macOS shows Now Playing, Focus and similar items" = "Pause hiding while macOS shows Now Playing, Focus and similar items";
 "macOS 27 hides these items whenever an app hides icons. While one shows, Coulisse hides nothing." = "macOS 27 hides these items whenever an app hides icons. While one shows, Coulisse hides nothing.";
 "Seen on this Mac: %@." = "Seen on this Mac: %@.";
 "Hiding method" = "Hiding method";
 "macOS 27 visibility" = "macOS 27 visibility";
-"The arrow is the edge. Picked for your macOS version." = "The arrow is the edge. Picked for your macOS version.";
+"The arrow is the edge. Picked for your macOS version." = "The Coulisse icon is the edge. Picked for your macOS version.";
 "The | separator is the edge. Picked for your macOS version." = "The | separator is the edge. Picked for your macOS version.";
 "Version" = "Version";
 "Direct download" = "Direct download";
@@ -166,7 +166,7 @@ Steps to view always hidden icons:
 "Turn On" = "Turn On";
 "Pinned sections is off" = "Pinned sections is off";
 "Icons follow where macOS puts them. Turn on Pinned sections (beta) in Advanced to choose a section for each app." = "Icons follow where macOS puts them. Turn on Pinned sections (beta) in Advanced to choose a section for each app.";
-"Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar)." = "Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar).";
+"Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar)." = "Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the Coulisse icon moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar).";
 "No apps yet" = "No apps yet";
 "Apps with a menu bar icon appear here after the bar collapses once." = "Apps with a menu bar icon appear here after the bar collapses once.";
 
@@ -192,7 +192,7 @@ Steps to view always hidden icons:
 "Visible" = "Visible";
 "Show Everything" = "Show Everything";
 "Your menu bar is full" = "Your menu bar is full";
-"macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow." = "macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow.";
+"macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow." = "macOS moved the Coulisse icon into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the Coulisse icon in view, move some icons to the left of the Coulisse icon.";
 "Some icons are in the « button" = "Some icons are in the « button";
 "Some icons do not fit in the menu bar, so macOS moved them into its own « button. Click « to see them. To make room, move icons you rarely use to the always-hidden section." = "Some icons do not fit in the menu bar, so macOS moved them into its own « button. Click « to see them. To make room, move icons you rarely use to the always-hidden section.";
 "Also used by %@" = "Also used by %@";
@@ -201,7 +201,7 @@ Steps to view always hidden icons:
 "Show It" = "Show It";
 "Hide It" = "Hide It";
 "When an app adds a new icon" = "When an app adds a new icon";
-"Ask puts a dot on the arrow and keeps the icon shown until you choose." = "Ask puts a dot on the arrow and keeps the icon shown until you choose.";
+"Ask puts a dot on the arrow and keeps the icon shown until you choose." = "Ask puts a dot on the Coulisse icon and keeps the icon shown until you choose.";
 "NEW" = "NEW";
 "Not chosen yet" = "Not chosen yet";
 "Not chosen yet. Not running now." = "Not chosen yet. Not running now.";
@@ -225,7 +225,7 @@ Steps to view always hidden icons:
 "Show leaves a new icon where macOS puts it. Nothing is asked." = "Show leaves a new icon where macOS puts it. Nothing is asked.";
 "Hide moves a new icon to Hidden at once. Nothing is asked." = "Hide moves a new icon to Hidden at once. Nothing is asked.";
 "Find a hidden icon" = "Find a hidden icon";
-"Opens a search under the arrow. Type a few letters, then press Return to open that app's menu." = "Opens a search under the arrow. Type a few letters, then press Return to open that app's menu.";
+"Opens a search under the arrow. Type a few letters, then press Return to open that app's menu." = "Opens a search under the Coulisse icon. Type a few letters, then press Return to open that app's menu.";
 "Find a Hidden Icon..." = "Find a Hidden Icon...";
 "Open" = "Open";
 "Opening…" = "Opening…";
@@ -237,14 +237,14 @@ Steps to view always hidden icons:
 "Only hidden icons are listed. Shown icons are already one click away." = "Only hidden icons are listed. Shown icons are already one click away.";
 "No hidden icon matches \"%@\"" = "No hidden icon matches \"%@\"";
 "Nothing is hidden right now" = "Nothing is hidden right now";
-"Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings." = "Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings.";
+"Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings." = "Hold ⌘ and drag an icon left of the Coulisse icon, or pick sections in Settings.";
 "Open Menu Bar Apps" = "Open Menu Bar Apps";
 "It reads which apps are in the menu bar and opens their menus. It never reads what is on your screen." = "It reads which apps are in the menu bar and opens their menus. It never reads what is on your screen.";
 "%@ can't be opened from here" = "%@ can't be opened from here";
-"macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything." = "macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything.";
+"macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything." = "macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the Coulisse icon to show everything.";
 "Coulisse is not hiding icons right now" = "Coulisse is not hiding icons right now";
 "Every icon is already in the menu bar, so there is nothing to find. Open Settings to see why." = "Every icon is already in the menu bar, so there is nothing to find. Open Settings to see why.";
-"Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon." = "Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon.";
+"Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon." = "Its icon does not answer Accessibility. Click the Coulisse icon to show everything, then click its icon.";
 "Presenting" = "Presenting";
 "Paused" = "Paused";
 "Couldn't hide" = "Couldn't hide";
@@ -255,8 +255,8 @@ Steps to view always hidden icons:
 "Started by you. It stays on until you stop it." = "Started by you. It stays on until you stop it.";
 "Hidden now: 1 app" = "Hidden now: 1 app";
 "Hidden now: %d apps" = "Hidden now: %d apps";
-"1 sensitive app stays hidden even if you click the arrow" = "1 sensitive app stays hidden even if you click the arrow";
-"%d sensitive apps stay hidden even if you click the arrow" = "%d sensitive apps stay hidden even if you click the arrow";
+"1 sensitive app stays hidden even if you click the arrow" = "1 sensitive app stays hidden even if you click the Coulisse icon";
+"%d sensitive apps stay hidden even if you click the arrow" = "%d sensitive apps stay hidden even if you click the Coulisse icon";
 "Stop Presenting" = "Stop Presenting";
 "macOS's own items stay." = "macOS's own items stay.";
 "Hiding paused: camera or microphone in use" = "Hiding paused: camera or microphone in use";
@@ -278,26 +278,26 @@ Steps to view always hidden icons:
 "Turn on automatically" = "Turn on automatically";
 "When a display is mirrored." = "When a display is mirrored.";
 "Sensitive apps" = "Sensitive apps";
-"Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone.";
+"Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Stay hidden while presenting, even when you click the Coulisse icon, except while hiding is paused for the camera or microphone.";
 "Every third-party app icon is hidden. macOS's own items stay." = "Every third-party app icon is hidden. macOS's own items stay.";
 "Click Presenting to see how many apps are hidden, or to stop." = "Click Presenting to see how many apps are hidden, or to stop.";
 "If the camera or microphone turns on, hiding pauses once so macOS can show which app uses it." = "If the camera or microphone turns on, hiding pauses once so macOS can show which app uses it.";
 "Hiding keeps going when the camera or microphone turns on, as set in Settings." = "Hiding keeps going when the camera or microphone turns on, as set in Settings.";
 "Got it" = "Got it";
 "How it works" = "How it works";
-"Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored." = "Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored.";
+"Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored." = "Start it with the shortcut above, the Coulisse icon's right-click menu, or automatically when a display is mirrored.";
 "While it is on, every third-party app icon is hidden. macOS's own items stay. Reveal gestures and the new-app question wait." = "While it is on, every third-party app icon is hidden. macOS's own items stay. Reveal gestures and the new-app question wait.";
 "\"Find a hidden icon\" leaves sensitive apps out of its list too." = "\"Find a hidden icon\" leaves sensitive apps out of its list too.";
 "If \"Show all icons when the microphone or camera turns on\" is on, a camera or microphone that turns on while you present pauses hiding once, so macOS can show which app uses it. Nothing is hidden meanwhile, sensitive apps included. Hiding resumes when you click Hide again or collapse the bar, or when the camera and microphone turn off. A camera or microphone already on when you start does not pause it. With the switch off, hiding never pauses." = "If \"Show all icons when the microphone or camera turns on\" is on, a camera or microphone that turns on while you present pauses hiding once, so macOS can show which app uses it. Nothing is hidden meanwhile, sensitive apps included. Hiding resumes when you click Hide again or collapse the bar, or when the camera and microphone turn off. A camera or microphone already on when you start does not pause it. With the switch off, hiding never pauses.";
 "Stop it from the Presenting capsule, the shortcut, or the right-click menu. An automatic start also ends when mirroring stops." = "Stop it from the Presenting capsule, the shortcut, or the right-click menu. An automatic start also ends when mirroring stops.";
 "Edit..." = "Edit...";
 "None" = "None";
-"Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone.";
+"Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Choose the apps that stay hidden while presenting, even when you click the Coulisse icon, except while hiding is paused for the camera or microphone.";
 "Apps with a menu bar icon appear here once Coulisse has seen them." = "Apps with a menu bar icon appear here once Coulisse has seen them.";
-"Right-click on the arrow" = "Right-click on the arrow";
+"Right-click on the arrow" = "Right-click on the Coulisse icon";
 "Show menu" = "Show menu";
 "Show always-hidden icons" = "Show always-hidden icons";
-"Option-right-click the arrow to open the menu." = "Option-right-click the arrow to open the menu.";
+"Option-right-click the arrow to open the menu." = "Option-right-click the Coulisse icon to open the menu.";
 "Coulisse %@ is running. Quit it and switch to this version?" = "Coulisse %@ is running. Quit it and switch to this version?";
 "Only one Coulisse can run at a time. The older version stays where it is until you choose otherwise." = "Only one Coulisse can run at a time. The older version stays where it is until you choose otherwise.";
 "Coulisse could not move the App Store copy to the Trash" = "Coulisse could not move the App Store copy to the Trash";
@@ -305,21 +305,21 @@ Steps to view always hidden icons:
 "a temporary folder" = "a temporary folder";
 "Quit this App Store version and move it to the Trash first. Homebrew does not install over it." = "Quit this App Store version and move it to the Trash first. Homebrew does not install over it.";
 "Hiding is paused" = "Hiding is paused";
-"macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there." = "macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there.";
+"macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there." = "macOS hides these icons whatever Coulisse allows: %@. They sit right of the Coulisse icon, so the pause switch in Advanced keeps everything visible while they are there.";
 "icons with no name" = "icons with no name";
 "Nothing to hide" = "Nothing to hide";
-"Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide." = "Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide.";
+"Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide." = "Every icon is right of the Coulisse icon, so there is nothing to hide. Hold Command and drag the Coulisse icon to the right of the icons you want to hide.";
 
 "Based on Hidden Bar" = "Based on Hidden Bar";
 
 /* Coulisse: icon window */
-"Click on the arrow" = "Click on the arrow";
+"Click on the arrow" = "Click on the Coulisse icon";
 "Automatic" = "Automatic";
 "Open the icon window" = "Open the icon window";
 "Expand the bar" = "Expand the bar";
 "Opens the icon window when the menu bar has no room for every icon, else expands the bar." = "Opens the icon window when the menu bar has no room for every icon, else expands the bar.";
-"Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar." = "Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar.";
-"Hidden icons come back in the menu bar. Right-click the arrow for the icon window." = "Hidden icons come back in the menu bar. Right-click the arrow for the icon window.";
+"Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar." = "Hidden icons open in a small window under the Coulisse icon. Shift-click the Coulisse icon to expand the bar.";
+"Hidden icons come back in the menu bar. Right-click the arrow for the icon window." = "Hidden icons come back in the menu bar. Right-click the Coulisse icon for the icon window.";
 "Show Icon Window" = "Show Icon Window";
 "Hidden icons" = "Hidden icons";
 "Click an icon to open its menu." = "Click an icon to open its menu.";
@@ -394,15 +394,15 @@ Steps to view always hidden icons:
 "Curtain" = "Curtain";
 "Search hidden icons" = "Search hidden icons";
 "Right-click: section" = "Right-click: section";
-"Shift-click the arrow does the same." = "Shift-click the arrow does the same.";
-"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow.";
+"Shift-click the arrow does the same." = "Shift-click the Coulisse icon does the same.";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse icon.";
 "Make room" = "Make room";
 
 /* Coulisse: keep the arrow visible */
-"Keep the arrow visible" = "Keep the arrow visible";
-"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back.";
-"Coulisse made room for its arrow" = "Coulisse made room for its arrow";
-"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them.";
+"Keep the arrow visible" = "Keep the Coulisse icon visible";
+"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "When the menu bar is full, macOS puts the Coulisse icon in its « button. Coulisse then hides the shown icon next to the Coulisse icon until the Coulisse icon is back.";
+"Coulisse made room for its arrow" = "Coulisse made room for its icon";
+"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "Your menu bar was full, so macOS had put the Coulisse icon in its « button. These icons are hidden now: %@. Click the Coulisse icon to reach them.";
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "Coulisse icon";

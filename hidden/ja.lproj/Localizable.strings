@@ -26,10 +26,10 @@
 3. 最後はOption(⌥)キーを押しながら「＞」をクリックすると，半透明「｜」より左にあるアイコンが常に非表示される．
 （もう一回Option(⌥)キーを押しながら「＞」をクリックすると，常に非表示されたアイコンが表示される）
 ";
-"Show all icons while macOS would also hide one right of the arrow" = "矢印の右側にあるアイコンを macOS が非表示にしようとしている間は、すべてのアイコンを表示";
+"Show all icons while macOS would also hide one right of the arrow" = "Coulisseアイコンの右側にあるアイコンを macOS が非表示にしようとしている間は、すべてのアイコンを表示";
 "Check for Updates..." = "アップデートを確認...";
 "Automatically check for updates" = "アップデートを自動的に確認";
-"Arrow style" = "矢印のスタイル";
+"Arrow style" = "Coulisseアイコンのスタイル";
 "Arrow" = "矢印";
 "Chevron" = "シェブロン";
 "Dot" = "ドット";
@@ -42,7 +42,7 @@
 「常に非表示」機能を使うと、アイコンをすっきり整理できます。設定方法は次のとおりです。
 有効にする手順:
 1. 常に非表示の「|」（半透明のカラーバー）を有効にします。
-2. ⌘ を押しながら矢印の左側へドラッグし、消したいアイコンをそのバーの左側へ移動します。
+2. ⌘ を押しながらCoulisseアイコンの左側へドラッグし、消したいアイコンをそのバーの左側へ移動します。
 3. 最後に、⌥ Option を押しながら折りたたみ「<」アイコンをクリックすると、アイコンが消えます。
 常に非表示のアイコンを表示する手順:
 1. もう一度、Option を押しながら「<」アイコンをクリックすると表示されます。同じ操作を繰り返すと、この機能が再び有効になります。お楽しみください 😉!
@@ -55,8 +55,8 @@
 "Advanced" = "詳細設定";
 "About" = "情報";
 "Coulisse is working" = "Coulisse は動作中です";
-"Click the arrow in the menu bar, or press %@, to show hidden icons." = "メニューバーの矢印をクリックするか %@ を押すと、非表示のアイコンが表示されます。";
-"Click the arrow in the menu bar to show hidden icons." = "メニューバーの矢印をクリックすると、非表示のアイコンが表示されます。";
+"Click the arrow in the menu bar, or press %@, to show hidden icons." = "メニューバーのCoulisseアイコンをクリックするか %@ を押すと、非表示のアイコンが表示されます。";
+"Click the arrow in the menu bar to show hidden icons." = "メニューバーのCoulisseアイコンをクリックすると、非表示のアイコンが表示されます。";
 "Coulisse needs Accessibility access" = "Coulisse にはアクセシビリティへのアクセスが必要です";
 "macOS 27 lets Coulisse hide icons only with this permission. Nothing is hidden until you turn it on." = "macOS 27 では、この権限がある場合にのみ Coulisse がアイコンを非表示にできます。オンにするまで何も非表示になりません。";
 "Open System Settings" = "システム設定を開く";
@@ -71,9 +71,9 @@
 "Hidden" = "非表示";
 "Separator" = "区切り";
 "Always shown" = "常に表示";
-"Hold ⌘ and drag an icon left of the arrow to hide it." = "⌘ を押しながらアイコンを矢印の左側にドラッグすると、非表示になります。";
+"Hold ⌘ and drag an icon left of the arrow to hide it." = "⌘ を押しながらアイコンをCoulisseアイコンの左側にドラッグすると、非表示になります。";
 "Hold ⌘ and drag an icon left of the | separator to hide it." = "⌘ を押しながらアイコンを | 区切りの左側にドラッグすると、非表示になります。";
-"Option-click the arrow to see always-hidden icons." = "矢印を Option を押しながらクリックすると、常に非表示のアイコンを表示します。";
+"Option-click the arrow to see always-hidden icons." = "Coulisseアイコンを Option を押しながらクリックすると、常に非表示のアイコンを表示します。";
 "Open Coulisse at login" = "ログイン時に Coulisse を開く";
 "Could not update the login item" = "ログイン項目を更新できませんでした";
 "Check System Settings > General > Login Items and make sure Coulisse is allowed." = "システム設定 > 一般 > ログイン項目 を開き、Coulisse が許可されていることを確認してください。";
@@ -82,7 +82,7 @@
 "After %d seconds" = "%d 秒後";
 "After 1 minute" = "1 分後";
 "Always-hidden section" = "常に非表示セクション";
-"A second group, left of the hidden icons, that stays hidden when you click the arrow." = "非表示のアイコンの左側にある 2 つ目のグループです。矢印をクリックしても非表示のままです。";
+"A second group, left of the hidden icons, that stays hidden when you click the arrow." = "非表示のアイコンの左側にある 2 つ目のグループです。Coulisseアイコンをクリックしても非表示のままです。";
 "Keyboard shortcut" = "キーボードショートカット";
 "Type a Shortcut…" = "ショートカットを入力…";
 "Clear" = "消去";
@@ -99,21 +99,21 @@
 "Allowed" = "許可済み";
 "Off" = "オフ";
 "Show all icons when the microphone or camera turns on" = "マイクまたはカメラがオンになったらすべてのアイコンを表示";
-"So you see which app is using it. Click the arrow to hide again." = "どのアプリが使用しているかを確認できます。矢印をクリックすると、再び非表示になります。";
-"Fade the arrow when icons are hidden" = "アイコンが非表示のとき矢印をフェードさせる";
-"The arrow turns almost invisible until you need it. It is still there to click." = "必要になるまで矢印はほとんど見えなくなります。クリックはできます。";
-"Each preview shows the arrow with icons hidden, then shown." = "各プレビューには、アイコンを非表示にした状態と表示した状態の矢印が表示されます。";
+"So you see which app is using it. Click the arrow to hide again." = "どのアプリが使用しているかを確認できます。Coulisseアイコンをクリックすると、再び非表示になります。";
+"Fade the arrow when icons are hidden" = "アイコンが非表示のときCoulisseアイコンをフェードさせる";
+"The arrow turns almost invisible until you need it. It is still there to click." = "必要になるまでCoulisseアイコンはほとんど見えなくなります。クリックはできます。";
+"Each preview shows the arrow with icons hidden, then shown." = "各プレビューには、アイコンを非表示にした状態と表示した状態のCoulisseアイコンが表示されます。";
 "Show this window when Coulisse opens" = "Coulisse を開いたときにこのウインドウを表示";
 "Make room for icons while they are shown" = "アイコン表示中にスペースを確保";
 "Hides the menus of the app you are using while hidden icons are shown, so more icons fit." = "非表示のアイコンを表示している間、使用中のアプリのメニューを隠して、より多くのアイコンが収まるようにします。";
 "Reach icons behind the camera notch" = "カメラのノッチの裏にあるアイコンを操作";
-"Right-click the arrow to list icons the notch covers." = "矢印を右クリックすると、ノッチで隠れているアイコンが一覧表示されます。";
+"Right-click the arrow to list icons the notch covers." = "Coulisseアイコンを右クリックすると、ノッチで隠れているアイコンが一覧表示されます。";
 "Pause hiding while macOS shows Now Playing, Focus and similar items" = "macOS が「再生中」や集中モードなどの項目を表示している間は、非表示を一時停止";
 "macOS 27 hides these items whenever an app hides icons. While one shows, Coulisse hides nothing." = "macOS 27 では、アプリがアイコンを非表示にするたびに、これらの項目も非表示になります。いずれかが表示されている間、Coulisse は何も非表示にしません。";
 "Seen on this Mac: %@." = "この Mac で確認済み: %@。";
 "Hiding method" = "非表示の方式";
 "macOS 27 visibility" = "macOS 27 での表示";
-"The arrow is the edge. Picked for your macOS version." = "矢印が境界です。お使いの macOS のバージョンに合わせて選択されています。";
+"The arrow is the edge. Picked for your macOS version." = "Coulisseアイコンが境界です。お使いの macOS のバージョンに合わせて選択されています。";
 "The | separator is the edge. Picked for your macOS version." = "| 区切りが境界です。お使いの macOS のバージョンに合わせて選択されています。";
 "Version" = "バージョン";
 "Direct download" = "直接ダウンロード";
@@ -138,7 +138,7 @@
 "Turn On" = "オンにする";
 "Pinned sections is off" = "セクションの固定はオフです";
 "Icons follow where macOS puts them. Turn on Pinned sections (beta) in Advanced to choose a section for each app." = "アイコンは macOS が配置した場所に従います。アプリごとにセクションを選ぶには、「詳細設定」で「セクションの固定（ベータ）」をオンにしてください。";
-"Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar)." = "各アプリは選んだセクションにとどまり、再起動後も維持されます。アイコンを ⌘ を押しながら矢印の向こう側へドラッグしても移動できます。「ドラッグを無視」にすると、アイコンが自動的に移動する場合（SwiftBar、BitBar）でも、アプリはそのセクションに保持されます。";
+"Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar)." = "各アプリは選んだセクションにとどまり、再起動後も維持されます。アイコンを ⌘ を押しながらCoulisseアイコンの向こう側へドラッグしても移動できます。「ドラッグを無視」にすると、アイコンが自動的に移動する場合（SwiftBar、BitBar）でも、アプリはそのセクションに保持されます。";
 "No apps yet" = "まだアプリがありません";
 "Apps with a menu bar icon appear here after the bar collapses once." = "メニューバーアイコンを持つアプリは、バーを一度折りたたむとここに表示されます。";
 
@@ -164,7 +164,7 @@
 "Visible" = "表示";
 "Show Everything" = "すべて表示";
 "Your menu bar is full" = "メニューバーがいっぱいです";
-"macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow." = "macOS が Coulisse の矢印を « ボタンの中に移動しました。« をクリックして開くか、Coulisse のホットキーを使ってください。矢印を表示したままにするには、一部のアイコンを矢印の左側に移動してください。";
+"macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow." = "macOS が Coulisse のCoulisseアイコンを « ボタンの中に移動しました。« をクリックして開くか、Coulisse のホットキーを使ってください。Coulisseアイコンを表示したままにするには、一部のアイコンをCoulisseアイコンの左側に移動してください。";
 "Some icons are in the « button" = "一部のアイコンは « ボタンの中にあります";
 "Some icons do not fit in the menu bar, so macOS moved them into its own « button. Click « to see them. To make room, move icons you rarely use to the always-hidden section." = "一部のアイコンがメニューバーに収まらないため、macOS が専用の « ボタンに移動しました。« をクリックすると表示されます。スペースを空けるには、あまり使わないアイコンを常に非表示セクションに移動してください。";
 "Also used by %@" = "%@ でも使用中";
@@ -173,7 +173,7 @@
 "Show It" = "表示する";
 "Hide It" = "非表示にする";
 "When an app adds a new icon" = "アプリが新しいアイコンを追加したとき";
-"Ask puts a dot on the arrow and keeps the icon shown until you choose." = "「確認する」を選ぶと、矢印にドットが付き、選ぶまでアイコンは表示されたままになります。";
+"Ask puts a dot on the arrow and keeps the icon shown until you choose." = "「確認する」を選ぶと、Coulisseアイコンにドットが付き、選ぶまでアイコンは表示されたままになります。";
 "NEW" = "新規";
 "Not chosen yet" = "未選択";
 "Not chosen yet. Not running now." = "未選択。現在実行されていません。";
@@ -198,7 +198,7 @@
 "Show leaves a new icon where macOS puts it. Nothing is asked." = "「表示」を選ぶと、新しいアイコンは macOS が配置した場所に置かれます。確認は行われません。";
 "Hide moves a new icon to Hidden at once. Nothing is asked." = "「非表示」を選ぶと、新しいアイコンはすぐに「非表示」に移動します。確認は行われません。";
 "Find a hidden icon" = "非表示のアイコンを探す";
-"Opens a search under the arrow. Type a few letters, then press Return to open that app's menu." = "矢印の下に検索フィールドを開きます。数文字入力して Return キーを押すと、そのアプリのメニューが開きます。";
+"Opens a search under the arrow. Type a few letters, then press Return to open that app's menu." = "Coulisseアイコンの下に検索フィールドを開きます。数文字入力して Return キーを押すと、そのアプリのメニューが開きます。";
 "Find a Hidden Icon..." = "非表示のアイコンを探す...";
 "Open" = "開く";
 "Opening…" = "開いています…";
@@ -211,14 +211,14 @@
 "Only hidden icons are listed. Shown icons are already one click away." = "非表示のアイコンだけが一覧に表示されます。表示中のアイコンは、すでにワンクリックで操作できます。";
 "No hidden icon matches \"%@\"" = "\"%@\" に一致する非表示のアイコンはありません";
 "Nothing is hidden right now" = "現在、非表示のものはありません";
-"Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings." = "⌘ を押しながらアイコンを矢印の左側にドラッグするか、設定でセクションを選んでください。";
+"Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings." = "⌘ を押しながらアイコンをCoulisseアイコンの左側にドラッグするか、設定でセクションを選んでください。";
 "Open Menu Bar Apps" = "メニューバーのアプリを開く";
 "It reads which apps are in the menu bar and opens their menus. It never reads what is on your screen." = "メニューバーにあるアプリを読み取り、そのメニューを開きます。画面に表示されている内容は読み取りません。";
 "%@ can't be opened from here" = "%@ はここから開けません";
-"macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything." = "Coulisse がアイコンを非表示にしている間、macOS は集中モード、Siri、「再生中」を非表示にします。矢印をクリックすると、すべて表示されます。";
+"macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything." = "Coulisse がアイコンを非表示にしている間、macOS は集中モード、Siri、「再生中」を非表示にします。Coulisseアイコンをクリックすると、すべて表示されます。";
 "Coulisse is not hiding icons right now" = "Coulisse は現在アイコンを非表示にしていません";
 "Every icon is already in the menu bar, so there is nothing to find. Open Settings to see why." = "すべてのアイコンがすでにメニューバーにあるため、探すものはありません。理由は「設定」で確認してください。";
-"Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon." = "このアイコンはアクセシビリティに応答しません。矢印をクリックしてすべて表示してから、そのアイコンをクリックしてください。";
+"Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon." = "このアイコンはアクセシビリティに応答しません。Coulisseアイコンをクリックしてすべて表示してから、そのアイコンをクリックしてください。";
 "Presenting" = "プレゼン中";
 "Paused" = "一時停止中";
 "Couldn't hide" = "非表示にできませんでした";
@@ -229,8 +229,8 @@
 "Started by you. It stays on until you stop it." = "手動で開始しました。停止するまでオンのままです。";
 "Hidden now: 1 app" = "現在非表示: 1 件のアプリ";
 "Hidden now: %d apps" = "現在非表示: %d 件のアプリ";
-"1 sensitive app stays hidden even if you click the arrow" = "機密性の高いアプリ 1 件は、矢印をクリックしても非表示のままです";
-"%d sensitive apps stay hidden even if you click the arrow" = "機密性の高いアプリ %d 件は、矢印をクリックしても非表示のままです";
+"1 sensitive app stays hidden even if you click the arrow" = "機密性の高いアプリ 1 件は、Coulisseアイコンをクリックしても非表示のままです";
+"%d sensitive apps stay hidden even if you click the arrow" = "機密性の高いアプリ %d 件は、Coulisseアイコンをクリックしても非表示のままです";
 "Stop Presenting" = "プレゼンを停止";
 "macOS's own items stay." = "macOS 標準の項目は表示されたままです。";
 "Hiding paused: camera or microphone in use" = "非表示を一時停止中: カメラまたはマイクを使用中";
@@ -253,26 +253,26 @@
 "Turn on automatically" = "自動的にオンにする";
 "When a display is mirrored." = "ディスプレイがミラーリングされているとき。";
 "Sensitive apps" = "機密性の高いアプリ";
-"Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "プレゼン中は、矢印をクリックしても非表示のままになります。ただし、カメラまたはマイクのために非表示が一時停止されている間は除きます。";
+"Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "プレゼン中は、Coulisseアイコンをクリックしても非表示のままになります。ただし、カメラまたはマイクのために非表示が一時停止されている間は除きます。";
 "Every third-party app icon is hidden. macOS's own items stay." = "サードパーティ製アプリのアイコンはすべて非表示になります。macOS 標準の項目は表示されたままです。";
 "Click Presenting to see how many apps are hidden, or to stop." = "「プレゼン中」をクリックすると、非表示のアプリの数を確認したり、停止したりできます。";
 "If the camera or microphone turns on, hiding pauses once so macOS can show which app uses it." = "カメラまたはマイクがオンになると、macOS がどのアプリが使用しているかを表示できるよう、非表示が一度だけ一時停止されます。";
 "Hiding keeps going when the camera or microphone turns on, as set in Settings." = "設定のとおり、カメラまたはマイクがオンになっても非表示は続きます。";
 "Got it" = "了解";
 "How it works" = "しくみ";
-"Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored." = "上のショートカット、矢印の右クリックメニュー、またはディスプレイのミラーリング時の自動開始で開始できます。";
+"Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored." = "上のショートカット、Coulisseアイコンの右クリックメニュー、またはディスプレイのミラーリング時の自動開始で開始できます。";
 "While it is on, every third-party app icon is hidden. macOS's own items stay. Reveal gestures and the new-app question wait." = "オンの間、サードパーティ製アプリのアイコンはすべて非表示になります。macOS 標準の項目は表示されたままです。表示のジェスチャと新しいアプリの確認は待機します。";
 "\"Find a hidden icon\" leaves sensitive apps out of its list too." = "\"非表示のアイコンを探す\" では、機密性の高いアプリも一覧から除外されます。";
 "If \"Show all icons when the microphone or camera turns on\" is on, a camera or microphone that turns on while you present pauses hiding once, so macOS can show which app uses it. Nothing is hidden meanwhile, sensitive apps included. Hiding resumes when you click Hide again or collapse the bar, or when the camera and microphone turn off. A camera or microphone already on when you start does not pause it. With the switch off, hiding never pauses." = "\"マイクまたはカメラがオンになったらすべてのアイコンを表示\" がオンの場合、プレゼン中にカメラまたはマイクがオンになると、macOS がどのアプリが使用しているかを表示できるよう、非表示が一度だけ一時停止されます。その間は、機密性の高いアプリを含め、何も非表示になりません。「もう一度非表示にする」をクリックするか、バーを折りたたむか、カメラとマイクがオフになると、非表示が再開されます。開始時にすでにカメラまたはマイクがオンの場合は、一時停止されません。スイッチがオフの場合、非表示が一時停止されることはありません。";
 "Stop it from the Presenting capsule, the shortcut, or the right-click menu. An automatic start also ends when mirroring stops." = "「プレゼン中」カプセル、ショートカット、または右クリックメニューから停止できます。自動で開始した場合は、ミラーリングが止まると終了します。";
 "Edit..." = "編集...";
 "None" = "なし";
-"Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "プレゼン中、矢印をクリックしても非表示のままにするアプリを選びます。ただし、カメラまたはマイクのために非表示が一時停止されている間は除きます。";
+"Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "プレゼン中、Coulisseアイコンをクリックしても非表示のままにするアプリを選びます。ただし、カメラまたはマイクのために非表示が一時停止されている間は除きます。";
 "Apps with a menu bar icon appear here once Coulisse has seen them." = "メニューバーアイコンを持つアプリは、Coulisse が検出するとここに表示されます。";
-"Right-click on the arrow" = "矢印を右クリック";
+"Right-click on the arrow" = "Coulisseアイコンを右クリック";
 "Show menu" = "メニューを表示";
 "Show always-hidden icons" = "常に非表示のアイコンを表示";
-"Option-right-click the arrow to open the menu." = "矢印を Option を押しながら右クリックすると、メニューが開きます。";
+"Option-right-click the arrow to open the menu." = "Coulisseアイコンを Option を押しながら右クリックすると、メニューが開きます。";
 "Coulisse from the App Store is running. Quit it and switch to this version?" = "App Store 版の Coulisse が実行中です。終了してこのバージョンに切り替えますか？";
 "Only one Coulisse can run at a time. The App Store version stays installed until you choose otherwise." = "Coulisse は同時に 1 つしか実行できません。ほかを選ぶまで、App Store 版はインストールされたままです。";
 "Coulisse %@ is running. Quit it and switch to this version?" = "Coulisse %@ が実行中です。終了してこのバージョンに切り替えますか？";
@@ -305,21 +305,21 @@
 "Or install it with Homebrew:" = "または Homebrew でインストール:";
 "Quit this App Store version and move it to the Trash first. Homebrew does not install over it." = "先にこの App Store 版を終了し、ゴミ箱に入れてください。Homebrew では上書きインストールできません。";
 "Hiding is paused" = "非表示は一時停止中です";
-"macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there." = "Coulisse が許可していても、macOS は次のアイコンを非表示にします：%@。これらは矢印の右側にあるため、「詳細設定」の一時停止スイッチにより、それらがある間はすべてが表示されたままになります。";
+"macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there." = "Coulisse が許可していても、macOS は次のアイコンを非表示にします：%@。これらはCoulisseアイコンの右側にあるため、「詳細設定」の一時停止スイッチにより、それらがある間はすべてが表示されたままになります。";
 "icons with no name" = "名前のないアイコン";
 "Nothing to hide" = "非表示にするものがありません";
-"Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide." = "すべてのアイコンが矢印の右側にあるため、非表示にするものがありません。Command キーを押しながら、矢印を非表示にしたいアイコンの右側にドラッグしてください。";
+"Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide." = "すべてのアイコンがCoulisseアイコンの右側にあるため、非表示にするものがありません。Command キーを押しながら、Coulisseアイコンを非表示にしたいアイコンの右側にドラッグしてください。";
 
 "Based on Hidden Bar" = "Hidden Bar がベース";
 
 /* Coulisse: icon window */
-"Click on the arrow" = "矢印のクリック";
+"Click on the arrow" = "Coulisseアイコンのクリック";
 "Automatic" = "自動";
 "Open the icon window" = "アイコンウインドウを開く";
 "Expand the bar" = "バーを展開";
 "Opens the icon window when the menu bar has no room for every icon, else expands the bar." = "メニューバーにすべてのアイコンを表示する余地がないときはアイコンウインドウを開き、それ以外はバーを展開します。";
-"Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar." = "隠したアイコンは矢印の下の小さなウインドウに表示されます。Shiftキーを押しながら矢印をクリックするとバーを展開します。";
-"Hidden icons come back in the menu bar. Right-click the arrow for the icon window." = "隠したアイコンはメニューバーに戻ります。矢印を右クリックするとアイコンウインドウを開けます。";
+"Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar." = "隠したアイコンはCoulisseアイコンの下の小さなウインドウに表示されます。Shiftキーを押しながらCoulisseアイコンをクリックするとバーを展開します。";
+"Hidden icons come back in the menu bar. Right-click the arrow for the icon window." = "隠したアイコンはメニューバーに戻ります。Coulisseアイコンを右クリックするとアイコンウインドウを開けます。";
 "Show Icon Window" = "アイコンウインドウを表示";
 "Hidden icons" = "隠したアイコン";
 "Click an icon to open its menu." = "アイコンをクリックするとそのメニューが開きます。";
@@ -394,15 +394,15 @@
 "Curtain" = "カーテン";
 "Search hidden icons" = "隠したアイコンを検索";
 "Right-click: section" = "右クリック：セクション";
-"Shift-click the arrow does the same." = "Shiftキーを押しながら矢印をクリックしても同じです。";
-"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "メニューバーがいっぱいです：macOSが一部のアイコンをCoulisseの矢印の隣にある独自の«ボタンにしまっています。";
+"Shift-click the arrow does the same." = "Shiftキーを押しながらCoulisseアイコンをクリックしても同じです。";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "メニューバーがいっぱいです：macOSが一部のアイコンをCoulisseアイコンの隣にある独自の«ボタンにしまっています。";
 "Make room" = "スペースを空ける";
 
 /* Coulisse: keep the arrow visible */
-"Keep the arrow visible" = "矢印を常に表示";
-"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "メニューバーがいっぱいになると、macOSは矢印を独自の«ボタンにしまいます。そのときCoulisseは矢印が戻るまで、矢印の隣にある表示中のアイコンを隠します。";
-"Coulisse made room for its arrow" = "Coulisseが矢印のためにスペースを空けました";
-"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "メニューバーがいっぱいだったため、macOSがCoulisseの矢印を«ボタンにしまっていました。次のアイコンを隠しました：%@。矢印をクリックすると表示できます。";
+"Keep the arrow visible" = "Coulisseアイコンを常に表示";
+"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "メニューバーがいっぱいになると、macOSはCoulisseアイコンを独自の«ボタンにしまいます。そのときCoulisseはCoulisseアイコンが戻るまで、Coulisseアイコンの隣にある表示中のアイコンを隠します。";
+"Coulisse made room for its arrow" = "CoulisseがCoulisseアイコンのためにスペースを空けました";
+"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "メニューバーがいっぱいだったため、macOSがCoulisseアイコンを«ボタンにしまっていました。次のアイコンを隠しました：%@。Coulisseアイコンをクリックすると表示できます。";
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "Coulisseのアイコン";

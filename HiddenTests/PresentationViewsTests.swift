@@ -70,7 +70,7 @@ final class PresentationViewsTests: XCTestCase {
         XCTAssertNotNil(control(UserDefaults.Key.presentationSensitiveApps, in: all), "the Edit button carries the key")
         XCTAssertNotNil(control(UserDefaults.Key.presentationShortcut, in: all), "the recorder button carries the key")
         XCTAssertTrue(texts(all).contains("How it works"), "the how-it-works block heads the group's footnote")
-        XCTAssertTrue(texts(all).contains("Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone."),
+        XCTAssertTrue(texts(all).contains("Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone.".localized),
                       "the Sensitive apps caption carries the same exception")
     }
 
@@ -81,7 +81,7 @@ final class PresentationViewsTests: XCTestCase {
     func test_group_saysHowItWorks() throws {
         let all = texts(views())
         let lines = PreferencesViewController.howItWorksLines
-        for line in lines { XCTAssertTrue(all.contains(line), "missing: \(line)") }
+        for line in lines { XCTAssertTrue(all.contains(line.localized), "missing: \(line)") }
         let start = try XCTUnwrap(lines.first { $0.hasPrefix("Start it with") })
         XCTAssertTrue(start.contains("shortcut") && start.contains("right-click menu") && start.contains("display is mirrored"))
         let camera = try XCTUnwrap(lines.first { $0.contains("microphone or camera turns on") })
@@ -91,7 +91,7 @@ final class PresentationViewsTests: XCTestCase {
         XCTAssertTrue(stop.contains("capsule") && stop.contains("shortcut") && stop.contains("right-click menu") && stop.contains("mirroring stops"))
         XCTAssertEqual(Set(lines).count, lines.count, "no sentence repeats")
         let caption = "Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone."
-        XCTAssertTrue(all.contains(caption))
+        XCTAssertTrue(all.contains(caption.localized))
         XCTAssertFalse(lines.contains { $0.contains("even when you click the arrow") }, "the Sensitive apps caption says that once")
         XCTAssertFalse(all.contains { $0.hasPrefix("Sensitive apps stay hidden while presenting, except when") }, "the old footnote is folded in")
         for text in lines + ["How it works"] {
@@ -207,13 +207,13 @@ final class PresentationViewsTests: XCTestCase {
         let view = panel(.presenting, hidden: 11, stays: 3)
         let all = texts(Self.subviews(of: view))
         XCTAssertTrue(all.contains("Hidden now: 11 apps"))
-        XCTAssertTrue(all.contains("3 sensitive apps stay hidden even if you click the arrow"))
+        XCTAssertTrue(all.contains(String(format: "%d sensitive apps stay hidden even if you click the arrow".localized, 3)))
         XCTAssertFalse(Self.subviews(of: view).contains { $0 is PresentationChipFlow }, "no app chips on the shared screen")
         XCTAssertFalse(all.contains { $0.contains("App ") || $0.contains("more") }, "no names, no +N more")
 
         let one = texts(Self.subviews(of: panel(.presenting, hidden: 1, stays: 1)))
         XCTAssertTrue(one.contains("Hidden now: 1 app"))
-        XCTAssertTrue(one.contains("1 sensitive app stays hidden even if you click the arrow"))
+        XCTAssertTrue(one.contains("1 sensitive app stays hidden even if you click the arrow".localized))
         let none = texts(Self.subviews(of: panel(.presenting, hidden: 1, stays: 0)))
         XCTAssertFalse(none.contains { $0.contains("sensitive") }, "no lock row without sensitive apps")
     }

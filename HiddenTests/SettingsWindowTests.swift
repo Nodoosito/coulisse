@@ -652,7 +652,7 @@ final class SettingsWindowTests: XCTestCase {
         }
         XCTAssertGreaterThan(checked, 20)
         for line in PreferencesViewController.howItWorksLines {
-            XCTAssertTrue(checkedLines.contains(line), "How it works line was not checked: \(line)")
+            XCTAssertTrue(checkedLines.contains(line.localized), "How it works line was not checked: \(line)")
         }
     }
 

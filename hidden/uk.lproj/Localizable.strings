@@ -27,10 +27,10 @@
 Кроки для перегляду завжди схованих іконок:
 1. Знову натисніть на іконку “􀆊”, утримуючи ⌥ Option, для перегляду і повторіть дію для ввімкнення функції. Насолоджуйтесь 😉!
 ";
-"Show all icons while macOS would also hide one right of the arrow" = "Показувати всі піктограми, коли macOS приховав би також одну праворуч від стрілки";
+"Show all icons while macOS would also hide one right of the arrow" = "Показувати всі піктограми, коли macOS приховав би також одну праворуч від іконки Coulisse";
 "Check for Updates..." = "Перевірити наявність оновлень...";
 "Automatically check for updates" = "Автоматично перевіряти наявність оновлень";
-"Arrow style" = "Стиль стрілки";
+"Arrow style" = "Стиль іконки Coulisse";
 "Arrow" = "Стрілка";
 "Chevron" = "Шеврон";
 "Dot" = "Крапка";
@@ -43,7 +43,7 @@
 Використовуйте функцію «Завжди приховані», щоб тримати піктограми в порядку. Ось як її налаштувати
 Кроки для ввімкнення:
 1. Увімкніть завжди приховану «|» (напівпрозора смуга)
-2. Утримуючи ⌘, перетягніть її ліворуч від стрілки, потім перетягніть піктограми, які хочете приховати, ліворуч від цієї смуги.
+2. Утримуючи ⌘, перетягніть її ліворуч від іконки Coulisse, потім перетягніть піктограми, які хочете приховати, ліворуч від цієї смуги.
 3. Нарешті, утримуючи ⌥ Option, натисніть піктограму згортання «<», щоб вона зникла.
 Кроки для перегляду завжди прихованих піктограм:
 1. Натисніть піктограму «<» ще раз, утримуючи ⌥ Option, щоб переглянути, і повторіть дію, щоб ввімкнути функцію. Насолоджуйтесь 😉!
@@ -56,8 +56,8 @@
 "Advanced" = "Додатково";
 "About" = "Про програму";
 "Coulisse is working" = "Coulisse працює";
-"Click the arrow in the menu bar, or press %@, to show hidden icons." = "Натисніть стрілку в рядку меню або %@, щоб показати приховані піктограми.";
-"Click the arrow in the menu bar to show hidden icons." = "Натисніть стрілку в рядку меню, щоб показати приховані піктограми.";
+"Click the arrow in the menu bar, or press %@, to show hidden icons." = "Натисніть іконку Coulisse в рядку меню або %@, щоб показати приховані піктограми.";
+"Click the arrow in the menu bar to show hidden icons." = "Натисніть іконку Coulisse в рядку меню, щоб показати приховані піктограми.";
 "Coulisse needs Accessibility access" = "Coulisse потрібен дозвіл «Універсальний доступ»";
 "macOS 27 lets Coulisse hide icons only with this permission. Nothing is hidden until you turn it on." = "macOS 27 дозволяє Coulisse приховувати піктограми лише з цим дозволом. Нічого не буде приховано, доки ви його не ввімкнете.";
 "Open System Settings" = "Відкрити Системні налаштування";
@@ -72,9 +72,9 @@
 "Hidden" = "Приховані";
 "Separator" = "Роздільник";
 "Always shown" = "Завжди показані";
-"Hold ⌘ and drag an icon left of the arrow to hide it." = "Утримуючи ⌘, перетягніть піктограму ліворуч від стрілки, щоб приховати її.";
+"Hold ⌘ and drag an icon left of the arrow to hide it." = "Утримуючи ⌘, перетягніть піктограму ліворуч від іконки Coulisse, щоб приховати її.";
 "Hold ⌘ and drag an icon left of the | separator to hide it." = "Утримуючи ⌘, перетягніть піктограму ліворуч від роздільника |, щоб приховати її.";
-"Option-click the arrow to see always-hidden icons." = "Клацніть стрілку з ⌥ Option, щоб побачити завжди приховані піктограми.";
+"Option-click the arrow to see always-hidden icons." = "Клацніть іконку Coulisse з ⌥ Option, щоб побачити завжди приховані піктограми.";
 "Open Coulisse at login" = "Відкривати Coulisse під час входу";
 "Could not update the login item" = "Не вдалося оновити елемент входу";
 "Check System Settings > General > Login Items and make sure Coulisse is allowed." = "Перевірте Системні налаштування > Загальні > Елементи входу й переконайтеся, що Coulisse дозволено.";
@@ -83,7 +83,7 @@
 "After %d seconds" = "Через %d с";
 "After 1 minute" = "Через 1 хвилину";
 "Always-hidden section" = "Розділ завжди прихованих";
-"A second group, left of the hidden icons, that stays hidden when you click the arrow." = "Друга група, ліворуч від прихованих піктограм, що лишається прихованою, коли ви натискаєте стрілку.";
+"A second group, left of the hidden icons, that stays hidden when you click the arrow." = "Друга група, ліворуч від прихованих піктограм, що лишається прихованою, коли ви натискаєте іконку Coulisse.";
 "Keyboard shortcut" = "Комбінація клавіш";
 "Type a Shortcut…" = "Введіть комбінацію…";
 "Clear" = "Очистити";
@@ -100,21 +100,21 @@
 "Allowed" = "Дозволено";
 "Off" = "Вимкнено";
 "Show all icons when the microphone or camera turns on" = "Показувати всі піктограми, коли вмикається мікрофон або камера";
-"So you see which app is using it. Click the arrow to hide again." = "Щоб ви бачили, яка програма їх використовує. Натисніть стрілку, щоб знову приховати.";
-"Fade the arrow when icons are hidden" = "Притемнювати стрілку, коли піктограми приховано";
-"The arrow turns almost invisible until you need it. It is still there to click." = "Стрілка стає майже невидимою, доки не знадобиться. Її все одно можна натиснути.";
-"Each preview shows the arrow with icons hidden, then shown." = "Кожен перегляд показує стрілку з прихованими, а потім із показаними піктограмами.";
+"So you see which app is using it. Click the arrow to hide again." = "Щоб ви бачили, яка програма їх використовує. Натисніть іконку Coulisse, щоб знову приховати.";
+"Fade the arrow when icons are hidden" = "Притемнювати іконку Coulisse, коли піктограми приховано";
+"The arrow turns almost invisible until you need it. It is still there to click." = "Іконка Coulisse стає майже невидимою, доки не знадобиться. Її все одно можна натиснути.";
+"Each preview shows the arrow with icons hidden, then shown." = "Кожен перегляд показує іконку Coulisse з прихованими, а потім із показаними піктограмами.";
 "Show this window when Coulisse opens" = "Показувати це вікно під час відкриття Coulisse";
 "Make room for icons while they are shown" = "Звільняти місце для піктограм, поки вони показані";
 "Hides the menus of the app you are using while hidden icons are shown, so more icons fit." = "Приховує меню програми, якою ви користуєтеся, поки показано приховані піктограми, щоб вмістилося більше піктограм.";
 "Reach icons behind the camera notch" = "Доступ до піктограм за вирізом камери";
-"Right-click the arrow to list icons the notch covers." = "Клацніть стрілку правою кнопкою, щоб побачити піктограми, закриті вирізом.";
+"Right-click the arrow to list icons the notch covers." = "Клацніть іконку Coulisse правою кнопкою, щоб побачити піктограми, закриті вирізом.";
 "Pause hiding while macOS shows Now Playing, Focus and similar items" = "Призупиняти приховування, поки macOS показує «Зараз відтворюється», «Фокусування» та подібні елементи";
 "macOS 27 hides these items whenever an app hides icons. While one shows, Coulisse hides nothing." = "macOS 27 приховує ці елементи щоразу, коли програма приховує піктограми. Поки один із них показано, Coulisse нічого не приховує.";
 "Seen on this Mac: %@." = "Помічено на цьому Mac: %@.";
 "Hiding method" = "Спосіб приховування";
 "macOS 27 visibility" = "Видимість у macOS 27";
-"The arrow is the edge. Picked for your macOS version." = "Стрілка є межею. Вибрано для вашої версії macOS.";
+"The arrow is the edge. Picked for your macOS version." = "Іконка Coulisse є межею. Вибрано для вашої версії macOS.";
 "The | separator is the edge. Picked for your macOS version." = "Роздільник | є межею. Вибрано для вашої версії macOS.";
 "Version" = "Версія";
 "Direct download" = "Пряме завантаження";
@@ -139,7 +139,7 @@
 "Turn On" = "Увімкнути";
 "Pinned sections is off" = "Закріплені розділи вимкнено";
 "Icons follow where macOS puts them. Turn on Pinned sections (beta) in Advanced to choose a section for each app." = "Піктограми лишаються там, куди їх ставить macOS. Увімкніть «Закріплені розділи (бета)» у «Додатково», щоб вибрати розділ для кожної програми.";
-"Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar)." = "Кожна програма лишається в розділі, який ви виберете, також після перезапуску. Перетягування піктограми через стрілку з ⌘ теж переміщує її. «Ігнорувати перетягування» тримає програму в її розділі, навіть коли її піктограма переміщується сама (SwiftBar, BitBar).";
+"Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar)." = "Кожна програма лишається в розділі, який ви виберете, також після перезапуску. Перетягування піктограми через іконку Coulisse з ⌘ теж переміщує її. «Ігнорувати перетягування» тримає програму в її розділі, навіть коли її піктограма переміщується сама (SwiftBar, BitBar).";
 "No apps yet" = "Програм ще немає";
 "Apps with a menu bar icon appear here after the bar collapses once." = "Програми з піктограмою в рядку меню з’являються тут після першого згортання рядка.";
 
@@ -165,7 +165,7 @@
 "Visible" = "Видимі";
 "Show Everything" = "Показати все";
 "Your menu bar is full" = "Рядок меню заповнений";
-"macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow." = "Система macOS перемістила стрілку Coulisse до кнопки «. Натисніть «, щоб дістатися до неї, або скористайтеся гарячою клавішею Coulisse. Щоб стрілка залишалася на виду, перемістіть кілька піктограм ліворуч від стрілки.";
+"macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow." = "Система macOS перемістила іконку Coulisse до кнопки «. Натисніть «, щоб дістатися до неї, або скористайтеся гарячою клавішею Coulisse. Щоб іконка Coulisse залишалася на виду, перемістіть кілька піктограм ліворуч від іконки Coulisse.";
 "Some icons are in the « button" = "Деякі піктограми в кнопці «";
 "Some icons do not fit in the menu bar, so macOS moved them into its own « button. Click « to see them. To make room, move icons you rarely use to the always-hidden section." = "Деякі піктограми не вміщуються в рядок меню, тому система macOS перемістила їх до власної кнопки «. Натисніть «, щоб їх побачити. Щоб звільнити місце, перемістіть рідко вживані піктограми до розділу завжди прихованих.";
 "Also used by %@" = "Цю комбінацію також використовує %@";
@@ -174,7 +174,7 @@
 "Show It" = "Показати";
 "Hide It" = "Приховати";
 "When an app adds a new icon" = "Коли програма додає нову піктограму";
-"Ask puts a dot on the arrow and keeps the icon shown until you choose." = "«Запитати мене» ставить крапку на стрілці й лишає піктограму показаною, доки ви не виберете.";
+"Ask puts a dot on the arrow and keeps the icon shown until you choose." = "«Запитати мене» ставить крапку на іконці Coulisse й лишає піктограму показаною, доки ви не виберете.";
 "NEW" = "НОВЕ";
 "Not chosen yet" = "Ще не вибрано";
 "Not chosen yet. Not running now." = "Ще не вибрано. Зараз не запущено.";
@@ -199,7 +199,7 @@
 "Show leaves a new icon where macOS puts it. Nothing is asked." = "«Показати» залишає нову піктограму там, де її ставить macOS. Нічого не запитується.";
 "Hide moves a new icon to Hidden at once. Nothing is asked." = "«Приховати» одразу переміщує нову піктограму до прихованих. Нічого не запитується.";
 "Find a hidden icon" = "Знайти приховану піктограму";
-"Opens a search under the arrow. Type a few letters, then press Return to open that app's menu." = "Відкриває пошук під стрілкою. Введіть кілька літер, потім натисніть Return, щоб відкрити меню цієї програми.";
+"Opens a search under the arrow. Type a few letters, then press Return to open that app's menu." = "Відкриває пошук під іконкою Coulisse. Введіть кілька літер, потім натисніть Return, щоб відкрити меню цієї програми.";
 "Find a Hidden Icon..." = "Знайти приховану піктограму...";
 "Open" = "Відкрити";
 "Opening…" = "Відкриття…";
@@ -212,14 +212,14 @@
 "Only hidden icons are listed. Shown icons are already one click away." = "Показано лише приховані піктограми. Показані піктограми й так за один клік.";
 "No hidden icon matches \"%@\"" = "Жодна прихована піктограма не відповідає \"%@\"";
 "Nothing is hidden right now" = "Зараз нічого не приховано";
-"Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings." = "Утримуючи ⌘, перетягніть піктограму ліворуч від стрілки або виберіть розділи в Налаштуваннях.";
+"Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings." = "Утримуючи ⌘, перетягніть піктограму ліворуч від іконки Coulisse або виберіть розділи в Налаштуваннях.";
 "Open Menu Bar Apps" = "Відкрити програми рядка меню";
 "It reads which apps are in the menu bar and opens their menus. It never reads what is on your screen." = "Зчитує, які програми є в рядку меню, і відкриває їхні меню. Ніколи не зчитує те, що на вашому екрані.";
 "%@ can't be opened from here" = "%@ не можна відкрити звідси";
-"macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything." = "macOS приховує «Фокусування», Siri і «Зараз відтворюється» щоразу, коли Coulisse приховує піктограми. Натисніть стрілку, щоб показати все.";
+"macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything." = "macOS приховує «Фокусування», Siri і «Зараз відтворюється» щоразу, коли Coulisse приховує піктограми. Натисніть іконку Coulisse, щоб показати все.";
 "Coulisse is not hiding icons right now" = "Coulisse зараз не приховує піктограми";
 "Every icon is already in the menu bar, so there is nothing to find. Open Settings to see why." = "Усі піктограми вже в рядку меню, тож шукати нічого. Відкрийте Налаштування, щоб дізнатися чому.";
-"Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon." = "Її піктограма не відповідає на запити універсального доступу. Натисніть стрілку, щоб показати все, потім натисніть її піктограму.";
+"Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon." = "Її піктограма не відповідає на запити універсального доступу. Натисніть іконку Coulisse, щоб показати все, потім натисніть її піктограму.";
 "Presenting" = "Презентація";
 "Paused" = "Призупинено";
 "Couldn't hide" = "Не вдалося приховати";
@@ -230,8 +230,8 @@
 "Started by you. It stays on until you stop it." = "Запущено вами. Працює, доки ви його не зупините.";
 "Hidden now: 1 app" = "Приховано зараз: 1 програма";
 "Hidden now: %d apps" = "Приховано зараз: %d програм";
-"1 sensitive app stays hidden even if you click the arrow" = "1 чутлива програма лишається прихованою, навіть якщо натиснути стрілку";
-"%d sensitive apps stay hidden even if you click the arrow" = "%d чутливих програм лишаються прихованими, навіть якщо натиснути стрілку";
+"1 sensitive app stays hidden even if you click the arrow" = "1 чутлива програма лишається прихованою, навіть якщо натиснути іконку Coulisse";
+"%d sensitive apps stay hidden even if you click the arrow" = "%d чутливих програм лишаються прихованими, навіть якщо натиснути іконку Coulisse";
 "Stop Presenting" = "Зупинити презентацію";
 "macOS's own items stay." = "Власні елементи macOS лишаються.";
 "Hiding paused: camera or microphone in use" = "Приховування призупинено: використовується камера або мікрофон";
@@ -254,26 +254,26 @@
 "Turn on automatically" = "Вмикати автоматично";
 "When a display is mirrored." = "Коли дисплей дзеркально відображається.";
 "Sensitive apps" = "Чутливі програми";
-"Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Лишаються прихованими під час презентації, навіть якщо натиснути стрілку, окрім випадків, коли приховування призупинено через камеру або мікрофон.";
+"Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Лишаються прихованими під час презентації, навіть якщо натиснути іконку Coulisse, окрім випадків, коли приховування призупинено через камеру або мікрофон.";
 "Every third-party app icon is hidden. macOS's own items stay." = "Піктограми всіх сторонніх програм приховано. Власні елементи macOS лишаються.";
 "Click Presenting to see how many apps are hidden, or to stop." = "Натисніть «Презентація», щоб побачити, скільки програм приховано, або щоб зупинити.";
 "If the camera or microphone turns on, hiding pauses once so macOS can show which app uses it." = "Якщо вмикається камера або мікрофон, приховування один раз призупиняється, щоб macOS могла показати, яка програма їх використовує.";
 "Hiding keeps going when the camera or microphone turns on, as set in Settings." = "Приховування триває, коли вмикається камера або мікрофон, як налаштовано в Налаштуваннях.";
 "Got it" = "Зрозуміло";
 "How it works" = "Як це працює";
-"Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored." = "Запустіть його комбінацією вище, меню стрілки (клацання правою кнопкою) або автоматично, коли дисплей дзеркально відображається.";
+"Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored." = "Запустіть його комбінацією вище, меню іконки Coulisse (клацання правою кнопкою) або автоматично, коли дисплей дзеркально відображається.";
 "While it is on, every third-party app icon is hidden. macOS's own items stay. Reveal gestures and the new-app question wait." = "Поки його ввімкнено, піктограми всіх сторонніх програм приховано. Власні елементи macOS лишаються. Жести показу й запитання про нову програму чекають.";
 "\"Find a hidden icon\" leaves sensitive apps out of its list too." = "\"Знайти приховану піктограму\" також не включає чутливі програми до свого списку.";
 "If \"Show all icons when the microphone or camera turns on\" is on, a camera or microphone that turns on while you present pauses hiding once, so macOS can show which app uses it. Nothing is hidden meanwhile, sensitive apps included. Hiding resumes when you click Hide again or collapse the bar, or when the camera and microphone turn off. A camera or microphone already on when you start does not pause it. With the switch off, hiding never pauses." = "Якщо ввімкнено \"Показувати всі піктограми, коли вмикається мікрофон або камера\", камера або мікрофон, що вмикається під час презентації, один раз призупиняє приховування, щоб macOS могла показати, яка програма їх використовує. Тим часом нічого не приховано, зокрема й чутливі програми. Приховування відновлюється, коли ви натискаєте «Приховати знову» або згортаєте рядок, або коли камера й мікрофон вимикаються. Камера або мікрофон, уже ввімкнені на початку, приховування не призупиняють. Коли перемикач вимкнено, приховування ніколи не призупиняється.";
 "Stop it from the Presenting capsule, the shortcut, or the right-click menu. An automatic start also ends when mirroring stops." = "Зупиніть його з капсули «Презентація», комбінацією клавіш або меню правої кнопки. Автоматичний запуск також завершується, коли дзеркальне відображення припиняється.";
 "Edit..." = "Змінити...";
 "None" = "Немає";
-"Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Виберіть програми, що лишаються прихованими під час презентації, навіть якщо натиснути стрілку, окрім випадків, коли приховування призупинено через камеру або мікрофон.";
+"Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Виберіть програми, що лишаються прихованими під час презентації, навіть якщо натиснути іконку Coulisse, окрім випадків, коли приховування призупинено через камеру або мікрофон.";
 "Apps with a menu bar icon appear here once Coulisse has seen them." = "Програми з піктограмою в рядку меню з’являються тут, щойно Coulisse їх побачить.";
-"Right-click on the arrow" = "Клацання правою кнопкою на стрілці";
+"Right-click on the arrow" = "Клацання правою кнопкою на іконці Coulisse";
 "Show menu" = "Показати меню";
 "Show always-hidden icons" = "Показати завжди приховані піктограми";
-"Option-right-click the arrow to open the menu." = "Клацніть стрілку правою кнопкою з ⌥ Option, щоб відкрити меню.";
+"Option-right-click the arrow to open the menu." = "Клацніть іконку Coulisse правою кнопкою з ⌥ Option, щоб відкрити меню.";
 "Coulisse from the App Store is running. Quit it and switch to this version?" = "Coulisse з App Store запущено. Вийти з нього й перейти на цю версію?";
 "Only one Coulisse can run at a time. The App Store version stays installed until you choose otherwise." = "Одночасно може працювати лише один Coulisse. Версія з App Store залишається встановленою, доки ви не вирішите інакше.";
 "Coulisse %@ is running. Quit it and switch to this version?" = "Coulisse %@ запущено. Вийти з нього й перейти на цю версію?";
@@ -306,21 +306,21 @@
 "Or install it with Homebrew:" = "Або встановіть через Homebrew:";
 "Quit this App Store version and move it to the Trash first. Homebrew does not install over it." = "Спершу вийдіть із цієї версії з App Store і перемістіть її до Смітника. Homebrew не встановлюється поверх неї.";
 "Hiding is paused" = "Приховування призупинено";
-"macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there." = "macOS приховує ці піктограми, навіть якщо Coulisse їх дозволяє: %@. Вони розташовані праворуч від стрілки, тому перемикач призупинення в розділі «Додатково» залишає все видимим, поки вони там.";
+"macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there." = "macOS приховує ці піктограми, навіть якщо Coulisse їх дозволяє: %@. Вони розташовані праворуч від іконки Coulisse, тому перемикач призупинення в розділі «Додатково» залишає все видимим, поки вони там.";
 "icons with no name" = "піктограми без назви";
 "Nothing to hide" = "Нічого приховувати";
-"Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide." = "Усі піктограми розташовані праворуч від стрілки, тому приховувати нічого. Утримуючи Command, перетягніть стрілку праворуч від піктограм, які потрібно приховати.";
+"Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide." = "Усі піктограми розташовані праворуч від іконки Coulisse, тому приховувати нічого. Утримуючи Command, перетягніть іконку Coulisse праворуч від піктограм, які потрібно приховати.";
 
 "Based on Hidden Bar" = "На основі Hidden Bar";
 
 /* Coulisse: icon window */
-"Click on the arrow" = "Клік на стрілці";
+"Click on the arrow" = "Клік на іконці Coulisse";
 "Automatic" = "Автоматично";
 "Open the icon window" = "Відкрити вікно значків";
 "Expand the bar" = "Розгорнути смугу";
 "Opens the icon window when the menu bar has no room for every icon, else expands the bar." = "Відкриває вікно значків, коли на смузі меню бракує місця для всіх значків, інакше розгортає смугу.";
-"Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar." = "Приховані значки відкриваються в невеликому вікні під стрілкою. Shift-клік на стрілці розгортає смугу.";
-"Hidden icons come back in the menu bar. Right-click the arrow for the icon window." = "Приховані значки повертаються на смугу меню. Правий клік на стрілці відкриває вікно значків.";
+"Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar." = "Приховані значки відкриваються в невеликому вікні під іконкою Coulisse. Shift-клік на іконці Coulisse розгортає смугу.";
+"Hidden icons come back in the menu bar. Right-click the arrow for the icon window." = "Приховані значки повертаються на смугу меню. Правий клік на іконці Coulisse відкриває вікно значків.";
 "Show Icon Window" = "Показати вікно значків";
 "Hidden icons" = "Приховані значки";
 "Click an icon to open its menu." = "Клацніть значок, щоб відкрити його меню.";
@@ -395,15 +395,15 @@
 "Curtain" = "Завіса";
 "Search hidden icons" = "Шукати приховані значки";
 "Right-click: section" = "Правий клік: розділ";
-"Shift-click the arrow does the same." = "Shift-клік на стрілці робить те саме.";
-"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Смуга меню заповнена: macOS ховає деякі значки у власну кнопку « поруч зі стрілкою Coulisse.";
+"Shift-click the arrow does the same." = "Shift-клік на іконці Coulisse робить те саме.";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Смуга меню заповнена: macOS ховає деякі значки у власну кнопку « поруч з іконкою Coulisse.";
 "Make room" = "Звільнити місце";
 
 /* Coulisse: keep the arrow visible */
-"Keep the arrow visible" = "Тримати стрілку видимою";
-"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "Коли смуга меню заповнена, macOS ховає стрілку у свою кнопку «. Тоді Coulisse приховує видимий значок поруч зі стрілкою, доки стрілка не повернеться.";
-"Coulisse made room for its arrow" = "Coulisse звільнив місце для стрілки";
-"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "Смуга меню була заповнена, тому macOS сховала стрілку Coulisse у свою кнопку «. Ці значки тепер приховано: %@. Клацніть стрілку, щоб дістатися до них.";
+"Keep the arrow visible" = "Тримати іконку Coulisse видимою";
+"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "Коли смуга меню заповнена, macOS ховає іконку Coulisse у свою кнопку «. Тоді Coulisse приховує видимий значок поруч зі іконкою Coulisse, доки іконка Coulisse не повернеться.";
+"Coulisse made room for its arrow" = "Coulisse звільнив місце для іконки Coulisse";
+"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "Смуга меню була заповнена, тому macOS сховала іконку Coulisse у свою кнопку «. Ці значки тепер приховано: %@. Клацніть іконку Coulisse, щоб дістатися до них.";
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "Значок Coulisse";

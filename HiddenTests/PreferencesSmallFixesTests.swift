@@ -128,7 +128,7 @@ final class PreferencesSmallFixesTests: XCTestCase {
         let arrowText = try Self.englishString("Tutorial text (arrow boundary)")
 
         XCTAssertTrue(separatorText.contains("normal bar"))
-        XCTAssertTrue(arrowText.contains("left of the arrow"))
+        XCTAssertTrue(arrowText.contains("left of the Coulisse icon"), "Coulisse names its icon, not an arrow")
         XCTAssertFalse(arrowText.contains("normal bar"))
     }
 

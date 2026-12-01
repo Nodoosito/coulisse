@@ -98,7 +98,7 @@ final class PaletteSettingsTests: XCTestCase {
             }
         }
         func top(_ text: String) -> CGFloat? { tops(text).first }
-        let caption = "Opens a search under the arrow. Type a few letters, then press Return to open that app's menu."
+        let caption = "Opens a search under the arrow. Type a few letters, then press Return to open that app's menu.".localized
         // "Keyboard shortcut" is also the status card's and the Presentation mode group's:
         // the row is the one just above "Find a hidden icon".
         let findTop = top("Find a hidden icon")

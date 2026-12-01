@@ -28,10 +28,10 @@ Her zaman gizli simgeleri göstermek için:
 1. ⌥ Option tuşuna basılı tutarak daraltma simgesine tekrar tıklayın
 2. Özelliği kapatmak için aynı adımı tekrarlayın. Keyfini çıkarın 😉!
 ";
-"Show all icons while macOS would also hide one right of the arrow" = "macOS okun sağındaki bir simgeyi de gizleyecekse tüm simgeleri göster";
+"Show all icons while macOS would also hide one right of the arrow" = "macOS Coulisse simgesinin sağındaki bir simgeyi de gizleyecekse tüm simgeleri göster";
 "Check for Updates..." = "Güncellemeleri Denetle...";
 "Automatically check for updates" = "Güncellemeleri otomatik olarak denetle";
-"Arrow style" = "Ok stili";
+"Arrow style" = "Coulisse simgesi stili";
 "Arrow" = "Ok";
 "Chevron" = "Köşeli ok";
 "Dot" = "Nokta";
@@ -44,7 +44,7 @@ Her zaman gizli simgeleri göstermek için:
 Menü çubuğunuzu derli toplu tutmak için “Her zaman gizli” özelliğini kullanın. Kurulum adımları şöyle:
 Etkinleştirme adımları:
 1. Her zaman gizli “|” çubuğunu (yarı saydam renkli çubuk) etkinleştirin.
-2. ⌘ tuşunu basılı tutarak onu okun soluna sürükleyin, ardından kaybolmasını istediğiniz simgeleri bu çubuğun soluna taşıyın.
+2. ⌘ tuşunu basılı tutarak onu Coulisse simgesinin soluna sürükleyin, ardından kaybolmasını istediğiniz simgeleri bu çubuğun soluna taşıyın.
 3. Son olarak ⌥ Option tuşunu basılı tutup daralt “<” simgesine tıklayarak simgelerin kaybolmasını sağlayın.
 Her zaman gizli simgeleri görüntüleme adımları:
 1. Görmek için “<” simgesine Option tuşuyla yeniden tıklayın; özelliği yeniden etkinleştirmek için işlemi tekrarlayın. İyi eğlenceler 😉!
@@ -57,8 +57,8 @@ Her zaman gizli simgeleri görüntüleme adımları:
 "Advanced" = "Gelişmiş";
 "About" = "Hakkında";
 "Coulisse is working" = "Coulisse çalışıyor";
-"Click the arrow in the menu bar, or press %@, to show hidden icons." = "Gizli simgeleri göstermek için menü çubuğundaki oka tıklayın veya %@ tuşlarına basın.";
-"Click the arrow in the menu bar to show hidden icons." = "Gizli simgeleri göstermek için menü çubuğundaki oka tıklayın.";
+"Click the arrow in the menu bar, or press %@, to show hidden icons." = "Gizli simgeleri göstermek için menü çubuğundaki Coulisse simgesine tıklayın veya %@ tuşlarına basın.";
+"Click the arrow in the menu bar to show hidden icons." = "Gizli simgeleri göstermek için menü çubuğundaki Coulisse simgesine tıklayın.";
 "Coulisse needs Accessibility access" = "Coulisse’ın Erişilebilirlik erişimine ihtiyacı var";
 "macOS 27 lets Coulisse hide icons only with this permission. Nothing is hidden until you turn it on." = "macOS 27, Coulisse’ın simgeleri yalnızca bu izinle gizlemesine izin verir. Siz açana kadar hiçbir şey gizlenmez.";
 "Open System Settings" = "Sistem Ayarları’nı Aç";
@@ -73,9 +73,9 @@ Her zaman gizli simgeleri görüntüleme adımları:
 "Hidden" = "Gizli";
 "Separator" = "Ayırıcı";
 "Always shown" = "Her zaman görünür";
-"Hold ⌘ and drag an icon left of the arrow to hide it." = "Bir simgeyi gizlemek için ⌘ tuşunu basılı tutup okun soluna sürükleyin.";
+"Hold ⌘ and drag an icon left of the arrow to hide it." = "Bir simgeyi gizlemek için ⌘ tuşunu basılı tutup Coulisse simgesinin soluna sürükleyin.";
 "Hold ⌘ and drag an icon left of the | separator to hide it." = "Bir simgeyi gizlemek için ⌘ tuşunu basılı tutup | ayırıcısının soluna sürükleyin.";
-"Option-click the arrow to see always-hidden icons." = "Her zaman gizli simgeleri görmek için oka Option tuşuyla tıklayın.";
+"Option-click the arrow to see always-hidden icons." = "Her zaman gizli simgeleri görmek için Coulisse simgesine Option tuşuyla tıklayın.";
 "Open Coulisse at login" = "Coulisse’ı oturum açılırken aç";
 "Could not update the login item" = "Oturum açma öğesi güncellenemedi";
 "Check System Settings > General > Login Items and make sure Coulisse is allowed." = "Sistem Ayarları > Genel > Oturum Açma Öğeleri’ni kontrol edin ve Coulisse’a izin verildiğinden emin olun.";
@@ -84,7 +84,7 @@ Her zaman gizli simgeleri görüntüleme adımları:
 "After %d seconds" = "%d saniye sonra";
 "After 1 minute" = "1 dakika sonra";
 "Always-hidden section" = "Her zaman gizli bölüm";
-"A second group, left of the hidden icons, that stays hidden when you click the arrow." = "Gizli simgelerin solundaki, oka tıkladığınızda da gizli kalan ikinci bir grup.";
+"A second group, left of the hidden icons, that stays hidden when you click the arrow." = "Gizli simgelerin solundaki, Coulisse simgesine tıkladığınızda da gizli kalan ikinci bir grup.";
 "Keyboard shortcut" = "Klavye kısayolu";
 "Type a Shortcut…" = "Kısayol Yazın…";
 "Clear" = "Temizle";
@@ -101,21 +101,21 @@ Her zaman gizli simgeleri görüntüleme adımları:
 "Allowed" = "İzin verildi";
 "Off" = "Kapalı";
 "Show all icons when the microphone or camera turns on" = "Mikrofon veya kamera açıldığında tüm simgeleri göster";
-"So you see which app is using it. Click the arrow to hide again." = "Böylece hangi uygulamanın kullandığını görürsünüz. Yeniden gizlemek için oka tıklayın.";
-"Fade the arrow when icons are hidden" = "Simgeler gizliyken oku soldur";
-"The arrow turns almost invisible until you need it. It is still there to click." = "Ok, ihtiyacınız olana kadar neredeyse görünmez olur. Yine de tıklanabilir.";
-"Each preview shows the arrow with icons hidden, then shown." = "Her önizleme, oku önce simgeler gizliyken, sonra gösterilirken sunar.";
+"So you see which app is using it. Click the arrow to hide again." = "Böylece hangi uygulamanın kullandığını görürsünüz. Yeniden gizlemek için Coulisse simgesine tıklayın.";
+"Fade the arrow when icons are hidden" = "Simgeler gizliyken Coulisse simgesini soldur";
+"The arrow turns almost invisible until you need it. It is still there to click." = "Coulisse simgesi, ihtiyacınız olana kadar neredeyse görünmez olur. Yine de tıklanabilir.";
+"Each preview shows the arrow with icons hidden, then shown." = "Her önizleme, Coulisse simgesini önce simgeler gizliyken, sonra gösterilirken sunar.";
 "Show this window when Coulisse opens" = "Coulisse açıldığında bu pencereyi göster";
 "Make room for icons while they are shown" = "Simgeler gösterilirken yer aç";
 "Hides the menus of the app you are using while hidden icons are shown, so more icons fit." = "Gizli simgeler gösterilirken kullandığınız uygulamanın menülerini gizleyerek daha fazla simgenin sığmasını sağlar.";
 "Reach icons behind the camera notch" = "Kamera çentiğinin arkasındaki simgelere ulaş";
-"Right-click the arrow to list icons the notch covers." = "Çentiğin kapattığı simgeleri listelemek için oka sağ tıklayın.";
+"Right-click the arrow to list icons the notch covers." = "Çentiğin kapattığı simgeleri listelemek için Coulisse simgesine sağ tıklayın.";
 "Pause hiding while macOS shows Now Playing, Focus and similar items" = "macOS “Şu An Çalınan”, Odak ve benzeri öğeleri gösterirken gizlemeyi duraklat";
 "macOS 27 hides these items whenever an app hides icons. While one shows, Coulisse hides nothing." = "macOS 27, bir uygulama simgeleri gizlediğinde bu öğeleri de gizler. Biri gösterilirken Coulisse hiçbir şeyi gizlemez.";
 "Seen on this Mac: %@." = "Bu Mac’te görüldü: %@.";
 "Hiding method" = "Gizleme yöntemi";
 "macOS 27 visibility" = "macOS 27 görünürlüğü";
-"The arrow is the edge. Picked for your macOS version." = "Kenar, oktur. macOS sürümünüze göre seçildi.";
+"The arrow is the edge. Picked for your macOS version." = "Kenar, Coulisse simgesidir. macOS sürümünüze göre seçildi.";
 "The | separator is the edge. Picked for your macOS version." = "Kenar, | ayırıcısıdır. macOS sürümünüze göre seçildi.";
 "Version" = "Sürüm";
 "Direct download" = "Doğrudan indirme";
@@ -140,7 +140,7 @@ Her zaman gizli simgeleri görüntüleme adımları:
 "Turn On" = "Aç";
 "Pinned sections is off" = "Sabitlenmiş bölümler kapalı";
 "Icons follow where macOS puts them. Turn on Pinned sections (beta) in Advanced to choose a section for each app." = "Simgeler, macOS’in yerleştirdiği yerde kalır. Her uygulama için bir bölüm seçmek üzere Gelişmiş’te Sabitlenmiş bölümler’i (beta) açın.";
-"Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar)." = "Her uygulama, yeniden başlatıldıktan sonra da seçtiğiniz bölümde kalır. Bir simgeyi ⌘ tuşuyla okun karşısına sürüklemek de onu taşır. Sürüklemeleri yoksay, simgesi kendi kendine hareket etse bile (SwiftBar, BitBar) uygulamayı bölümünde tutar.";
+"Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar)." = "Her uygulama, yeniden başlatıldıktan sonra da seçtiğiniz bölümde kalır. Bir simgeyi ⌘ tuşuyla Coulisse simgesinin karşısına sürüklemek de onu taşır. Sürüklemeleri yoksay, simgesi kendi kendine hareket etse bile (SwiftBar, BitBar) uygulamayı bölümünde tutar.";
 "No apps yet" = "Henüz uygulama yok";
 "Apps with a menu bar icon appear here after the bar collapses once." = "Menü çubuğunda simgesi olan uygulamalar, çubuk bir kez daraldıktan sonra burada görünür.";
 
@@ -166,7 +166,7 @@ Her zaman gizli simgeleri görüntüleme adımları:
 "Visible" = "Görünür";
 "Show Everything" = "Hepsini Göster";
 "Your menu bar is full" = "Menü çubuğunuz dolu";
-"macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow." = "macOS, Coulisse okunu « düğmesinin içine taşıdı. Ona ulaşmak için « düğmesine tıklayın veya Coulisse kısayolunu kullanın. Okun görünür kalması için bazı simgeleri okun soluna taşıyın.";
+"macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow." = "macOS, Coulisse simgesini « düğmesinin içine taşıdı. Ona ulaşmak için « düğmesine tıklayın veya Coulisse kısayolunu kullanın. Coulisse simgesinin görünür kalması için bazı simgeleri Coulisse simgesinin soluna taşıyın.";
 "Some icons are in the « button" = "Bazı simgeler « düğmesinde";
 "Some icons do not fit in the menu bar, so macOS moved them into its own « button. Click « to see them. To make room, move icons you rarely use to the always-hidden section." = "Bazı simgeler menü çubuğuna sığmadığı için macOS bunları kendi « düğmesine taşıdı. Görmek için « düğmesine tıklayın. Yer açmak için nadiren kullandığınız simgeleri her zaman gizli bölüme taşıyın.";
 "Also used by %@" = "%@ tarafından da kullanılıyor";
@@ -175,7 +175,7 @@ Her zaman gizli simgeleri görüntüleme adımları:
 "Show It" = "Göster";
 "Hide It" = "Gizle";
 "When an app adds a new icon" = "Bir uygulama yeni simge eklediğinde";
-"Ask puts a dot on the arrow and keeps the icon shown until you choose." = "Sor, oka bir nokta ekler ve siz seçene kadar simgeyi gösterilen halde tutar.";
+"Ask puts a dot on the arrow and keeps the icon shown until you choose." = "Sor, Coulisse simgesine bir nokta ekler ve siz seçene kadar simgeyi gösterilen halde tutar.";
 "NEW" = "YENİ";
 "Not chosen yet" = "Henüz seçilmedi";
 "Not chosen yet. Not running now." = "Henüz seçilmedi. Şu an çalışmıyor.";
@@ -200,7 +200,7 @@ Her zaman gizli simgeleri görüntüleme adımları:
 "Show leaves a new icon where macOS puts it. Nothing is asked." = "Göster, yeni bir simgeyi macOS’in koyduğu yerde bırakır. Hiçbir şey sorulmaz.";
 "Hide moves a new icon to Hidden at once. Nothing is asked." = "Gizle, yeni bir simgeyi hemen Gizli’ye taşır. Hiçbir şey sorulmaz.";
 "Find a hidden icon" = "Gizli bir simge bul";
-"Opens a search under the arrow. Type a few letters, then press Return to open that app's menu." = "Okun altında bir arama açar. Birkaç harf yazın, ardından o uygulamanın menüsünü açmak için Return’e basın.";
+"Opens a search under the arrow. Type a few letters, then press Return to open that app's menu." = "Coulisse simgesinin altında bir arama açar. Birkaç harf yazın, ardından o uygulamanın menüsünü açmak için Return’e basın.";
 "Find a Hidden Icon..." = "Gizli Bir Simge Bul...";
 "Open" = "Aç";
 "Opening…" = "Açılıyor…";
@@ -213,14 +213,14 @@ Her zaman gizli simgeleri görüntüleme adımları:
 "Only hidden icons are listed. Shown icons are already one click away." = "Yalnızca gizli simgeler listelenir. Gösterilen simgeler zaten bir tık uzakta.";
 "No hidden icon matches \"%@\"" = "\"%@\" ile eşleşen gizli simge yok";
 "Nothing is hidden right now" = "Şu an hiçbir şey gizli değil";
-"Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings." = "⌘ tuşunu basılı tutup bir simgeyi okun soluna sürükleyin veya Ayarlar’da bölümleri seçin.";
+"Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings." = "⌘ tuşunu basılı tutup bir simgeyi Coulisse simgesinin soluna sürükleyin veya Ayarlar’da bölümleri seçin.";
 "Open Menu Bar Apps" = "Menü Çubuğu Uygulamalarını Aç";
 "It reads which apps are in the menu bar and opens their menus. It never reads what is on your screen." = "Menü çubuğunda hangi uygulamaların olduğunu okur ve menülerini açar. Ekranınızda olanları asla okumaz.";
 "%@ can't be opened from here" = "%@ buradan açılamıyor";
-"macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything." = "Coulisse simgeleri gizlediğinde macOS Odak’ı, Siri’yi ve “Şu An Çalınan”ı gizler. Her şeyi göstermek için oka tıklayın.";
+"macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything." = "Coulisse simgeleri gizlediğinde macOS Odak’ı, Siri’yi ve “Şu An Çalınan”ı gizler. Her şeyi göstermek için Coulisse simgesine tıklayın.";
 "Coulisse is not hiding icons right now" = "Coulisse şu an simgeleri gizlemiyor";
 "Every icon is already in the menu bar, so there is nothing to find. Open Settings to see why." = "Her simge zaten menü çubuğunda, bu yüzden bulunacak bir şey yok. Nedenini görmek için Ayarlar’ı açın.";
-"Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon." = "Simgesi Erişilebilirlik’e yanıt vermiyor. Her şeyi göstermek için oka tıklayın, ardından simgesine tıklayın.";
+"Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon." = "Simgesi Erişilebilirlik’e yanıt vermiyor. Her şeyi göstermek için Coulisse simgesine tıklayın, ardından simgesine tıklayın.";
 "Presenting" = "Sunum";
 "Paused" = "Duraklatıldı";
 "Couldn't hide" = "Gizlenemedi";
@@ -231,8 +231,8 @@ Her zaman gizli simgeleri görüntüleme adımları:
 "Started by you. It stays on until you stop it." = "Sizin tarafınızdan başlatıldı. Siz durdurana kadar açık kalır.";
 "Hidden now: 1 app" = "Şu an gizli: 1 uygulama";
 "Hidden now: %d apps" = "Şu an gizli: %d uygulama";
-"1 sensitive app stays hidden even if you click the arrow" = "1 hassas uygulama, oka tıklasanız bile gizli kalır";
-"%d sensitive apps stay hidden even if you click the arrow" = "%d hassas uygulama, oka tıklasanız bile gizli kalır";
+"1 sensitive app stays hidden even if you click the arrow" = "1 hassas uygulama, Coulisse simgesine tıklasanız bile gizli kalır";
+"%d sensitive apps stay hidden even if you click the arrow" = "%d hassas uygulama, Coulisse simgesine tıklasanız bile gizli kalır";
 "Stop Presenting" = "Sunumu Durdur";
 "macOS's own items stay." = "macOS’in kendi öğeleri kalır.";
 "Hiding paused: camera or microphone in use" = "Gizleme duraklatıldı: kamera veya mikrofon kullanımda";
@@ -255,26 +255,26 @@ Her zaman gizli simgeleri görüntüleme adımları:
 "Turn on automatically" = "Otomatik olarak aç";
 "When a display is mirrored." = "Bir ekran yansıtıldığında.";
 "Sensitive apps" = "Hassas uygulamalar";
-"Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Sunum sırasında, oka tıklasanız bile gizli kalır; gizleme kamera veya mikrofon nedeniyle duraklatıldığında hariç.";
+"Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Sunum sırasında, Coulisse simgesine tıklasanız bile gizli kalır; gizleme kamera veya mikrofon nedeniyle duraklatıldığında hariç.";
 "Every third-party app icon is hidden. macOS's own items stay." = "Her üçüncü taraf uygulama simgesi gizlenir. macOS’in kendi öğeleri kalır.";
 "Click Presenting to see how many apps are hidden, or to stop." = "Kaç uygulamanın gizli olduğunu görmek veya durdurmak için Sunum’a tıklayın.";
 "If the camera or microphone turns on, hiding pauses once so macOS can show which app uses it." = "Kamera veya mikrofon açılırsa gizleme bir kez duraklar; böylece macOS hangi uygulamanın kullandığını gösterebilir.";
 "Hiding keeps going when the camera or microphone turns on, as set in Settings." = "Ayarlar’da belirlendiği gibi, kamera veya mikrofon açıldığında gizleme devam eder.";
 "Got it" = "Anladım";
 "How it works" = "Nasıl çalışır";
-"Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored." = "Yukarıdaki kısayolla, okun sağ tık menüsüyle veya bir ekran yansıtıldığında otomatik olarak başlatın.";
+"Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored." = "Yukarıdaki kısayolla, Coulisse simgesinin sağ tık menüsüyle veya bir ekran yansıtıldığında otomatik olarak başlatın.";
 "While it is on, every third-party app icon is hidden. macOS's own items stay. Reveal gestures and the new-app question wait." = "Açıkken her üçüncü taraf uygulama simgesi gizlenir. macOS’in kendi öğeleri kalır. Gösterme hareketleri ve yeni uygulama sorusu beklemeye alınır.";
 "\"Find a hidden icon\" leaves sensitive apps out of its list too." = "\"Gizli bir simge bul\" listesinden de hassas uygulamalar çıkarılır.";
 "If \"Show all icons when the microphone or camera turns on\" is on, a camera or microphone that turns on while you present pauses hiding once, so macOS can show which app uses it. Nothing is hidden meanwhile, sensitive apps included. Hiding resumes when you click Hide again or collapse the bar, or when the camera and microphone turn off. A camera or microphone already on when you start does not pause it. With the switch off, hiding never pauses." = "\"Mikrofon veya kamera açıldığında tüm simgeleri göster\" açıksa, sunum yaparken açılan bir kamera veya mikrofon gizlemeyi bir kez duraklatır; böylece macOS hangi uygulamanın kullandığını gösterebilir. Bu sırada hiçbir şey gizli değildir, hassas uygulamalar dahil. Gizleme, Yeniden gizle’ye tıkladığınızda, çubuğu daralttığınızda veya kamera ve mikrofon kapandığında devam eder. Başlattığınızda zaten açık olan bir kamera veya mikrofon gizlemeyi duraklatmaz. Anahtar kapalıyken gizleme asla duraklamaz.";
 "Stop it from the Presenting capsule, the shortcut, or the right-click menu. An automatic start also ends when mirroring stops." = "Sunum kapsülünden, kısayoldan veya sağ tık menüsünden durdurun. Otomatik başlangıç da yansıtma durduğunda sona erer.";
 "Edit..." = "Düzenle...";
 "None" = "Hiçbiri";
-"Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Sunum sırasında, oka tıklasanız bile gizli kalacak uygulamaları seçin; gizleme kamera veya mikrofon nedeniyle duraklatıldığında hariç.";
+"Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Sunum sırasında, Coulisse simgesine tıklasanız bile gizli kalacak uygulamaları seçin; gizleme kamera veya mikrofon nedeniyle duraklatıldığında hariç.";
 "Apps with a menu bar icon appear here once Coulisse has seen them." = "Menü çubuğunda simgesi olan uygulamalar, Coulisse onları gördüğünde burada görünür.";
-"Right-click on the arrow" = "Oka sağ tıklayın";
+"Right-click on the arrow" = "Coulisse simgesine sağ tıklayın";
 "Show menu" = "Menüyü göster";
 "Show always-hidden icons" = "Her zaman gizli simgeleri göster";
-"Option-right-click the arrow to open the menu." = "Menüyü açmak için oka Option tuşuyla sağ tıklayın.";
+"Option-right-click the arrow to open the menu." = "Menüyü açmak için Coulisse simgesine Option tuşuyla sağ tıklayın.";
 "Coulisse from the App Store is running. Quit it and switch to this version?" = "App Store’daki Coulisse çalışıyor. Çıkıp bu sürüme geçilsin mi?";
 "Only one Coulisse can run at a time. The App Store version stays installed until you choose otherwise." = "Aynı anda yalnızca bir Coulisse çalışabilir. Siz aksini seçene kadar App Store sürümü yüklü kalır.";
 "Coulisse %@ is running. Quit it and switch to this version?" = "Coulisse %@ çalışıyor. Çıkıp bu sürüme geçilsin mi?";
@@ -307,21 +307,21 @@ Her zaman gizli simgeleri görüntüleme adımları:
 "Or install it with Homebrew:" = "Veya Homebrew ile yükleyin:";
 "Quit this App Store version and move it to the Trash first. Homebrew does not install over it." = "Önce bu App Store sürümünden çıkın ve Çöp Sepeti’ne taşıyın. Homebrew bunun üzerine yüklenmez.";
 "Hiding is paused" = "Gizleme duraklatıldı";
-"macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there." = "macOS, Coulisse izin verse bile şu simgeleri gizler: %@. Bunlar okun sağında olduğundan, Gelişmiş’teki duraklatma anahtarı onlar orada durdukça her şeyi görünür tutar.";
+"macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there." = "macOS, Coulisse izin verse bile şu simgeleri gizler: %@. Bunlar Coulisse simgesinin sağında olduğundan, Gelişmiş’teki duraklatma anahtarı onlar orada durdukça her şeyi görünür tutar.";
 "icons with no name" = "adsız simgeler";
 "Nothing to hide" = "Gizlenecek bir şey yok";
-"Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide." = "Tüm simgeler okun sağında olduğundan gizlenecek bir şey yok. Command tuşunu basılı tutup oku, gizlemek istediğiniz simgelerin sağına sürükleyin.";
+"Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide." = "Tüm simgeler Coulisse simgesinin sağında olduğundan gizlenecek bir şey yok. Command tuşunu basılı tutup Coulisse simgesini, gizlemek istediğiniz simgelerin sağına sürükleyin.";
 
 "Based on Hidden Bar" = "Hidden Bar tabanlı";
 
 /* Coulisse: icon window */
-"Click on the arrow" = "Oka tıklama";
+"Click on the arrow" = "Coulisse simgesine tıklama";
 "Automatic" = "Otomatik";
 "Open the icon window" = "Simge penceresini aç";
 "Expand the bar" = "Çubuğu genişlet";
 "Opens the icon window when the menu bar has no room for every icon, else expands the bar." = "Menü çubuğunda tüm simgelere yer olmadığında simge penceresini açar, aksi halde çubuğu genişletir.";
-"Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar." = "Gizli simgeler okun altındaki küçük bir pencerede açılır. Çubuğu genişletmek için oka Shift ile tıklayın.";
-"Hidden icons come back in the menu bar. Right-click the arrow for the icon window." = "Gizli simgeler menü çubuğuna geri döner. Simge penceresi için oka sağ tıklayın.";
+"Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar." = "Gizli simgeler Coulisse simgesinin altındaki küçük bir pencerede açılır. Çubuğu genişletmek için Coulisse simgesine Shift ile tıklayın.";
+"Hidden icons come back in the menu bar. Right-click the arrow for the icon window." = "Gizli simgeler menü çubuğuna geri döner. Simge penceresi için Coulisse simgesine sağ tıklayın.";
 "Show Icon Window" = "Simge Penceresini Göster";
 "Hidden icons" = "Gizli simgeler";
 "Click an icon to open its menu." = "Menüsünü açmak için bir simgeye tıklayın.";
@@ -396,15 +396,15 @@ Her zaman gizli simgeleri görüntüleme adımları:
 "Curtain" = "Perde";
 "Search hidden icons" = "Gizli simgelerde ara";
 "Right-click: section" = "Sağ tık: bölüm";
-"Shift-click the arrow does the same." = "Oka Shift ile tıklamak da aynısını yapar.";
-"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Menü çubuğunuz dolu: macOS bazı simgeleri Coulisse okunun yanındaki kendi « düğmesine koyar.";
+"Shift-click the arrow does the same." = "Coulisse simgesine Shift ile tıklamak da aynısını yapar.";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Menü çubuğunuz dolu: macOS bazı simgeleri Coulisse simgesinin yanındaki kendi « düğmesine koyar.";
 "Make room" = "Yer aç";
 
 /* Coulisse: keep the arrow visible */
-"Keep the arrow visible" = "Oku görünür tut";
-"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "Menü çubuğu dolduğunda macOS oku kendi « düğmesine koyar. Coulisse bu durumda ok geri gelene kadar okun yanındaki görünür simgeyi gizler.";
-"Coulisse made room for its arrow" = "Coulisse oku için yer açtı";
-"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "Menü çubuğunuz doluydu, bu yüzden macOS Coulisse okunu kendi « düğmesine koymuştu. Bu simgeler artık gizli: %@. Onlara ulaşmak için oka tıklayın.";
+"Keep the arrow visible" = "Coulisse simgesini görünür tut";
+"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "Menü çubuğu dolduğunda macOS Coulisse simgesini kendi « düğmesine koyar. Coulisse bu durumda Coulisse simgesi geri gelene kadar Coulisse simgesinin yanındaki görünür simgeyi gizler.";
+"Coulisse made room for its arrow" = "Coulisse simgesi için yer açtı";
+"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "Menü çubuğunuz doluydu, bu yüzden macOS Coulisse simgesini kendi « düğmesine koymuştu. Bu simgeler artık gizli: %@. Onlara ulaşmak için Coulisse simgesine tıklayın.";
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "Coulisse simgesi";

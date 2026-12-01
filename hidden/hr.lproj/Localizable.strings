@@ -27,10 +27,10 @@
  Koraci za prikazivanje uvijek skrivenih ikona:
  1. Ponovo drži ⌥ Option i pritisni ikonu „<” i ponovi radnju za uključivanje funkcije. Uživaj 😉!
 ";
-"Show all icons while macOS would also hide one right of the arrow" = "Prikaži sve ikone kad bi macOS sakrio i ikonu desno od strelice";
+"Show all icons while macOS would also hide one right of the arrow" = "Prikaži sve ikone kad bi macOS sakrio i ikonu desno od ikone Coulissea";
 "Check for Updates..." = "Provjeri ažuriranja …";
 "Automatically check for updates" = "Automatski provjeravaj ažuriranja";
-"Arrow style" = "Stil strelice";
+"Arrow style" = "Stil ikone Coulissea";
 "Arrow" = "Strelica";
 "Chevron" = "Kutna strelica";
 "Dot" = "Točka";
@@ -43,7 +43,7 @@
  Koristi funkciju skrivanja ikona za održavanje reda u traci izbornika. Postavlja se na sljedeći način
  Koraci za uključivanje:
  1. Uključi uvijek skriveno „|” (poluprozirna okomita crta)
- 2. Pritisni i povuci ⌘ na lijevu stranu strelice, zatim premjesti ikone koje želiš sakriti na lijevu stranu te trake.
+ 2. Pritisni i povuci ⌘ na lijevu stranu ikone Coulissea, zatim premjesti ikone koje želiš sakriti na lijevu stranu te trake.
  3. Na kraju drži ⌥ Option i pritisni ikonu za sklapanje „<” kako bi se ikone sakrile.
  Koraci za prikazivanje uvijek skrivenih ikona:
  1. Ponovo drži ⌥ Option i pritisni ikonu „<” i ponovi radnju za uključivanje funkcije. Uživaj 😉!
@@ -56,8 +56,8 @@
 "Advanced" = "Napredno";
 "About" = "O programu";
 "Coulisse is working" = "Coulisse radi";
-"Click the arrow in the menu bar, or press %@, to show hidden icons." = "Klikni strelicu u traci izbornika ili pritisni %@ za prikaz skrivenih ikona.";
-"Click the arrow in the menu bar to show hidden icons." = "Klikni strelicu u traci izbornika za prikaz skrivenih ikona.";
+"Click the arrow in the menu bar, or press %@, to show hidden icons." = "Klikni ikonu Coulissea u traci izbornika ili pritisni %@ za prikaz skrivenih ikona.";
+"Click the arrow in the menu bar to show hidden icons." = "Klikni ikonu Coulissea u traci izbornika za prikaz skrivenih ikona.";
 "Coulisse needs Accessibility access" = "Coulisse treba pristup Pristupačnosti";
 "macOS 27 lets Coulisse hide icons only with this permission. Nothing is hidden until you turn it on." = "macOS 27 omogućuje skrivanje ikona programu Coulisse samo uz ovo dopuštenje. Ništa nije skriveno dok ga ne uključiš.";
 "Open System Settings" = "Otvori Postavke sustava";
@@ -72,9 +72,9 @@
 "Hidden" = "Skriveno";
 "Separator" = "Razdjelnik";
 "Always shown" = "Uvijek prikazano";
-"Hold ⌘ and drag an icon left of the arrow to hide it." = "Drži ⌘ i povuci ikonu lijevo od strelice da je sakriješ.";
+"Hold ⌘ and drag an icon left of the arrow to hide it." = "Drži ⌘ i povuci ikonu lijevo od ikone Coulissea da je sakriješ.";
 "Hold ⌘ and drag an icon left of the | separator to hide it." = "Drži ⌘ i povuci ikonu lijevo od razdjelnika | da je sakriješ.";
-"Option-click the arrow to see always-hidden icons." = "Option-klik na strelicu prikazuje uvijek skrivene ikone.";
+"Option-click the arrow to see always-hidden icons." = "Option-klik na ikonu Coulissea prikazuje uvijek skrivene ikone.";
 "Open Coulisse at login" = "Otvori Coulisse pri prijavi";
 "Could not update the login item" = "Nije moguće ažurirati stavku za prijavu";
 "Check System Settings > General > Login Items and make sure Coulisse is allowed." = "Provjeri Postavke sustava > Općenito > Stavke za prijavu i provjeri je li Coulisse dopušten.";
@@ -83,7 +83,7 @@
 "After %d seconds" = "Nakon %d sekundi";
 "After 1 minute" = "Nakon 1 minute";
 "Always-hidden section" = "Uvijek skriveni odjeljak";
-"A second group, left of the hidden icons, that stays hidden when you click the arrow." = "Druga skupina, lijevo od skrivenih ikona, koja ostaje skrivena kad klikneš strelicu.";
+"A second group, left of the hidden icons, that stays hidden when you click the arrow." = "Druga skupina, lijevo od skrivenih ikona, koja ostaje skrivena kad klikneš ikonu Coulissea.";
 "Keyboard shortcut" = "Tipkovnički prečac";
 "Type a Shortcut…" = "Upiši prečac …";
 "Clear" = "Očisti";
@@ -100,21 +100,21 @@
 "Allowed" = "Dopušteno";
 "Off" = "Isključeno";
 "Show all icons when the microphone or camera turns on" = "Prikaži sve ikone kad se uključi mikrofon ili kamera";
-"So you see which app is using it. Click the arrow to hide again." = "Tako vidiš koja ih aplikacija koristi. Klikni strelicu za ponovno skrivanje.";
-"Fade the arrow when icons are hidden" = "Izblijedi strelicu kad su ikone skrivene";
-"The arrow turns almost invisible until you need it. It is still there to click." = "Strelica postaje gotovo nevidljiva dok ti ne zatreba. I dalje je tu za klik.";
-"Each preview shows the arrow with icons hidden, then shown." = "Svaki pregled prikazuje strelicu sa skrivenim, a zatim s prikazanim ikonama.";
+"So you see which app is using it. Click the arrow to hide again." = "Tako vidiš koja ih aplikacija koristi. Klikni ikonu Coulissea za ponovno skrivanje.";
+"Fade the arrow when icons are hidden" = "Izblijedi ikonu Coulissea kad su ikone skrivene";
+"The arrow turns almost invisible until you need it. It is still there to click." = "Ikona Coulissea postaje gotovo nevidljiva dok ti ne zatreba. I dalje je tu za klik.";
+"Each preview shows the arrow with icons hidden, then shown." = "Svaki pregled prikazuje ikonu Coulissea sa skrivenim, a zatim s prikazanim ikonama.";
 "Show this window when Coulisse opens" = "Prikaži ovaj prozor kad se Coulisse otvori";
 "Make room for icons while they are shown" = "Oslobodi mjesto za ikone dok su prikazane";
 "Hides the menus of the app you are using while hidden icons are shown, so more icons fit." = "Skriva izbornike aplikacije koju koristiš dok su skrivene ikone prikazane, kako bi stalo više ikona.";
 "Reach icons behind the camera notch" = "Dosegni ikone iza ureza kamere";
-"Right-click the arrow to list icons the notch covers." = "Desni klik na strelicu prikazuje popis ikona koje urez prekriva.";
+"Right-click the arrow to list icons the notch covers." = "Desni klik na ikonu Coulissea prikazuje popis ikona koje urez prekriva.";
 "Pause hiding while macOS shows Now Playing, Focus and similar items" = "Pauziraj skrivanje dok macOS prikazuje „Trenutno se reproducira”, „Fokus” i slične stavke";
 "macOS 27 hides these items whenever an app hides icons. While one shows, Coulisse hides nothing." = "macOS 27 skriva te stavke kad god neka aplikacija skriva ikone. Dok je jedna prikazana, Coulisse ne skriva ništa.";
 "Seen on this Mac: %@." = "Viđeno na ovom Macu: %@.";
 "Hiding method" = "Način skrivanja";
 "macOS 27 visibility" = "Vidljivost na macOS 27";
-"The arrow is the edge. Picked for your macOS version." = "Strelica je rub. Odabrano za tvoju verziju sustava macOS.";
+"The arrow is the edge. Picked for your macOS version." = "Ikona Coulissea je rub. Odabrano za tvoju verziju sustava macOS.";
 "The | separator is the edge. Picked for your macOS version." = "Razdjelnik | je rub. Odabrano za tvoju verziju sustava macOS.";
 "Version" = "Verzija";
 "Direct download" = "Izravno preuzimanje";
@@ -139,7 +139,7 @@
 "Turn On" = "Uključi";
 "Pinned sections is off" = "Prikvačeni odjeljci su isključeni";
 "Icons follow where macOS puts them. Turn on Pinned sections (beta) in Advanced to choose a section for each app." = "Ikone slijede mjesto na koje ih macOS postavi. Uključi Prikvačene odjeljke (beta) u kartici Napredno da odabereš odjeljak za svaku aplikaciju.";
-"Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar)." = "Svaka aplikacija ostaje u odjeljku koji odabereš, i nakon ponovnog pokretanja. Povlačenje ikone preko strelice uz ⌘ također je premješta. Zanemari povlačenje drži aplikaciju u njezinu odjeljku čak i kad se njezina ikona sama pomiče (SwiftBar, BitBar).";
+"Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar)." = "Svaka aplikacija ostaje u odjeljku koji odabereš, i nakon ponovnog pokretanja. Povlačenje ikone preko ikone Coulissea uz ⌘ također je premješta. Zanemari povlačenje drži aplikaciju u njezinu odjeljku čak i kad se njezina ikona sama pomiče (SwiftBar, BitBar).";
 "No apps yet" = "Još nema aplikacija";
 "Apps with a menu bar icon appear here after the bar collapses once." = "Aplikacije s ikonom u traci izbornika pojavljuju se ovdje nakon što se traka jednom sklopi.";
 
@@ -165,7 +165,7 @@
 "Visible" = "Vidljivo";
 "Show Everything" = "Prikaži sve";
 "Your menu bar is full" = "Traka izbornika je puna";
-"macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow." = "macOS je premjestio strelicu aplikacije Coulisse u gumb «. Klikni « za pristup strelici ili upotrijebi tipkovnički prečac aplikacije Coulisse. Da strelica ostane vidljiva, premjesti neke ikone lijevo od strelice.";
+"macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow." = "macOS je premjestio ikonu Coulissea aplikacije Coulisse u gumb «. Klikni « za pristup ikoni Coulissea ili upotrijebi tipkovnički prečac aplikacije Coulisse. Da ikona Coulissea ostane vidljiva, premjesti neke ikone lijevo od ikone Coulissea.";
 "Some icons are in the « button" = "Neke ikone su u gumbu «";
 "Some icons do not fit in the menu bar, so macOS moved them into its own « button. Click « to see them. To make room, move icons you rarely use to the always-hidden section." = "Neke ikone ne stanu u traku izbornika pa ih je macOS premjestio u vlastiti gumb «. Klikni « da ih vidiš. Da oslobodiš mjesto, premjesti ikone koje rijetko koristiš u uvijek skriveni odjeljak.";
 "Also used by %@" = "Prečac koristi i %@";
@@ -174,7 +174,7 @@
 "Show It" = "Prikaži";
 "Hide It" = "Sakrij";
 "When an app adds a new icon" = "Kad aplikacija doda novu ikonu";
-"Ask puts a dot on the arrow and keeps the icon shown until you choose." = "Pitaj stavlja točku na strelicu i drži ikonu prikazanom dok ne odabereš.";
+"Ask puts a dot on the arrow and keeps the icon shown until you choose." = "Pitaj stavlja točku na ikonu Coulissea i drži ikonu prikazanom dok ne odabereš.";
 "NEW" = "NOVO";
 "Not chosen yet" = "Još nije odabrano";
 "Not chosen yet. Not running now." = "Još nije odabrano. Trenutačno nije pokrenuta.";
@@ -199,7 +199,7 @@
 "Show leaves a new icon where macOS puts it. Nothing is asked." = "Prikaži ostavlja novu ikonu tamo gdje je macOS postavi. Ništa se ne pita.";
 "Hide moves a new icon to Hidden at once. Nothing is asked." = "Sakrij odmah premješta novu ikonu u Skriveno. Ništa se ne pita.";
 "Find a hidden icon" = "Pronađi skrivenu ikonu";
-"Opens a search under the arrow. Type a few letters, then press Return to open that app's menu." = "Otvara pretraživanje ispod strelice. Upiši nekoliko slova, zatim pritisni Return da otvoriš izbornik te aplikacije.";
+"Opens a search under the arrow. Type a few letters, then press Return to open that app's menu." = "Otvara pretraživanje ispod ikone Coulissea. Upiši nekoliko slova, zatim pritisni Return da otvoriš izbornik te aplikacije.";
 "Find a Hidden Icon..." = "Pronađi skrivenu ikonu …";
 "Open" = "Otvori";
 "Opening…" = "Otvaranje …";
@@ -212,14 +212,14 @@
 "Only hidden icons are listed. Shown icons are already one click away." = "Navedene su samo skrivene ikone. Prikazane ikone već su na jedan klik.";
 "No hidden icon matches \"%@\"" = "Nijedna skrivena ikona ne odgovara \"%@\"";
 "Nothing is hidden right now" = "Trenutačno ništa nije skriveno";
-"Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings." = "Drži ⌘ i povuci ikonu lijevo od strelice ili odaberi odjeljke u Postavkama.";
+"Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings." = "Drži ⌘ i povuci ikonu lijevo od ikone Coulissea ili odaberi odjeljke u Postavkama.";
 "Open Menu Bar Apps" = "Otvori aplikacije trake izbornika";
 "It reads which apps are in the menu bar and opens their menus. It never reads what is on your screen." = "Čita koje su aplikacije u traci izbornika i otvara njihove izbornike. Nikad ne čita što je na tvojem zaslonu.";
 "%@ can't be opened from here" = "%@ se ne može otvoriti odavde";
-"macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything." = "macOS skriva Fokus, Siri i Trenutno se reproducira kad god Coulisse skriva ikone. Klikni strelicu da prikažeš sve.";
+"macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything." = "macOS skriva Fokus, Siri i Trenutno se reproducira kad god Coulisse skriva ikone. Klikni ikonu Coulissea da prikažeš sve.";
 "Coulisse is not hiding icons right now" = "Coulisse trenutačno ne skriva ikone";
 "Every icon is already in the menu bar, so there is nothing to find. Open Settings to see why." = "Svaka je ikona već u traci izbornika pa nema što pronaći. Otvori Postavke da vidiš zašto.";
-"Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon." = "Njezina ikona ne odgovara na Pristupačnost. Klikni strelicu da prikažeš sve, zatim klikni njezinu ikonu.";
+"Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon." = "Njezina ikona ne odgovara na Pristupačnost. Klikni ikonu Coulissea da prikažeš sve, zatim klikni njezinu ikonu.";
 "Presenting" = "Prezentiranje";
 "Paused" = "Pauzirano";
 "Couldn't hide" = "Nije moguće sakriti";
@@ -230,8 +230,8 @@
 "Started by you. It stays on until you stop it." = "Pokrenuo si ga ti. Ostaje uključen dok ga ne zaustaviš.";
 "Hidden now: 1 app" = "Sada skriveno: 1 aplikacija";
 "Hidden now: %d apps" = "Sada skriveno: %d aplikacija";
-"1 sensitive app stays hidden even if you click the arrow" = "1 osjetljiva aplikacija ostaje skrivena čak i ako klikneš strelicu";
-"%d sensitive apps stay hidden even if you click the arrow" = "%d osjetljivih aplikacija ostaje skriveno čak i ako klikneš strelicu";
+"1 sensitive app stays hidden even if you click the arrow" = "1 osjetljiva aplikacija ostaje skrivena čak i ako klikneš ikonu Coulissea";
+"%d sensitive apps stay hidden even if you click the arrow" = "%d osjetljivih aplikacija ostaje skriveno čak i ako klikneš ikonu Coulissea";
 "Stop Presenting" = "Zaustavi prezentiranje";
 "macOS's own items stay." = "Vlastite stavke sustava macOS ostaju.";
 "Hiding paused: camera or microphone in use" = "Skrivanje pauzirano: kamera ili mikrofon u upotrebi";
@@ -254,26 +254,26 @@
 "Turn on automatically" = "Uključi automatski";
 "When a display is mirrored." = "Kad se zaslon zrcali.";
 "Sensitive apps" = "Osjetljive aplikacije";
-"Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Ostaju skrivene tijekom prezentiranja, čak i kad klikneš strelicu, osim dok je skrivanje pauzirano zbog kamere ili mikrofona.";
+"Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Ostaju skrivene tijekom prezentiranja, čak i kad klikneš ikonu Coulissea, osim dok je skrivanje pauzirano zbog kamere ili mikrofona.";
 "Every third-party app icon is hidden. macOS's own items stay." = "Skrivena je ikona svake aplikacije treće strane. Vlastite stavke sustava macOS ostaju.";
 "Click Presenting to see how many apps are hidden, or to stop." = "Klikni Prezentiranje da vidiš koliko je aplikacija skriveno ili da zaustaviš.";
 "If the camera or microphone turns on, hiding pauses once so macOS can show which app uses it." = "Ako se uključi kamera ili mikrofon, skrivanje se jednom pauzira kako bi macOS mogao prikazati koja ih aplikacija koristi.";
 "Hiding keeps going when the camera or microphone turns on, as set in Settings." = "Skrivanje se nastavlja kad se uključi kamera ili mikrofon, kako je postavljeno u Postavkama.";
 "Got it" = "Razumijem";
 "How it works" = "Kako radi";
-"Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored." = "Pokreni ga gornjim prečacem, izbornikom desnog klika na strelici ili automatski kad se zaslon zrcali.";
+"Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored." = "Pokreni ga gornjim prečacem, izbornikom desnog klika na ikoni Coulissea ili automatski kad se zaslon zrcali.";
 "While it is on, every third-party app icon is hidden. macOS's own items stay. Reveal gestures and the new-app question wait." = "Dok je uključen, skrivena je ikona svake aplikacije treće strane. Vlastite stavke sustava macOS ostaju. Geste za prikaz i pitanje o novoj aplikaciji čekaju.";
 "\"Find a hidden icon\" leaves sensitive apps out of its list too." = "\"Pronađi skrivenu ikonu\" izostavlja osjetljive aplikacije i iz svojeg popisa.";
 "If \"Show all icons when the microphone or camera turns on\" is on, a camera or microphone that turns on while you present pauses hiding once, so macOS can show which app uses it. Nothing is hidden meanwhile, sensitive apps included. Hiding resumes when you click Hide again or collapse the bar, or when the camera and microphone turn off. A camera or microphone already on when you start does not pause it. With the switch off, hiding never pauses." = "Ako je uključeno \"Prikaži sve ikone kad se uključi mikrofon ili kamera\", kamera ili mikrofon koji se uključi dok prezentiraš jednom pauzira skrivanje kako bi macOS mogao prikazati koja ih aplikacija koristi. U međuvremenu ništa nije skriveno, ni osjetljive aplikacije. Skrivanje se nastavlja kad klikneš Ponovno sakrij ili sklopiš traku, odnosno kad se kamera i mikrofon isključe. Kamera ili mikrofon koji su već uključeni kad pokreneš prezentaciju ne pauziraju skrivanje. Kad je prekidač isključen, skrivanje se nikad ne pauzira.";
 "Stop it from the Presenting capsule, the shortcut, or the right-click menu. An automatic start also ends when mirroring stops." = "Zaustavi ga iz kapsule Prezentiranje, prečacem ili izbornikom desnog klika. Automatski početak završava i kad zrcaljenje prestane.";
 "Edit..." = "Uredi …";
 "None" = "Nijedno";
-"Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Odaberi aplikacije koje ostaju skrivene tijekom prezentiranja, čak i kad klikneš strelicu, osim dok je skrivanje pauzirano zbog kamere ili mikrofona.";
+"Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Odaberi aplikacije koje ostaju skrivene tijekom prezentiranja, čak i kad klikneš ikonu Coulissea, osim dok je skrivanje pauzirano zbog kamere ili mikrofona.";
 "Apps with a menu bar icon appear here once Coulisse has seen them." = "Aplikacije s ikonom u traci izbornika pojavljuju se ovdje čim ih Coulisse vidi.";
-"Right-click on the arrow" = "Desni klik na strelicu";
+"Right-click on the arrow" = "Desni klik na ikonu Coulissea";
 "Show menu" = "Prikaži izbornik";
 "Show always-hidden icons" = "Prikaži uvijek skrivene ikone";
-"Option-right-click the arrow to open the menu." = "Option-desni klik na strelicu otvara izbornik.";
+"Option-right-click the arrow to open the menu." = "Option-desni klik na ikonu Coulissea otvara izbornik.";
 "Coulisse from the App Store is running. Quit it and switch to this version?" = "Coulisse iz trgovine App Store je pokrenut. Zatvoriti ga i prijeći na ovu verziju?";
 "Only one Coulisse can run at a time. The App Store version stays installed until you choose otherwise." = "Istodobno može raditi samo jedan Coulisse. App Store verzija ostaje instalirana dok ne odlučiš drukčije.";
 "Coulisse %@ is running. Quit it and switch to this version?" = "Coulisse %@ je pokrenut. Zatvoriti ga i prijeći na ovu verziju?";
@@ -306,21 +306,21 @@
 "Or install it with Homebrew:" = "Ili ga instaliraj pomoću alata Homebrew:";
 "Quit this App Store version and move it to the Trash first. Homebrew does not install over it." = "Prvo zatvori ovu App Store verziju i premjesti je u smeće. Homebrew se ne instalira preko nje.";
 "Hiding is paused" = "Skrivanje je pauzirano";
-"macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there." = "macOS skriva ove ikone bez obzira na to što Coulisse dopušta: %@. Nalaze se desno od strelice, pa prekidač za pauziranje u kartici Napredno sve drži vidljivim dok su ondje.";
+"macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there." = "macOS skriva ove ikone bez obzira na to što Coulisse dopušta: %@. Nalaze se desno od ikone Coulissea, pa prekidač za pauziranje u kartici Napredno sve drži vidljivim dok su ondje.";
 "icons with no name" = "ikone bez imena";
 "Nothing to hide" = "Nema što sakriti";
-"Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide." = "Sve su ikone desno od strelice pa nema što sakriti. Drži Command i povuci strelicu desno od ikona koje želiš sakriti.";
+"Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide." = "Sve su ikone desno od ikone Coulissea pa nema što sakriti. Drži Command i povuci ikonu Coulissea desno od ikona koje želiš sakriti.";
 
 "Based on Hidden Bar" = "Temeljeno na Hidden Bar";
 
 /* Coulisse: icon window */
-"Click on the arrow" = "Klik na strelicu";
+"Click on the arrow" = "Klik na ikonu Coulissea";
 "Automatic" = "Automatski";
 "Open the icon window" = "Otvori prozor ikona";
 "Expand the bar" = "Proširi traku";
 "Opens the icon window when the menu bar has no room for every icon, else expands the bar." = "Otvara prozor ikona kada na traci izbornika nema mjesta za sve ikone, inače proširuje traku.";
-"Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar." = "Skrivene ikone otvaraju se u malom prozoru ispod strelice. Shift-klik na strelicu proširuje traku.";
-"Hidden icons come back in the menu bar. Right-click the arrow for the icon window." = "Skrivene ikone vraćaju se na traku izbornika. Desni klik na strelicu za prozor ikona.";
+"Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar." = "Skrivene ikone otvaraju se u malom prozoru ispod ikone Coulissea. Shift-klik na ikonu Coulissea proširuje traku.";
+"Hidden icons come back in the menu bar. Right-click the arrow for the icon window." = "Skrivene ikone vraćaju se na traku izbornika. Desni klik na ikonu Coulissea za prozor ikona.";
 "Show Icon Window" = "Prikaži prozor ikona";
 "Hidden icons" = "Skrivene ikone";
 "Click an icon to open its menu." = "Kliknite ikonu da biste otvorili njezin izbornik.";
@@ -395,15 +395,15 @@
 "Curtain" = "Zavjesa";
 "Search hidden icons" = "Traži skrivene ikone";
 "Right-click: section" = "Desni klik: odjeljak";
-"Shift-click the arrow does the same." = "Shift-klik na strelicu čini isto.";
-"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Traka izbornika je puna: macOS sprema neke ikone u svoj gumb « pokraj strelice Coulissea.";
+"Shift-click the arrow does the same." = "Shift-klik na ikonu Coulissea čini isto.";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Traka izbornika je puna: macOS sprema neke ikone u svoj gumb « pokraj ikone Coulissea.";
 "Make room" = "Napravi mjesta";
 
 /* Coulisse: keep the arrow visible */
-"Keep the arrow visible" = "Zadrži strelicu vidljivom";
-"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "Kad je traka izbornika puna, macOS sprema strelicu u svoj gumb «. Coulisse tada skriva vidljivu ikonu pokraj strelice dok se strelica ne vrati.";
-"Coulisse made room for its arrow" = "Coulisse je napravio mjesta za strelicu";
-"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "Traka izbornika bila je puna pa je macOS spremio strelicu Coulissea u svoj gumb «. Ove su ikone sada skrivene: %@. Kliknite strelicu da biste do njih došli.";
+"Keep the arrow visible" = "Zadrži ikonu Coulissea vidljivom";
+"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "Kad je traka izbornika puna, macOS sprema ikonu Coulissea u svoj gumb «. Coulisse tada skriva vidljivu ikonu pokraj ikone Coulissea dok se ikona Coulissea ne vrati.";
+"Coulisse made room for its arrow" = "Coulisse je napravio mjesta za ikonu Coulissea";
+"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "Traka izbornika bila je puna pa je macOS spremio ikonu Coulissea u svoj gumb «. Ove su ikone sada skrivene: %@. Kliknite ikonu Coulissea da biste do njih došli.";
 
 /* Coulisse: the icon replaces the arrow in Settings */
 "Coulisse icon" = "Ikona Coulissea";
