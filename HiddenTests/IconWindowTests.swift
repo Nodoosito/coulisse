@@ -284,3 +284,29 @@ final class CoulisseSearchTests: XCTestCase {
         XCTAssertNil(IconWindowModel.typedText(characters: "\r", commandOrControl: false))
     }
 }
+
+/// Coulisse icon window v2: the arrow keys move the selection and stop at the ends.
+final class IconWindowSelectionTests: XCTestCase {
+    func test_moveSelection_staysInTheGrid() {
+        XCTAssertEqual(IconWindowModel.moveSelection(0, by: 1, count: 3), 1)
+        XCTAssertEqual(IconWindowModel.moveSelection(2, by: 1, count: 3), 2)
+        XCTAssertEqual(IconWindowModel.moveSelection(0, by: -1, count: 3), 0)
+        XCTAssertEqual(IconWindowModel.moveSelection(4, by: 1, count: 0), 0)
+    }
+}
+
+#if HIDDENBAR_NATIVE_VISIBILITY
+extension IconWindowControllerTests {
+    // Given the window open on 1Password, Paste, Amphetamine
+    // When the down arrow is pressed, then Return
+    // Then the selection moves to Paste and Return opens it
+    func test_arrowKeys_moveTheSelection_andReturnOpensIt() {
+        window.show()
+        XCTAssertEqual(window.selectedIndex, 0)
+        window.perform(.moveDown)
+        XCTAssertEqual(window.selectedIndex, 1)
+        window.perform(.open)
+        XCTAssertEqual(fake.opened, ["com.paste"])
+    }
+}
+#endif

@@ -405,3 +405,11 @@
 "Import these settings?" = "要輸入這些設定嗎？";
 "They replace your current settings, profiles and rules. Coulisse then restarts." = "它們會取代目前的設定、描述檔和規則。之後 Coulisse 會重新啟動。";
 "This file does not hold Coulisse settings." = "此檔案不包含 Coulisse 設定。";
+
+/* Coulisse: icon window v2 */
+"Curtain" = "布幕";
+"Search hidden icons" = "搜尋隱藏的圖示";
+"Right-click: section" = "右鍵：區段";
+"Shift-click the arrow does the same." = "按住 Shift 點按箭頭效果相同。";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "選單列已滿：macOS 把一些圖示放進了它自己的 « 按鈕，就在 Coulisse 箭頭旁邊。";
+"Make room" = "騰出空間";

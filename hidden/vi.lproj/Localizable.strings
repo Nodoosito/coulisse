@@ -390,3 +390,11 @@ Các bước xem biểu tượng luôn ẩn:
 "Import these settings?" = "Nhập các cài đặt này?";
 "They replace your current settings, profiles and rules. Coulisse then restarts." = "Chúng sẽ thay thế cài đặt, hồ sơ và quy tắc hiện tại. Sau đó Coulisse khởi động lại.";
 "This file does not hold Coulisse settings." = "Tệp này không chứa cài đặt của Coulisse.";
+
+/* Coulisse: icon window v2 */
+"Curtain" = "Rèm";
+"Search hidden icons" = "Tìm biểu tượng ẩn";
+"Right-click: section" = "Nhấp phải: mục";
+"Shift-click the arrow does the same." = "Shift-nhấp vào mũi tên cũng vậy.";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Thanh menu đã đầy: macOS đặt một số biểu tượng vào nút « riêng của nó, cạnh mũi tên Coulisse.";
+"Make room" = "Dọn chỗ";

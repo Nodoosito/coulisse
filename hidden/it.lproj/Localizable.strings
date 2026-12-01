@@ -392,3 +392,11 @@ Passi per mostrare le icone sempre nascoste:
 "Import these settings?" = "Importare queste impostazioni?";
 "They replace your current settings, profiles and rules. Coulisse then restarts." = "Sostituiscono le impostazioni, i profili e le regole attuali. Poi Coulisse si riavvia.";
 "This file does not hold Coulisse settings." = "Questo file non contiene impostazioni di Coulisse.";
+
+/* Coulisse: icon window v2 */
+"Curtain" = "Sipario";
+"Search hidden icons" = "Cerca icone nascoste";
+"Right-click: section" = "Clic destro: sezione";
+"Shift-click the arrow does the same." = "Maiusc-clic sulla freccia fa lo stesso.";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "La barra dei menu è piena: macOS mette alcune icone nel proprio pulsante «, accanto alla freccia di Coulisse.";
+"Make room" = "Fai spazio";

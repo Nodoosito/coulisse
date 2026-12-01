@@ -16,8 +16,11 @@ enum ArrowStyle: String, CaseIterable {
     case chevron
     case dot
     case line
+    /// Coulisse: a curtain, closed while icons are hidden. Unlike a chevron, it
+    /// cannot be taken for macOS's own « button.
+    case curtain
 
-    static let `default`: ArrowStyle = .arrow
+    static let `default`: ArrowStyle = .curtain
 
     /// Anything unknown or missing reads as the default, never as "no arrow".
     init(storedValue: String?) {
@@ -31,6 +34,7 @@ enum ArrowStyle: String, CaseIterable {
         case .chevron: return "Chevron"
         case .dot: return "Dot"
         case .line: return "Line"
+        case .curtain: return "Curtain"
         }
     }
 
@@ -79,6 +83,8 @@ enum ArrowStyle: String, CaseIterable {
             return Self.symbol(isCollapsed ? "circle.fill" : "circle", pointSize: 8, weight: .regular)
         case .line:
             return Self.lineImage(length: isCollapsed ? 7 : 14)
+        case .curtain:
+            return Self.symbol(isCollapsed ? "curtains.closed" : "curtains.open", pointSize: 13, weight: .regular)
         }
     }
 

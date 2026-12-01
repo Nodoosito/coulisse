@@ -391,3 +391,11 @@ Her zaman gizli simgeleri görüntüleme adımları:
 "Import these settings?" = "Bu ayarlar içe aktarılsın mı?";
 "They replace your current settings, profiles and rules. Coulisse then restarts." = "Geçerli ayarlarınızın, profillerinizin ve kurallarınızın yerini alır. Ardından Coulisse yeniden başlar.";
 "This file does not hold Coulisse settings." = "Bu dosya Coulisse ayarları içermiyor.";
+
+/* Coulisse: icon window v2 */
+"Curtain" = "Perde";
+"Search hidden icons" = "Gizli simgelerde ara";
+"Right-click: section" = "Sağ tık: bölüm";
+"Shift-click the arrow does the same." = "Oka Shift ile tıklamak da aynısını yapar.";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Menü çubuğunuz dolu: macOS bazı simgeleri Coulisse okunun yanındaki kendi « düğmesine koyar.";
+"Make room" = "Yer aç";

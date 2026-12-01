@@ -392,3 +392,11 @@ Utilisez la fonction de section toujours cachée pour garder vos icônes bien ra
 "Import these settings?" = "Importer ces réglages ?";
 "They replace your current settings, profiles and rules. Coulisse then restarts." = "Ils remplacent vos réglages, profils et règles actuels. Coulisse redémarre ensuite.";
 "This file does not hold Coulisse settings." = "Ce fichier ne contient pas de réglages Coulisse.";
+
+/* Coulisse: icon window v2 */
+"Curtain" = "Rideau";
+"Search hidden icons" = "Rechercher une icône masquée";
+"Right-click: section" = "Clic droit : section";
+"Shift-click the arrow does the same." = "Maj-clic sur la flèche fait de même.";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Votre barre des menus est pleine : macOS range des icônes dans son propre bouton «, à côté de la flèche de Coulisse.";
+"Make room" = "Faire de la place";

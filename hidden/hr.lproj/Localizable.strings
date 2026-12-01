@@ -390,3 +390,11 @@
 "Import these settings?" = "Uvesti ove postavke?";
 "They replace your current settings, profiles and rules. Coulisse then restarts." = "Zamijenit će trenutačne postavke, profile i pravila. Coulisse se zatim ponovno pokreće.";
 "This file does not hold Coulisse settings." = "Ova datoteka ne sadrži postavke Coulissea.";
+
+/* Coulisse: icon window v2 */
+"Curtain" = "Zavjesa";
+"Search hidden icons" = "Traži skrivene ikone";
+"Right-click: section" = "Desni klik: odjeljak";
+"Shift-click the arrow does the same." = "Shift-klik na strelicu čini isto.";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Traka izbornika je puna: macOS sprema neke ikone u svoj gumb « pokraj strelice Coulissea.";
+"Make room" = "Napravi mjesta";

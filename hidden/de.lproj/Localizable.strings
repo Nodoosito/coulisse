@@ -390,3 +390,11 @@ Zum Anzeigen der permanent ausgeblendeten Symbole:
 "Import these settings?" = "Diese Einstellungen importieren?";
 "They replace your current settings, profiles and rules. Coulisse then restarts." = "Sie ersetzen deine aktuellen Einstellungen, Profile und Regeln. Coulisse startet danach neu.";
 "This file does not hold Coulisse settings." = "Diese Datei enthält keine Coulisse-Einstellungen.";
+
+/* Coulisse: icon window v2 */
+"Curtain" = "Vorhang";
+"Search hidden icons" = "Ausgeblendete Symbole suchen";
+"Right-click: section" = "Rechtsklick: Bereich";
+"Shift-click the arrow does the same." = "Umschalt-Klick auf den Pfeil tut dasselbe.";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Deine Menüleiste ist voll: macOS legt einige Symbole in seine eigene «-Taste neben dem Coulisse-Pfeil.";
+"Make room" = "Platz schaffen";

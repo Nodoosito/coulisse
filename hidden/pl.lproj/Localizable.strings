@@ -390,3 +390,11 @@ Jak wyświetlić ikony „Zawsze ukryte”:
 "Import these settings?" = "Zaimportować te ustawienia?";
 "They replace your current settings, profiles and rules. Coulisse then restarts." = "Zastąpią obecne ustawienia, profile i reguły. Następnie Coulisse uruchomi się ponownie.";
 "This file does not hold Coulisse settings." = "Ten plik nie zawiera ustawień Coulisse.";
+
+/* Coulisse: icon window v2 */
+"Curtain" = "Kurtyna";
+"Search hidden icons" = "Szukaj ukrytych ikon";
+"Right-click: section" = "Prawy klik: sekcja";
+"Shift-click the arrow does the same." = "Kliknięcie strzałki z Shift działa tak samo.";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Pasek menu jest pełny: macOS umieszcza część ikon we własnym przycisku « obok strzałki Coulisse.";
+"Make room" = "Zrób miejsce";

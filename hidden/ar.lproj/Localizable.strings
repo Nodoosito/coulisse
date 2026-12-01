@@ -391,3 +391,11 @@
 "Import these settings?" = "استيراد هذه الإعدادات؟";
 "They replace your current settings, profiles and rules. Coulisse then restarts." = "ستحلّ محل إعداداتك وملفاتك الشخصية وقواعدك الحالية. ثم يُعاد تشغيل Coulisse.";
 "This file does not hold Coulisse settings." = "لا يحتوي هذا الملف على إعدادات Coulisse.";
+
+/* Coulisse: icon window v2 */
+"Curtain" = "ستارة";
+"Search hidden icons" = "البحث في الأيقونات المخفية";
+"Right-click: section" = "النقر بالزر الأيمن: القسم";
+"Shift-click the arrow does the same." = "النقر على السهم مع Shift يفعل الشيء نفسه.";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "شريط القوائم ممتلئ: يضع macOS بعض الأيقونات في زر « الخاص به بجوار سهم Coulisse.";
+"Make room" = "إفساح المجال";

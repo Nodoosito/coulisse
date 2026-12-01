@@ -989,7 +989,12 @@ extension StatusBarController {
                 self.expandCollapseIfNeeded()
             },
             openAccessibilitySettings: { AccessibilityPermission.openSystemSettings() },
-            openSettings: { Util.showPrefWindow() })
+            openSettings: { Util.showPrefWindow() },
+            openMenuBarApps: {
+                Util.showPrefWindow()
+                PreferencesWindowController.shared.select(.menuBarApps)
+            },
+            readSystemOverflow: { SystemOverflowNotice.shared.readOverflowButtonShown(completion: $0) })
         let window = IconWindowController(host: host)
         iconWindowStorage = window
         return window
@@ -1227,6 +1232,16 @@ extension StatusBarController {
             showArrivalsIfWaiting()
         case "dump-state":
             break
+        #if HIDDENBAR_NATIVE_VISIBILITY
+        case "icon-window-open":
+            iconWindow.show()
+            if let argument { iconWindow.setQuery(argument) }
+        case "icon-window-key":
+            let keys: [String: PaletteKeyAction] = ["down": .moveDown, "up": .moveUp, "escape": .close]
+            if let action = keys[argument ?? ""] { iconWindow.perform(action) }
+        case "icon-window-close":
+            iconWindowStorage?.close()
+        #endif
         case "palette-open", "palette-query", "palette-select", "palette-activate", "palette-close":
             debugPalette(command, argument: argument)
         case "dump-inventory":

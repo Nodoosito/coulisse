@@ -389,3 +389,11 @@ Steps to view always hidden icons:
 "Import these settings?" = "Import these settings?";
 "They replace your current settings, profiles and rules. Coulisse then restarts." = "They replace your current settings, profiles and rules. Coulisse then restarts.";
 "This file does not hold Coulisse settings." = "This file does not hold Coulisse settings.";
+
+/* Coulisse: icon window v2 */
+"Curtain" = "Curtain";
+"Search hidden icons" = "Search hidden icons";
+"Right-click: section" = "Right-click: section";
+"Shift-click the arrow does the same." = "Shift-click the arrow does the same.";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow.";
+"Make room" = "Make room";

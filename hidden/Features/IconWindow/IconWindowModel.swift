@@ -67,6 +67,12 @@ enum IconWindowModel {
     }
 
     /// How many columns the grid uses: as many as the longest section needs, up to the maximum.
+    /// The selection after an arrow key: it stops at the first and last tile.
+    static func moveSelection(_ index: Int, by step: Int, count: Int) -> Int {
+        guard count > 0 else { return 0 }
+        return min(max(index + step, 0), count - 1)
+    }
+
     /// The tiles in the order the window draws them.
     static func orderedTiles(_ content: IconWindowContent) -> [IconWindowTile] {
         guard case .tiles(let hidden, let alwaysHidden) = content else { return [] }

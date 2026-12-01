@@ -20,6 +20,10 @@ struct IconWindowHost {
     var expandBar: () -> Void
     var openAccessibilitySettings: () -> Void
     var openSettings: () -> Void
+    /// Settings › Icons, where apps move to Always hidden to make room.
+    var openMenuBarApps: () -> Void = {}
+    /// Whether macOS shows its own « button now (the bar is full). Main queue.
+    var readSystemOverflow: (@escaping (Bool) -> Void) -> Void = { $0(false) }
 }
 
 /// The icon window: a small panel under the arrow that shows the hidden apps as
@@ -41,12 +45,18 @@ final class IconWindowController {
     private(set) var content: IconWindowContent = .nothingHidden
     private(set) var openingBundle: String?
     private(set) var failure: String?
-    /// Letters typed into the window to filter the tiles.
+    /// Letters typed into the search field to filter the tiles.
     private(set) var query = ""
+    /// The tile Return opens, in drawing order; the arrow keys move it.
+    private(set) var selectedIndex = 0
+    /// macOS shows its « button: the window says what it is.
+    private(set) var systemOverflowShown = false
     private(set) var panel: PalettePanel?
     private(set) var contentView: IconWindowView?
     private var catalogObserver: NSObjectProtocol?
     private var closedAt: TimeInterval = -.infinity
+    /// The grid's width when the window opened: typing never makes it jump.
+    private var openingColumns = 1
 
     init(host: IconWindowHost,
          catalog: MenuBarItemCatalog = .shared,
@@ -85,8 +95,12 @@ final class IconWindowController {
         openingBundle = nil
         failure = nil
         query = ""
+        selectedIndex = 0
+        systemOverflowShown = false
         refreshContent()
+        openingColumns = IconWindowModel.columns(for: content)
         let view = IconWindowView()
+        view.onQueryChange = { [weak self] in self?.setQuery($0) }
         view.onTileClick = { [weak self] in self?.open($0) }
         view.onMove = { [weak self] section, bundle in self?.move(section, bundle) }
         view.onExpand = { [weak self] in
@@ -97,21 +111,37 @@ final class IconWindowController {
             self?.close()
             self?.host.openSettings()
         }
+        view.onMakeRoom = { [weak self] in
+            self?.close()
+            self?.host.openMenuBarApps()
+        }
         view.onAccessibility = { [weak self] in
             self?.close()
             self?.host.openAccessibilitySettings()
         }
         let panel = PalettePanel(content: view)
         panel.onKey = { [weak self] in self?.perform($0) }
-        panel.onOtherKey = { [weak self] event in self?.typed(event) ?? false }
         panel.onResignKey = { [weak self] in self?.close() }
         self.panel = panel
         contentView = view
         render()
-        if ordersPanelFront { panel.makeKeyAndOrderFront(nil) }
+        if ordersPanelFront {
+            panel.alphaValue = 0
+            panel.makeKeyAndOrderFront(nil)
+            panel.makeFirstResponder(view.searchField)
+            NSAnimationContext.runAnimationGroup { context in
+                context.duration = 0.12
+                panel.animator().alphaValue = 1
+            }
+        }
         catalogObserver = notifications.addObserver(forName: .menuBarCatalogChanged, object: nil, queue: .main) { [weak self] _ in
             self?.refreshContent()
             self?.render()
+        }
+        host.readSystemOverflow { [weak self, weak panel] shown in
+            guard let self, let panel, self.panel === panel, shown != self.systemOverflowShown else { return }
+            self.systemOverflowShown = shown
+            self.render()
         }
     }
 
@@ -130,18 +160,22 @@ final class IconWindowController {
 
     // MARK: Actions
 
-    /// Return opens the first tile, Command-1 to 9 the one at that place, Escape
-    /// clears the letters typed, then closes.
+    /// Return opens the selected tile, the arrows move the selection, Command-1
+    /// to 9 open the tile at that place, Escape clears the search, then closes.
     func perform(_ action: PaletteKeyAction) {
         let tiles = IconWindowModel.orderedTiles(content)
         switch action {
         case .open:
-            if let first = tiles.first { open(first.bundleIdentifier) }
+            if tiles.indices.contains(selectedIndex) { open(tiles[selectedIndex].bundleIdentifier) }
         case .openRow(let index):
             if tiles.indices.contains(index) { open(tiles[index].bundleIdentifier) }
+        case .moveUp, .moveDown:
+            guard !tiles.isEmpty else { return }
+            selectedIndex = IconWindowModel.moveSelection(selectedIndex, by: action == .moveDown ? 1 : -1, count: tiles.count)
+            render()
         case .close:
             if query.isEmpty { close() } else { setQuery("") }
-        case .moveUp, .moveDown, .keepShown, .alwaysHide:
+        case .keepShown, .alwaysHide:
             break
         }
     }
@@ -150,19 +184,9 @@ final class IconWindowController {
         guard newValue != query else { return }
         query = newValue
         failure = nil
+        selectedIndex = 0
         refreshContent()
         render()
-    }
-
-    private func typed(_ event: NSEvent) -> Bool {
-        if event.keyCode == 51 {
-            if !query.isEmpty { setQuery(String(query.dropLast())) }
-            return true
-        }
-        let commandOrControl = !event.modifierFlags.intersection([.command, .control]).isEmpty
-        guard let text = IconWindowModel.typedText(characters: event.characters, commandOrControl: commandOrControl) else { return false }
-        setQuery(query + text)
-        return true
     }
 
     /// A tile was clicked: open that app's own menu.
@@ -205,11 +229,16 @@ final class IconWindowController {
     private func refreshContent() {
         content = IconWindowModel.content(candidates: PaletteController.candidates(from: catalog.entries),
                                           environment: host.environment(), query: query)
+        selectedIndex = min(selectedIndex, max(IconWindowModel.orderedTiles(content).count - 1, 0))
     }
 
     private func render() {
         guard let panel, let contentView else { return }
-        contentView.apply(content: content, query: query, openingBundle: openingBundle, failure: failure,
+        let tiles = IconWindowModel.orderedTiles(content)
+        contentView.apply(content: content, query: query, minColumns: openingColumns,
+                          selectedBundle: tiles.indices.contains(selectedIndex) ? tiles[selectedIndex].bundleIdentifier : nil,
+                          openingBundle: openingBundle, failure: failure,
+                          systemOverflowShown: systemOverflowShown,
                           pinsSections: host.environment().pinsSections,
                           icon: { [catalog] in catalog.entry(for: $0)?.icon })
         contentView.layoutSubtreeIfNeeded()
@@ -221,28 +250,39 @@ final class IconWindowController {
 
 // MARK: - Views
 
-/// The window's content: a header, the grid of hidden apps by section, and a line
-/// that says why the last click opened nothing.
-final class IconWindowView: NSView {
-    static let tileSize = NSSize(width: 64, height: 66)
-    static let tileSpacing: CGFloat = 4
-    static let padding: CGFloat = 12
-    static let minWidth: CGFloat = 300
+/// The window's content: a search field, a note when macOS's « is up, the grid of
+/// hidden apps by section, and a footer with the keys and the way to expand.
+/// The search field and the footer stay put while the grid redraws, so typing
+/// never loses the caret.
+final class IconWindowView: NSView, NSTextFieldDelegate {
+    static let tileSize = NSSize(width: 74, height: 72)
+    static let tileSpacing: CGFloat = 2
+    static let padding: CGFloat = 10
+    static let minWidth: CGFloat = 340
 
+    var onQueryChange: ((String) -> Void)?
     var onTileClick: ((String) -> Void)?
     var onMove: ((MenuBarSection, String) -> Void)?
     var onExpand: (() -> Void)?
     var onSettings: (() -> Void)?
+    var onMakeRoom: (() -> Void)?
     var onAccessibility: (() -> Void)?
 
-    private let stack = NSStackView()
+    let searchField = NSTextField()
+    private let countLabel = NSTextField(labelWithString: "")
+    private let banner = NSStackView()
+    private let body = NSStackView()
+    private let failureLabel = NSTextField(wrappingLabelWithString: "")
+    private let footer = NSStackView()
+    private let expandButton = NSButton()
     private var widthConstraint: NSLayoutConstraint?
+    private var bodyWidth: CGFloat = 0
 
     init() {
         super.init(frame: .zero)
         translatesAutoresizingMaskIntoConstraints = false
         wantsLayer = true
-        layer?.cornerRadius = 14
+        layer?.cornerRadius = 16
         layer?.masksToBounds = true
         layer?.borderWidth = 0.5
         layer?.borderColor = NSColor.separatorColor.cgColor
@@ -254,12 +294,24 @@ final class IconWindowView: NSView {
         blur.translatesAutoresizingMaskIntoConstraints = false
         addSubview(blur)
 
+        let stack = NSStackView(views: [searchRow(), Self.divider(), banner, body, failureLabel, Self.divider(), footerRow()])
         stack.orientation = .vertical
-        stack.alignment = .leading
-        stack.spacing = 6
-        stack.edgeInsets = NSEdgeInsets(top: 10, left: Self.padding, bottom: Self.padding, right: Self.padding)
+        stack.alignment = .width
+        stack.spacing = 0
+        stack.setCustomSpacing(8, after: banner)
         stack.translatesAutoresizingMaskIntoConstraints = false
         addSubview(stack)
+
+        banner.orientation = .horizontal
+        banner.isHidden = true
+        body.orientation = .vertical
+        body.alignment = .leading
+        body.spacing = 4
+        body.edgeInsets = NSEdgeInsets(top: 8, left: Self.padding, bottom: 8, right: Self.padding)
+        failureLabel.font = .systemFont(ofSize: 11)
+        failureLabel.textColor = .systemOrange
+        failureLabel.isHidden = true
+
         let width = widthAnchor.constraint(equalToConstant: Self.minWidth)
         widthConstraint = width
         NSLayoutConstraint.activate([
@@ -287,22 +339,89 @@ final class IconWindowView: NSView {
         return max(minWidth, grid)
     }
 
-    func apply(content: IconWindowContent, query: String = "", openingBundle: String?, failure: String?, pinsSections: Bool,
-               icon: (String) -> NSImage?) {
-        stack.arrangedSubviews.forEach { $0.removeFromSuperview() }
-        let width = Self.width(columns: IconWindowModel.columns(for: content))
+    // MARK: Fixed parts
+
+    private func searchRow() -> NSView {
+        let glass = NSImageView(image: NSImage(systemSymbolName: "magnifyingglass", accessibilityDescription: nil) ?? NSImage())
+        glass.contentTintColor = .secondaryLabelColor
+        glass.symbolConfiguration = .init(pointSize: 14, weight: .medium)
+        searchField.isBordered = false
+        searchField.drawsBackground = false
+        searchField.focusRingType = .none
+        searchField.font = .systemFont(ofSize: 15)
+        searchField.placeholderString = "Search hidden icons".localized
+        searchField.delegate = self
+        searchField.cell?.isScrollable = true
+        searchField.setContentHuggingPriority(.defaultLow, for: .horizontal)
+        countLabel.font = .monospacedDigitSystemFont(ofSize: 11, weight: .semibold)
+        countLabel.textColor = .secondaryLabelColor
+        countLabel.alignment = .center
+        countLabel.wantsLayer = true
+        countLabel.layer?.cornerRadius = 8
+        let row = NSStackView(views: [glass, searchField, countLabel])
+        row.spacing = 8
+        row.alignment = .centerY
+        row.edgeInsets = NSEdgeInsets(top: 11, left: 14, bottom: 11, right: 14)
+        return row
+    }
+
+    private func footerRow() -> NSView {
+        let hints = NSTextField(labelWithString: "↩ " + "Open".localized + "   ↑↓   ⌘1–9   " + "Right-click: section".localized)
+        hints.font = .systemFont(ofSize: 10.5)
+        hints.textColor = .tertiaryLabelColor
+        hints.lineBreakMode = .byTruncatingTail
+        hints.setContentCompressionResistancePriority(.defaultLow, for: .horizontal)
+        expandButton.title = "Expand the bar".localized
+        expandButton.image = NSImage(systemSymbolName: "curtains.open", accessibilityDescription: nil)
+        expandButton.imagePosition = .imageLeading
+        expandButton.bezelStyle = .accessoryBarAction
+        expandButton.controlSize = .small
+        expandButton.target = self
+        expandButton.action = #selector(expandPressed)
+        expandButton.toolTip = "Shift-click the arrow does the same.".localized
+        let gear = NSButton(image: NSImage(systemSymbolName: "gearshape", accessibilityDescription: "Settings…".localized) ?? NSImage(),
+                            target: self, action: #selector(settingsPressed))
+        gear.isBordered = false
+        gear.contentTintColor = .secondaryLabelColor
+        gear.toolTip = "Settings…".localized
+        let spacer = NSView()
+        spacer.setContentHuggingPriority(.init(1), for: .horizontal)
+        footer.setViews([hints, spacer, expandButton, gear], in: .leading)
+        footer.spacing = 8
+        footer.alignment = .centerY
+        footer.edgeInsets = NSEdgeInsets(top: 7, left: 14, bottom: 8, right: 10)
+        return footer
+    }
+
+    private static func divider() -> NSView {
+        let line = NSBox()
+        line.boxType = .separator
+        return line
+    }
+
+    // MARK: Content
+
+    func apply(content: IconWindowContent, query: String = "", minColumns: Int = 1, selectedBundle: String? = nil, openingBundle: String?,
+               failure: String?, systemOverflowShown: Bool = false, pinsSections: Bool, icon: (String) -> NSImage?) {
+        let width = Self.width(columns: max(minColumns, IconWindowModel.columns(for: content)))
         widthConstraint?.constant = width
         let inner = width - 2 * Self.padding
+        if searchField.stringValue != query { searchField.stringValue = query }
+        countLabel.stringValue = content.tileCount > 0 ? "\(content.tileCount)" : ""
+        expandButton.isHidden = content == .accessibilityOff || content == .engineUnavailable
 
-        add(header(count: content.tileCount, query: query, showsExpand: content.tileCount > 0 || !query.isEmpty), width: inner)
+        updateBanner(systemOverflowShown, width: width)
+
+        body.arrangedSubviews.forEach { $0.removeFromSuperview() }
         switch content {
         case .tiles(let hidden, let alwaysHidden):
             let both = !hidden.isEmpty && !alwaysHidden.isEmpty
             for (section, tiles) in [(MenuBarSection.hidden, hidden), (.alwaysHidden, alwaysHidden)] where !tiles.isEmpty {
-                if both { add(sectionLabel(PaletteContentView.sectionTitle(section)), width: inner) }
+                if both || section == .alwaysHidden { add(sectionLabel(PaletteContentView.sectionTitle(section)), width: inner) }
                 for row in IconWindowModel.rows(tiles) {
                     let views = row.map { tile -> NSView in
                         let view = IconTileView(tile: tile, icon: icon(tile.bundleIdentifier),
+                                                selected: tile.bundleIdentifier == selectedBundle && openingBundle == nil,
                                                 opening: tile.bundleIdentifier == openingBundle,
                                                 dimmed: openingBundle != nil && tile.bundleIdentifier != openingBundle,
                                                 pinsSections: pinsSections)
@@ -312,64 +431,51 @@ final class IconWindowView: NSView {
                     }
                     let line = NSStackView(views: views)
                     line.spacing = Self.tileSpacing
-                    stack.addArrangedSubview(line)
+                    body.addArrangedSubview(line)
                 }
             }
-            if let failure {
-                add(wrapping(failure, color: .systemOrange), width: inner)
-            } else {
-                add(wrapping("Click an icon to open its menu, or type a few letters to find one.".localized, color: .secondaryLabelColor), width: inner)
-            }
         case .nothingHidden:
-            add(wrapping("Nothing is hidden right now".localized, color: .secondaryLabelColor), width: inner)
+            add(emptyState(symbol: "checkmark.circle", title: "Nothing is hidden right now".localized,
+                           detail: "Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings.".localized), width: inner)
         case .noMatch(let typed):
-            add(wrapping(String(format: "No hidden icon matches “%@”".localized, typed), color: .secondaryLabelColor), width: inner)
+            add(emptyState(symbol: "magnifyingglass", title: String(format: "No hidden icon matches “%@”".localized, typed),
+                           detail: nil), width: inner)
         case .engineUnavailable:
-            add(wrapping("Coulisse is not hiding icons right now".localized, color: .secondaryLabelColor), width: inner)
+            add(emptyState(symbol: "pause.circle", title: "Coulisse is not hiding icons right now".localized, detail: nil), width: inner)
         case .accessibilityOff:
-            add(wrapping("Coulisse needs Accessibility access".localized, color: .secondaryLabelColor), width: inner)
-            let button = NSButton(title: "Open System Settings".localized, target: self, action: #selector(accessibilityPressed))
-            button.bezelStyle = .rounded
-            button.controlSize = .small
-            stack.addArrangedSubview(button)
+            add(emptyState(symbol: "lock.shield", title: "Coulisse needs Accessibility access".localized,
+                           detail: nil, button: ("Open System Settings".localized, #selector(accessibilityPressed))), width: inner)
         }
+
+        failureLabel.stringValue = failure ?? ""
+        failureLabel.isHidden = failure == nil
+        failureLabel.preferredMaxLayoutWidth = inner
+    }
+
+    private func updateBanner(_ shown: Bool, width: CGFloat) {
+        banner.arrangedSubviews.forEach { $0.removeFromSuperview() }
+        banner.isHidden = !shown
+        guard shown else { return }
+        let icon = NSImageView(image: NSImage(systemSymbolName: "chevron.left.2", accessibilityDescription: nil) ?? NSImage())
+        icon.contentTintColor = .systemOrange
+        let text = NSTextField(wrappingLabelWithString: "Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow.".localized)
+        text.font = .systemFont(ofSize: 11)
+        text.preferredMaxLayoutWidth = width - 150
+        let room = NSButton(title: "Make room".localized, target: self, action: #selector(makeRoomPressed))
+        room.bezelStyle = .accessoryBarAction
+        room.controlSize = .small
+        banner.setViews([icon, text, room], in: .leading)
+        banner.spacing = 8
+        banner.alignment = .centerY
+        banner.edgeInsets = NSEdgeInsets(top: 8, left: 14, bottom: 8, right: 10)
+        banner.wantsLayer = true
+        banner.layer?.backgroundColor = NSColor.systemOrange.withAlphaComponent(0.1).cgColor
     }
 
     private func add(_ view: NSView, width: CGFloat) {
-        stack.addArrangedSubview(view)
+        body.addArrangedSubview(view)
         view.translatesAutoresizingMaskIntoConstraints = false
         view.widthAnchor.constraint(equalToConstant: width).isActive = true
-    }
-
-    private func header(count: Int, query: String, showsExpand: Bool) -> NSView {
-        let title = NSTextField(labelWithString: query.isEmpty ? "Hidden icons".localized : "“\(query)”")
-        title.font = .systemFont(ofSize: 13, weight: .semibold)
-        let badge = NSTextField(labelWithString: count > 0 ? "\(count)" : "")
-        badge.font = .systemFont(ofSize: 12, weight: .medium)
-        badge.textColor = .secondaryLabelColor
-        let spacer = NSView()
-        spacer.setContentHuggingPriority(.init(1), for: .horizontal)
-        var views: [NSView] = [title, badge, spacer]
-        if showsExpand {
-            views.append(Self.iconButton("rectangle.expand.horizontal", tip: "Expand the bar".localized,
-                                         target: self, action: #selector(expandPressed)))
-        }
-        views.append(Self.iconButton("gearshape", tip: "Settings…".localized, target: self, action: #selector(settingsPressed)))
-        let row = NSStackView(views: views)
-        row.spacing = 6
-        row.alignment = .centerY
-        return row
-    }
-
-    private static func iconButton(_ symbol: String, tip: String, target: AnyObject, action: Selector) -> NSButton {
-        let image = NSImage(systemSymbolName: symbol, accessibilityDescription: tip) ?? NSImage()
-        let button = NSButton(image: image, target: target, action: action)
-        button.isBordered = false
-        button.bezelStyle = .accessoryBarAction
-        button.contentTintColor = .secondaryLabelColor
-        button.toolTip = tip
-        button.setAccessibilityLabel(tip)
-        return button
     }
 
     private func sectionLabel(_ text: String) -> NSView {
@@ -379,15 +485,42 @@ final class IconWindowView: NSView {
         return label
     }
 
-    private func wrapping(_ text: String, color: NSColor) -> NSTextField {
-        let label = NSTextField(wrappingLabelWithString: text)
-        label.font = .systemFont(ofSize: 11)
-        label.textColor = color
-        return label
+    private func emptyState(symbol: String, title: String, detail: String?, button: (String, Selector)? = nil) -> NSView {
+        let image = NSImageView(image: NSImage(systemSymbolName: symbol, accessibilityDescription: nil) ?? NSImage())
+        image.symbolConfiguration = .init(pointSize: 22, weight: .regular)
+        image.contentTintColor = .tertiaryLabelColor
+        let titleLabel = NSTextField(wrappingLabelWithString: title)
+        titleLabel.font = .systemFont(ofSize: 13, weight: .medium)
+        titleLabel.alignment = .center
+        var views: [NSView] = [image, titleLabel]
+        if let detail {
+            let detailLabel = NSTextField(wrappingLabelWithString: detail)
+            detailLabel.font = .systemFont(ofSize: 11)
+            detailLabel.textColor = .secondaryLabelColor
+            detailLabel.alignment = .center
+            views.append(detailLabel)
+        }
+        if let button {
+            let control = NSButton(title: button.0, target: self, action: button.1)
+            control.bezelStyle = .rounded
+            control.controlSize = .small
+            views.append(control)
+        }
+        let stack = NSStackView(views: views)
+        stack.orientation = .vertical
+        stack.alignment = .centerX
+        stack.spacing = 6
+        stack.edgeInsets = NSEdgeInsets(top: 14, left: 8, bottom: 14, right: 8)
+        return stack
+    }
+
+    func controlTextDidChange(_ notification: Notification) {
+        onQueryChange?(searchField.stringValue)
     }
 
     @objc private func expandPressed() { onExpand?() }
     @objc private func settingsPressed() { onSettings?() }
+    @objc private func makeRoomPressed() { onMakeRoom?() }
     @objc private func accessibilityPressed() { onAccessibility?() }
 }
 
@@ -399,25 +532,28 @@ final class IconTileView: NSView {
 
     private let tile: IconWindowTile
     private let pinsSections: Bool
+    private let isSelectedTile: Bool
+    private let name: NSTextField
     private var hovering = false {
         didSet { paint() }
     }
 
-    init(tile: IconWindowTile, icon: NSImage?, opening: Bool, dimmed: Bool, pinsSections: Bool) {
+    init(tile: IconWindowTile, icon: NSImage?, selected: Bool = false, opening: Bool, dimmed: Bool, pinsSections: Bool) {
         self.tile = tile
         self.pinsSections = pinsSections
+        isSelectedTile = selected
+        name = NSTextField(labelWithString: opening ? "Opening…".localized : tile.name)
         super.init(frame: .zero)
         translatesAutoresizingMaskIntoConstraints = false
         wantsLayer = true
-        layer?.cornerRadius = 10
-        alphaValue = dimmed ? 0.45 : 1
+        layer?.cornerRadius = 12
+        alphaValue = dimmed ? 0.4 : 1
 
         let image = NSImageView(image: icon ?? NSImage(systemSymbolName: "app.dashed", accessibilityDescription: nil) ?? NSImage())
         image.imageScaling = .scaleProportionallyUpOrDown
         image.translatesAutoresizingMaskIntoConstraints = false
         image.alphaValue = opening ? 0.5 : 1
-        let name = NSTextField(labelWithString: opening ? "Opening…".localized : tile.name)
-        name.font = .systemFont(ofSize: 10.5)
+        name.font = .systemFont(ofSize: 11, weight: selected ? .semibold : .regular)
         name.alignment = .center
         name.lineBreakMode = .byTruncatingTail
         name.maximumNumberOfLines = 1
@@ -429,11 +565,11 @@ final class IconTileView: NSView {
             heightAnchor.constraint(equalToConstant: IconWindowView.tileSize.height),
             image.topAnchor.constraint(equalTo: topAnchor, constant: 8),
             image.centerXAnchor.constraint(equalTo: centerXAnchor),
-            image.widthAnchor.constraint(equalToConstant: 32),
-            image.heightAnchor.constraint(equalToConstant: 32),
+            image.widthAnchor.constraint(equalToConstant: 36),
+            image.heightAnchor.constraint(equalToConstant: 36),
             name.topAnchor.constraint(equalTo: image.bottomAnchor, constant: 5),
-            name.leadingAnchor.constraint(equalTo: leadingAnchor, constant: 3),
-            name.trailingAnchor.constraint(equalTo: trailingAnchor, constant: -3),
+            name.leadingAnchor.constraint(equalTo: leadingAnchor, constant: 4),
+            name.trailingAnchor.constraint(equalTo: trailingAnchor, constant: -4),
         ])
         toolTip = tile.name
         setAccessibilityElement(true)
@@ -453,6 +589,11 @@ final class IconTileView: NSView {
     override func mouseEntered(with event: NSEvent) { hovering = true }
     override func mouseExited(with event: NSEvent) { hovering = false }
 
+    override func viewDidMoveToWindow() {
+        super.viewDidMoveToWindow()
+        paint()
+    }
+
     override func viewDidChangeEffectiveAppearance() {
         super.viewDidChangeEffectiveAppearance()
         paint()
@@ -460,7 +601,14 @@ final class IconTileView: NSView {
 
     private func paint() {
         effectiveAppearance.performAsCurrentDrawingAppearance {
-            layer?.backgroundColor = hovering ? NSColor.labelColor.withAlphaComponent(0.1).cgColor : nil
+            if isSelectedTile {
+                layer?.backgroundColor = NSColor.controlAccentColor.withAlphaComponent(hovering ? 0.28 : 0.2).cgColor
+                layer?.borderColor = NSColor.controlAccentColor.withAlphaComponent(0.6).cgColor
+                layer?.borderWidth = 1
+            } else {
+                layer?.backgroundColor = hovering ? NSColor.labelColor.withAlphaComponent(0.08).cgColor : nil
+                layer?.borderWidth = 0
+            }
         }
     }
 

@@ -41,9 +41,9 @@ final class ArrowStyleTests: XCTestCase {
     func test_default_isTheCurrentArrow() {
         AppDefaults.store.removeObject(forKey: UserDefaults.Key.arrowStyle)
 
-        XCTAssertEqual(ArrowStyle.default, .arrow)
-        XCTAssertEqual(AppDelegate.defaultPreferenceValues[UserDefaults.Key.arrowStyle] as? String, "arrow")
-        XCTAssertEqual(Preferences.arrowStyle, .arrow)
+        XCTAssertEqual(ArrowStyle.default, .curtain, "Coulisse: a curtain cannot be taken for macOS's «")
+        XCTAssertEqual(AppDelegate.defaultPreferenceValues[UserDefaults.Key.arrowStyle] as? String, "curtain")
+        XCTAssertEqual(Preferences.arrowStyle, .curtain)
     }
 
     // MARK: mapping
@@ -52,8 +52,8 @@ final class ArrowStyleTests: XCTestCase {
     // When listing them and reading their stored names
     // Then the order and the stored names are fixed (the names live in users' defaults)
     func test_styles_haveStableOrderAndStoredNames() {
-        XCTAssertEqual(ArrowStyle.allCases, [.arrow, .chevron, .dot, .line])
-        XCTAssertEqual(ArrowStyle.allCases.map(\.rawValue), ["arrow", "chevron", "dot", "line"])
+        XCTAssertEqual(ArrowStyle.allCases, [.arrow, .chevron, .dot, .line, .curtain])
+        XCTAssertEqual(ArrowStyle.allCases.map(\.rawValue), ["arrow", "chevron", "dot", "line", "curtain"])
     }
 
     // Given a stored value
@@ -64,9 +64,10 @@ final class ArrowStyleTests: XCTestCase {
         XCTAssertEqual(ArrowStyle(storedValue: "chevron"), .chevron)
         XCTAssertEqual(ArrowStyle(storedValue: "dot"), .dot)
         XCTAssertEqual(ArrowStyle(storedValue: "line"), .line)
-        XCTAssertEqual(ArrowStyle(storedValue: "sparkles"), .arrow)
-        XCTAssertEqual(ArrowStyle(storedValue: ""), .arrow)
-        XCTAssertEqual(ArrowStyle(storedValue: nil), .arrow)
+        XCTAssertEqual(ArrowStyle(storedValue: "curtain"), .curtain)
+        XCTAssertEqual(ArrowStyle(storedValue: "sparkles"), .curtain)
+        XCTAssertEqual(ArrowStyle(storedValue: ""), .curtain)
+        XCTAssertEqual(ArrowStyle(storedValue: nil), .curtain)
     }
 
     // Given each style
@@ -86,7 +87,7 @@ final class ArrowStyleTests: XCTestCase {
     func test_garbageStoredValue_readsAsDefault() {
         AppDefaults.store.set("not-a-style", forKey: UserDefaults.Key.arrowStyle)
 
-        XCTAssertEqual(Preferences.arrowStyle, .arrow)
+        XCTAssertEqual(Preferences.arrowStyle, ArrowStyle.default)
     }
 
     // Given an observer of the style notification

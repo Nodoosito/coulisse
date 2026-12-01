@@ -390,3 +390,11 @@
 "Import these settings?" = "Імпортувати ці параметри?";
 "They replace your current settings, profiles and rules. Coulisse then restarts." = "Вони замінять поточні параметри, профілі й правила. Потім Coulisse перезапуститься.";
 "This file does not hold Coulisse settings." = "Цей файл не містить параметрів Coulisse.";
+
+/* Coulisse: icon window v2 */
+"Curtain" = "Завіса";
+"Search hidden icons" = "Шукати приховані значки";
+"Right-click: section" = "Правий клік: розділ";
+"Shift-click the arrow does the same." = "Shift-клік на стрілці робить те саме.";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Смуга меню заповнена: macOS ховає деякі значки у власну кнопку « поруч зі стрілкою Coulisse.";
+"Make room" = "Звільнити місце";
