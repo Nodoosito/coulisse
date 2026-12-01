@@ -400,3 +400,9 @@ Utilisez la fonction de section toujours cachée pour garder vos icônes bien ra
 "Shift-click the arrow does the same." = "Maj-clic sur la flèche fait de même.";
 "Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Votre barre des menus est pleine : macOS range des icônes dans son propre bouton «, à côté de la flèche de Coulisse.";
 "Make room" = "Faire de la place";
+
+/* Coulisse: keep the arrow visible */
+"Keep the arrow visible" = "Garder la flèche visible";
+"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "Quand la barre des menus est pleine, macOS range la flèche dans son bouton «. Coulisse masque alors l’icône visible à côté de la flèche jusqu’à ce qu’elle réapparaisse.";
+"Coulisse made room for its arrow" = "Coulisse a fait de la place pour sa flèche";
+"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "Votre barre des menus était pleine : macOS avait rangé la flèche de Coulisse dans son bouton «. Ces icônes sont maintenant masquées : %@. Cliquez sur la flèche pour les retrouver.";

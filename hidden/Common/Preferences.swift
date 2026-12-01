@@ -335,6 +335,12 @@ enum Preferences {
         set { AppDefaults.store.set(newValue, forKey: UserDefaults.Key.paletteIncludesVisible) }
     }
 
+    // Coulisse: hide the shown app next to the arrow when macOS puts the arrow in «. On until turned off.
+    static var keepArrowVisible: Bool {
+        get { AppDefaults.store.object(forKey: UserDefaults.Key.keepArrowVisible) as? Bool ?? true }
+        set { AppDefaults.store.set(newValue, forKey: UserDefaults.Key.keepArrowVisible) }
+    }
+
     static var notchOverflowEnabled: Bool {
         get {
             AppDefaults.store.bool(forKey: UserDefaults.Key.notchOverflowEnabled)

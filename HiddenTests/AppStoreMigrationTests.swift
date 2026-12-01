@@ -103,6 +103,7 @@ final class AppStoreMigrationTests: XCTestCase {
             UserDefaults.Key.arrowClickMode, UserDefaults.Key.autoHideCountsFromPointer, UserDefaults.Key.autoHideOnAppSwitch,
             UserDefaults.Key.displayShowAll, UserDefaults.Key.menuBarTintEnabled, UserDefaults.Key.menuBarTintColor,
             UserDefaults.Key.menuBarTintOpacity, UserDefaults.Key.paletteIncludesVisible,
+            UserDefaults.Key.keepArrowVisible,
         ]
         XCTAssertEqual(Set(AppStoreSettingsImport.importableKeys.keys), appKeys)
     }

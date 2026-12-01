@@ -397,3 +397,9 @@
 "Shift-click the arrow does the same." = "Shiftキーを押しながら矢印をクリックしても同じです。";
 "Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "メニューバーがいっぱいです：macOSが一部のアイコンをCoulisseの矢印の隣にある独自の«ボタンにしまっています。";
 "Make room" = "スペースを空ける";
+
+/* Coulisse: keep the arrow visible */
+"Keep the arrow visible" = "矢印を常に表示";
+"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "メニューバーがいっぱいになると、macOSは矢印を独自の«ボタンにしまいます。そのときCoulisseは矢印が戻るまで、矢印の隣にある表示中のアイコンを隠します。";
+"Coulisse made room for its arrow" = "Coulisseが矢印のためにスペースを空けました";
+"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "メニューバーがいっぱいだったため、macOSがCoulisseの矢印を«ボタンにしまっていました。次のアイコンを隠しました：%@。矢印をクリックすると表示できます。";

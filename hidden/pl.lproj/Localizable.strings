@@ -398,3 +398,9 @@ Jak wyświetlić ikony „Zawsze ukryte”:
 "Shift-click the arrow does the same." = "Kliknięcie strzałki z Shift działa tak samo.";
 "Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Pasek menu jest pełny: macOS umieszcza część ikon we własnym przycisku « obok strzałki Coulisse.";
 "Make room" = "Zrób miejsce";
+
+/* Coulisse: keep the arrow visible */
+"Keep the arrow visible" = "Utrzymuj strzałkę widoczną";
+"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "Gdy pasek menu jest pełny, macOS chowa strzałkę do przycisku «. Coulisse ukrywa wtedy widoczną ikonę obok strzałki, aż strzałka wróci.";
+"Coulisse made room for its arrow" = "Coulisse zrobił miejsce na swoją strzałkę";
+"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "Pasek menu był pełny, więc macOS schował strzałkę Coulisse do przycisku «. Te ikony są teraz ukryte: %@. Kliknij strzałkę, aby się do nich dostać.";

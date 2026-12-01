@@ -72,6 +72,7 @@ enum AppStoreSettingsImport {
         UserDefaults.Key.menuBarTintColor: .string,
         UserDefaults.Key.menuBarTintOpacity: .number,
         UserDefaults.Key.paletteIncludesVisible: .number,
+        UserDefaults.Key.keepArrowVisible: .number,
     ]
 
     /// Importable keys the direct build writes by itself on its first collapse:

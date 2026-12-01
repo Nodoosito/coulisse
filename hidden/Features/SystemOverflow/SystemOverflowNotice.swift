@@ -101,7 +101,8 @@ final class SystemOverflowNotice {
     /// Call after a collapse the user asked for (click or hotkey). `isCollapsed`
     /// is asked again when the delayed check runs, so an expand in between cancels it.
     func checkAfterCollapse(arrow: NSStatusItem, isCollapsed: @escaping () -> Bool) {
-        guard MenuBarEngineFactory.usesNativeEngine(), policy.shouldShow(), !isChecking else { return }
+        // Coulisse: "Keep the arrow visible" makes room instead of explaining.
+        guard MenuBarEngineFactory.usesNativeEngine(), policy.shouldShow(), !isChecking, !Preferences.keepArrowVisible else { return }
         isChecking = true
         check(arrow: arrow, isCollapsed: isCollapsed, after: Self.settleDelay, retriesLeft: 1)
     }
@@ -166,6 +167,19 @@ final class SystemOverflowNotice {
                     completion(isExpanded() ? moved : nil)
                 }
             }
+        }
+    }
+
+    /// Coulisse: whether macOS has put the arrow into its « button. nil when it
+    /// cannot tell (the bar expanded meanwhile). Main queue.
+    func isArrowInOverflow(arrow: NSStatusItem, isCollapsed: @escaping () -> Bool, completion: @escaping (Bool?) -> Void) {
+        guard isCollapsed(), arrow.button?.window != nil else { return completion(nil) }
+        indicator.readButtons { [weak arrow] buttons in
+            guard isCollapsed(), let window = arrow?.button?.window else { return completion(nil) }
+            completion(SystemOverflowMatcher.isItemInSystemOverflow(windowFrame: window.frame,
+                                                                    hasScreen: window.screen != nil,
+                                                                    occlusionVisible: window.occlusionState.contains(.visible),
+                                                                    indicators: buttons))
         }
     }
 

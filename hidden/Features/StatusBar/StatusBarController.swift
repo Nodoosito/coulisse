@@ -591,6 +591,11 @@ class StatusBarController: MenuBarItemProvider {
             SystemOverflowNotice.shared.checkAfterCollapse(arrow: btnExpandCollapse,
                                                            isCollapsed: { [weak self] in self?.isCollapsed ?? false })
         }
+        // Coulisse: every collapse, the launch one included, can push the arrow into «.
+        if MenuBarEngineFactory.usesNativeEngine() {
+            KeepArrowVisible.shared.checkAfterCollapse(arrow: btnExpandCollapse,
+                                                       isCollapsed: { [weak self] in self?.isCollapsed ?? false })
+        }
         #endif
     }
 

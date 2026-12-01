@@ -413,3 +413,9 @@
 "Shift-click the arrow does the same." = "按住 Shift 點按箭頭效果相同。";
 "Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "選單列已滿：macOS 把一些圖示放進了它自己的 « 按鈕，就在 Coulisse 箭頭旁邊。";
 "Make room" = "騰出空間";
+
+/* Coulisse: keep the arrow visible */
+"Keep the arrow visible" = "保持箭頭可見";
+"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "選單列已滿時，macOS 會把箭頭放進它的 « 按鈕。Coulisse 會隱藏箭頭旁邊的顯示中圖示，直到箭頭重新出現。";
+"Coulisse made room for its arrow" = "Coulisse 為箭頭騰出了空間";
+"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "你的選單列已滿，macOS 把 Coulisse 箭頭放進了 « 按鈕。以下圖示現已隱藏：%@。點按箭頭即可找到它們。";

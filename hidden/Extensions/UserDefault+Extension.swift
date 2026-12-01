@@ -42,6 +42,7 @@ extension UserDefaults {
         static let menuBarTintColor = "menuBarTintColor"
         static let menuBarTintOpacity = "menuBarTintOpacity"
         static let paletteIncludesVisible = "paletteIncludesVisible"
+        static let keepArrowVisible = "keepArrowVisible"
         // Internal: not user-facing, so not in the App Store import whitelist.
         static let menuBarCatalogFirstSeen = "menuBarCatalogFirstSeen"
         static let arrivalsPending = "arrivalsPending"

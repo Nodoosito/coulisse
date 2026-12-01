@@ -397,3 +397,9 @@ Steps to view always hidden icons:
 "Shift-click the arrow does the same." = "Shift-click the arrow does the same.";
 "Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow.";
 "Make room" = "Make room";
+
+/* Coulisse: keep the arrow visible */
+"Keep the arrow visible" = "Keep the arrow visible";
+"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back.";
+"Coulisse made room for its arrow" = "Coulisse made room for its arrow";
+"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them.";

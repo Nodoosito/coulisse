@@ -40,6 +40,13 @@ final class AdvancedSettingsViewController: SettingsPaneController {
                                           control: fullBar),
                     rightClickRow(),
                     displayShowAllRow()]
+        if context.usesNativeEngine {
+            let keep = boundSwitch(UserDefaults.Key.keepArrowVisible, read: { Preferences.keepArrowVisible },
+                                   write: { Preferences.keepArrowVisible = $0 })
+            rows.insert(SettingsForm.row("Keep the arrow visible".localized,
+                                         caption: "When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back.".localized,
+                                         control: keep), at: 0)
+        }
         // The notch row only where a notch exists and macOS can put icons behind it.
         if context.showsNotchOverflow {
             let notch = boundSwitch(UserDefaults.Key.notchOverflowEnabled, read: { Preferences.notchOverflowEnabled },
