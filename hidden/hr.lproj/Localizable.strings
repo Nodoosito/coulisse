@@ -404,3 +404,6 @@
 "When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "Kad je traka izbornika puna, macOS sprema strelicu u svoj gumb «. Coulisse tada skriva vidljivu ikonu pokraj strelice dok se strelica ne vrati.";
 "Coulisse made room for its arrow" = "Coulisse je napravio mjesta za strelicu";
 "Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "Traka izbornika bila je puna pa je macOS spremio strelicu Coulissea u svoj gumb «. Ove su ikone sada skrivene: %@. Kliknite strelicu da biste do njih došli.";
+
+/* Coulisse: the icon replaces the arrow in Settings */
+"Coulisse icon" = "Ikona Coulissea";

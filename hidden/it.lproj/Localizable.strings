@@ -406,3 +406,6 @@ Passi per mostrare le icone sempre nascoste:
 "When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "Quando la barra dei menu è piena, macOS mette la freccia nel suo pulsante «. Coulisse nasconde allora l’icona visibile accanto alla freccia finché la freccia non ricompare.";
 "Coulisse made room for its arrow" = "Coulisse ha fatto spazio alla sua freccia";
 "Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "La barra dei menu era piena, quindi macOS aveva messo la freccia di Coulisse nel suo pulsante «. Queste icone ora sono nascoste: %@. Fai clic sulla freccia per raggiungerle.";
+
+/* Coulisse: the icon replaces the arrow in Settings */
+"Coulisse icon" = "Icona di Coulisse";

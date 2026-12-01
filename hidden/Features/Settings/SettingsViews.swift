@@ -132,6 +132,20 @@ private final class StatusBadgeView: NSView {
 final class MenuBarPreviewView: NSView {
     var boundary: PreviewBoundary = .separator { didSet { needsDisplay = true; invalidateIntrinsicContentSize() } }
     var showsAlwaysHidden = false { didSet { needsDisplay = true; invalidateIntrinsicContentSize() } }
+    // Coulisse: the preview draws the icon style picked in Appearance.
+    private var styleObserver: NSObjectProtocol?
+
+    override func viewDidMoveToWindow() {
+        super.viewDidMoveToWindow()
+        guard styleObserver == nil, window != nil else { return }
+        styleObserver = NotificationCenter.default.addObserver(forName: .arrowStyleChanged, object: nil, queue: .main) { [weak self] _ in
+            self?.needsDisplay = true
+        }
+    }
+
+    deinit {
+        styleObserver.map(NotificationCenter.default.removeObserver)
+    }
 
     private enum Item {
         case symbol(String, dimmed: Bool)
@@ -151,7 +165,9 @@ final class MenuBarPreviewView: NSView {
     // Labels that would collide take a second line: the separator sits next to
     // the arrow, and the always-hidden section adds the translucent bar.
     override var intrinsicContentSize: NSSize {
-        NSSize(width: NSView.noIntrinsicMetric, height: showsAlwaysHidden || boundary == .separator ? 72 : 56)
+        // Coulisse: "Coulisse icon" is wider than "Arrow" was and takes the second
+        // line of labels too, so the room for it is always there.
+        NSSize(width: NSView.noIntrinsicMetric, height: 72)
     }
 
     static let clockText: String = {
@@ -175,10 +191,10 @@ final class MenuBarPreviewView: NSView {
         add([.symbol("drop", dimmed: false), .symbol("cylinder", dimmed: false), .symbol("gamecontroller", dimmed: false)], zone: "Hidden")
         switch boundary {
         case .arrow:
-            add([.arrow], zone: "Arrow", edge: true)
+            add([.arrow], zone: "Coulisse icon", edge: true)
         case .separator:
             add([.separator], zone: "Separator", edge: true)
-            add([.arrow], zone: "Arrow")
+            add([.arrow], zone: "Coulisse icon")
         }
         add([.symbol("battery.75percent", dimmed: false), .symbol("wifi", dimmed: false),
              .symbol("magnifyingglass", dimmed: false), .symbol("switch.2", dimmed: false)], zone: "Always shown")
@@ -257,7 +273,17 @@ final class MenuBarPreviewView: NSView {
         case .symbol(let name, let dimmed):
             drawSymbol(name, in: frame, color: dimmed ? NSColor.labelColor.withAlphaComponent(0.35) : .labelColor)
         case .arrow:
-            drawSymbol("chevron.right", in: frame, color: .labelColor)
+            // Coulisse: the icon the user picked in Appearance (the curtain by
+            // default), as it looks while the hidden icons are shown.
+            if let image = Preferences.arrowStyle.collapseImage() {
+                let scale = min(16 / max(image.size.height, 1), 1.4)
+                let size = NSSize(width: image.size.width * scale, height: image.size.height * scale)
+                image.tinted(.labelColor).draw(in: NSRect(x: frame.midX - size.width / 2, y: frame.midY - size.height / 2,
+                                                          width: size.width, height: size.height),
+                                               from: .zero, operation: .sourceOver, fraction: 1, respectFlipped: true, hints: nil)
+            } else {
+                drawSymbol("chevron.right", in: frame, color: .labelColor)
+            }
         case .translucentBar:
             NSColor.labelColor.withAlphaComponent(0.3).setFill()
             NSBezierPath(roundedRect: NSRect(x: frame.midX - 2.5, y: frame.midY - 7, width: 5, height: 14), xRadius: 2, yRadius: 2).fill()

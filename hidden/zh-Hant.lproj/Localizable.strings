@@ -419,3 +419,6 @@
 "When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "選單列已滿時，macOS 會把箭頭放進它的 « 按鈕。Coulisse 會隱藏箭頭旁邊的顯示中圖示，直到箭頭重新出現。";
 "Coulisse made room for its arrow" = "Coulisse 為箭頭騰出了空間";
 "Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "你的選單列已滿，macOS 把 Coulisse 箭頭放進了 « 按鈕。以下圖示現已隱藏：%@。點按箭頭即可找到它們。";
+
+/* Coulisse: the icon replaces the arrow in Settings */
+"Coulisse icon" = "Coulisse 圖示";

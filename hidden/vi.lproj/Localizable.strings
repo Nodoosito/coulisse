@@ -404,3 +404,6 @@ Các bước xem biểu tượng luôn ẩn:
 "When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "Khi thanh menu đầy, macOS đưa mũi tên vào nút « của nó. Coulisse sẽ ẩn biểu tượng đang hiện cạnh mũi tên cho đến khi mũi tên hiện lại.";
 "Coulisse made room for its arrow" = "Coulisse đã dọn chỗ cho mũi tên";
 "Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "Thanh menu đã đầy nên macOS đã đưa mũi tên Coulisse vào nút «. Các biểu tượng này giờ đã ẩn: %@. Nhấp vào mũi tên để mở chúng.";
+
+/* Coulisse: the icon replaces the arrow in Settings */
+"Coulisse icon" = "Biểu tượng Coulisse";

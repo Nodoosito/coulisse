@@ -29,7 +29,7 @@ final class AppearanceSettingsViewController: SettingsPaneController {
 
         let fade = boundSwitch(UserDefaults.Key.stealthExpandIconEnabled, read: { Preferences.stealthExpandIconEnabled },
                                write: { Preferences.stealthExpandIconEnabled = $0 })
-        addSection("Arrow".localized, rows: [
+        addSection("Coulisse icon".localized, rows: [
             tileRow,
             SettingsForm.row("Fade the arrow when icons are hidden".localized,
                              caption: "The arrow turns almost invisible until you need it. It is still there to click.".localized,
