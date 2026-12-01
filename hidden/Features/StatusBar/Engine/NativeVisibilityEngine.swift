@@ -132,6 +132,9 @@ final class NativeVisibilityEngine: MenuBarEngine {
     private let sensitiveApps: () -> Set<String>
     // Coulisse: hidden apps that per-app rules show right now (their front app is active).
     private let ruleShownApps: () -> Set<String>
+    // Coulisse: false while macOS keeps the arrow in its « button (or the menu bar
+    // is not drawn): positions are then measured from the wrong place.
+    private let arrowIsOnScreen: () -> Bool
     private var presentation = PresentationState()
     private var seenPhase: PresentationPhase = .off
     private var terminationObserver: (NotificationCenter, NSObjectProtocol)?
@@ -190,6 +193,7 @@ final class NativeVisibilityEngine: MenuBarEngine {
          expandsWhenCaptureStarts: @escaping () -> Bool = { true },
          sensitiveApps: @escaping () -> Set<String> = { [] },
          ruleShownApps: @escaping () -> Set<String> = { [] },
+         arrowIsOnScreen: @escaping () -> Bool = { true },
          terminationNotifications: NotificationCenter = .default,
          sectionMemory: MenuBarSectionMemory = InMemorySectionMemory(),
          workspaceNotifications: NotificationCenter? = nil,
@@ -211,6 +215,7 @@ final class NativeVisibilityEngine: MenuBarEngine {
         self.expandsWhenCaptureStarts = expandsWhenCaptureStarts
         self.sensitiveApps = sensitiveApps
         self.ruleShownApps = ruleShownApps
+        self.arrowIsOnScreen = arrowIsOnScreen
         self.ownBundleIdentifier = ownBundleIdentifier
         self.itemFrame = itemFrame
         self.displays = displays
@@ -477,15 +482,24 @@ final class NativeVisibilityEngine: MenuBarEngine {
             } else {
                 self.lastCompleteLayout = layout
             }
+            // Coulisse: with the arrow in macOS's «, every position reads against the
+            // wrong edge. Nothing read then counts as a move the user made.
+            let arrowTrusted = self.arrowIsOnScreen()
+            if !arrowTrusted {
+                NSLog("NativeVisibility: the arrow is not on screen (macOS's « holds it); this read moves no app")
+            }
             if self.pinsSections() {
                 var observed = self.sectionMemory.sections
                 var table = self.pinnedSections.sections
+                let read = Set(layout.sections.keys)
                 layout.sections = PinnedSectionResolver.resolve(read: layout.sections,
-                                                                launchedSinceRead: self.launchedSinceRead,
-                                                                ignoringDrags: self.ignoredDrags(),
+                                                                launchedSinceRead: arrowTrusted ? self.launchedSinceRead : self.launchedSinceRead.union(read),
+                                                                ignoringDrags: arrowTrusted ? self.ignoredDrags() : self.ignoredDrags().union(read),
                                                                 observed: &observed, table: &table)
-                self.sectionMemory.sections = observed
+                if arrowTrusted { self.sectionMemory.sections = observed }
                 self.pinnedSections.sections = table
+            } else if !arrowTrusted {
+                return body(nil)
             } else {
                 self.sectionMemory.sections.merge(layout.sections) { _, read in read }
             }

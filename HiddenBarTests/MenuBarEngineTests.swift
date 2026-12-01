@@ -4088,3 +4088,65 @@ final class AppRuleHoldTests: XCTestCase {
         XCTAssertEqual(visibility.requests.last?.bundles.contains("com.hidden"), false)
     }
 }
+
+// Coulisse: while macOS keeps the arrow in its « button, positions are measured
+// from the wrong edge, so a read must not move apps between sections.
+final class ArrowInOverflowReadTests: XCTestCase {
+    private let own = "com.lucasminelli.coulisse"
+    private var items: FakeItems!
+    private var inventory: FakeInventory!
+    private var visibility: FakeVisibility!
+    private var observed: InMemorySectionMemory!
+    private var table: InMemorySectionMemory!
+    private var arrowOnScreen = true
+
+    override func setUp() {
+        super.setUp()
+        items = FakeItems()
+        inventory = FakeInventory()
+        inventory.items = [item("com.hidden", x: 1100), item("com.visible", x: 1400)]
+        visibility = FakeVisibility()
+        observed = InMemorySectionMemory()
+        table = InMemorySectionMemory()
+        arrowOnScreen = true
+    }
+
+    private func makeEngine() -> NativeVisibilityEngine {
+        let items = self.items!
+        return NativeVisibilityEngine(items: items, inventory: inventory, visibility: visibility, clock: FakeClock(),
+                                      ownBundleIdentifier: own,
+                                      itemFrame: { $0 === items.toggleItem ? separator : alwaysHiddenSeparator },
+                                      displays: { [mainDisplay] },
+                                      isLTR: { true },
+                                      arrowIsOnScreen: { [unowned self] in arrowOnScreen },
+                                      sectionMemory: observed,
+                                      pinnedSections: table,
+                                      pinsSections: { true })
+    }
+
+    private func collapse(_ engine: NativeVisibilityEngine) -> [String] {
+        engine.collapse { _ in }
+        visibility.succeed(visibility.requests.count - 1)
+        return visibility.requests.last?.bundles ?? []
+    }
+
+    // Given a hidden app
+    // When the arrow sits in macOS's « and the app reads right of it
+    // Then the app stays hidden; once the arrow is back, a real move still counts
+    func testAReadWithTheArrowInOverflowMovesNoApp() {
+        let engine = makeEngine()
+        XCTAssertEqual(collapse(engine), [own, "com.visible"])
+        XCTAssertEqual(table.sections["com.hidden"], .hidden)
+
+        engine.expand()
+        arrowOnScreen = false
+        inventory.items = [item("com.hidden", x: 1300), item("com.visible", x: 1400)]
+        XCTAssertEqual(collapse(engine), [own, "com.visible"], "the misread position does not show the hidden app")
+        XCTAssertEqual(table.sections["com.hidden"], .hidden)
+
+        engine.expand()
+        arrowOnScreen = true
+        XCTAssertEqual(collapse(engine), [own, "com.hidden", "com.visible"], "a ⌘-drag seen with the arrow in place still moves it")
+        XCTAssertEqual(table.sections["com.hidden"], .visible)
+    }
+}

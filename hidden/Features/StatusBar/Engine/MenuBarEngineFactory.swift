@@ -38,6 +38,10 @@ enum MenuBarEngineFactory {
                                                 expandsWhenCaptureStarts: { Preferences.showWholeBarWhenCaptureStarts },
                                                 sensitiveApps: { Preferences.presentationSensitiveApps },
                                                 ruleShownApps: { AppRuleManager.shared.shownNow },
+                                                arrowIsOnScreen: { [weak items] in
+                                                    guard let window = items?.toggleItem.button?.window else { return true }
+                                                    return window.screen != nil && window.occlusionState.contains(.visible)
+                                                },
                                                 sectionMemory: UserDefaultsSectionMemory(),
                                                 workspaceNotifications: NSWorkspace.shared.notificationCenter,
                                                 pinnedSections: UserDefaultsPinnedSections(),
