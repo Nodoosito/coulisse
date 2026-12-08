@@ -46,6 +46,8 @@ final class MenuBarTintController {
             workspaceObservers.append(NSWorkspace.shared.notificationCenter.addObserver(forName: name, object: nil, queue: .main) { [weak self] _ in
                 guard let self else { return }
                 self.burstUntil = Date().addingTimeInterval(Self.burstAfterSwitch)
+                // Hidden now; shown again only once that space's bar is seen drawn.
+                for window in self.windows where window.isOverlay { window.alphaValue = 0 }
                 self.sync(force: false)
             })
         }
@@ -97,6 +99,13 @@ final class MenuBarTintController {
         let color = MenuBarTintColor.color(hex: Preferences.menuBarTintColor)
             .withAlphaComponent(CGFloat(Preferences.menuBarTintOpacity))
         let menuLevel = Int(CGWindowLevelForKey(.mainMenuWindow))
+        // A full-screen space's tint lies over a bar that macOS only draws on that
+        // space while the pointer is at the top: once the space is not the active
+        // one (also during the slide away), it must not show, nor when the space
+        // comes back with its bar hidden.
+        for window in windows where window.isOverlay && !window.isOnActiveSpace && window.alphaValue != 0 {
+            window.alphaValue = 0
+        }
         for (screen, display) in zip(screens, state) {
             let displayID = Self.displayID(of: screen)
             var here = windows.filter { $0.displayID == displayID && $0.isOnActiveSpace }
@@ -121,6 +130,7 @@ final class MenuBarTintController {
             // Over an opaque bar the tint also lies on the app's menu titles: kept light enough to read them.
             let fill = display.covered ? color.withAlphaComponent(min(color.alphaComponent, 0.45)) : color
             if window.backgroundColor != fill { window.backgroundColor = fill }
+            window.isOverlay = display.covered
             let level = NSWindow.Level(rawValue: MenuBarTintColor.level(menuBarLevel: menuLevel, barIsOpaque: display.covered))
             if window.level != level { window.level = level; needsFront = true }
             if window.frame != frame { window.setFrame(frame, display: true) }
@@ -189,5 +199,7 @@ final class MenuBarTintController {
 /// AppKit moves a window out from under the menu bar; this one belongs there.
 private final class MenuBarTintWindow: NSWindow {
     var displayID: UInt32 = 0
+    /// Lies over a full-screen space's opaque bar (shown only while that bar is).
+    var isOverlay = false
     override func constrainFrameRect(_ frameRect: NSRect, to screen: NSScreen?) -> NSRect { frameRect }
 }
