@@ -8,20 +8,22 @@ Coulisse range les icônes de la barre des menus de macOS : ce qui ne sert pas p
 
 ## Ce que Coulisse ajoute à Hidden Bar
 
-- **Fenêtre des icônes** : quand la barre est pleine (encoche, petit écran), un clic sur la flèche ouvre les icônes masquées dans une petite fenêtre. Tapez pour filtrer, ⌘1–⌘9 pour ouvrir.
+- **Fenêtre des icônes** : quand la barre est pleine (encoche, petit écran), un clic sur la flèche ouvre les icônes masquées dans une petite fenêtre, y compris celles que macOS 27 range sous son bouton «. Tapez pour filtrer, ⌘1–⌘9 pour ouvrir.
 - **Profils** : plusieurs dispositions d'icônes, qui changent seules selon l'écran branché ou l'alimentation (batterie, secteur).
-- **Règles par app** : afficher une icône masquée seulement quand une app précise est au premier plan.
+- **Règles par app** : afficher une icône masquée seulement quand une app précise est au premier plan, ou le temps que son icône change (nouvelle notification, état qui bascule).
+- **Suggestions** : Coulisse repère les icônes masquées que vous ouvrez souvent et propose de les laisser visibles.
 - **Masquage automatique plus fin** : délais de 2 s à 5 min, décompte à partir du moment où la souris quitte la barre, repli quand on change d'app.
 - **Écrans** : tout afficher quand un écran externe est branché, ou quand le Mac est fermé sur un écran externe.
-- **Apparence de la barre** : espacement des icônes (réglage de macOS) et teinte derrière la barre.
+- **Apparence de la barre** : espacement des icônes (réglage de macOS) et teinte de la barre, qui suit aussi le plein écran.
 - **Recherche** : la palette trouve aussi les icônes visibles ; ⌘1–⌘9 ouvrent un résultat.
 - **Fichier de réglages** : exporter et importer réglages, profils et règles.
 
 ## Installation
 
-1. Téléchargez le `.zip` de la dernière version dans les Releases GitHub, puis glissez `Coulisse.app` dans **Applications**.
-2. Coulisse n'est pas notarisé par Apple. Au premier lancement, macOS le bloque : ouvrez
-   **Réglages Système → Confidentialité et sécurité** et cliquez sur **Ouvrir quand même**.
+**[⬇︎ Télécharger Coulisse 1.1.0 (DMG)](https://github.com/Nodoosito/coulisse/releases/latest/download/Coulisse-1.1.0.dmg)**, ou sur [Gumroad](https://lucasnodoo.gumroad.com/l/coulisse) (gratuit, prix libre).
+
+1. Ouvrez le DMG et glissez **Coulisse** dans **Applications**. Coulisse ne masque les icônes que depuis ce dossier.
+2. Lancez Coulisse. L'app est signée et notarisée par Apple : macOS l'ouvre sans avertissement.
 3. Accordez l'accès **Accessibilité** quand Coulisse le demande (obligatoire sur macOS 27).
 4. Quittez Hidden Bar s'il tourne encore : deux gestionnaires de barre des menus en même temps se gênent.
 
