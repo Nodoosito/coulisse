@@ -16,7 +16,7 @@ final class MenuBarTintController {
     private var windows: [NSWindow] = []
     private var observers: [NSObjectProtocol] = []
 
-    private var spaceObserver: NSObjectProtocol?
+    private var workspaceObservers: [NSObjectProtocol] = []
 
     func start() {
         guard observers.isEmpty else { return }
@@ -25,19 +25,21 @@ final class MenuBarTintController {
                 self?.sync()
             })
         }
-        // A full-screen space hides the menu bar: the tint goes with it.
-        spaceObserver = NSWorkspace.shared.notificationCenter.addObserver(
-            forName: NSWorkspace.activeSpaceDidChangeNotification, object: nil, queue: .main) { [weak self] _ in
-                // The space's windows are listed a moment after the switch.
+        // A space switch can hide the menu bar or make it opaque, and so can the
+        // app in front (one that fills the display): sync after either.
+        for name in [NSWorkspace.activeSpaceDidChangeNotification, NSWorkspace.didActivateApplicationNotification] {
+            workspaceObservers.append(NSWorkspace.shared.notificationCenter.addObserver(forName: name, object: nil, queue: .main) { [weak self] _ in
+                // The new windows are listed a moment after the switch.
                 DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) { self?.sync() }
-            }
+            })
+        }
         sync()
     }
 
     /// The displays a full-screen window fills now: an app window (layer 0) as
     /// large as the whole display, menu bar strip included. Bounds and layers
     /// need no Screen Recording permission.
-    static func fullScreenDisplays(_ screens: [NSScreen]) -> Set<Int> {
+    static func coveredDisplays(_ screens: [NSScreen]) -> Set<Int> {
         guard let primaryTop = NSScreen.screens.first?.frame.maxY,
               let windows = CGWindowListCopyWindowInfo([.optionOnScreenOnly, .excludeDesktopElements], kCGNullWindowID) as? [[String: Any]]
         else { return [] }
@@ -60,16 +62,23 @@ final class MenuBarTintController {
         guard Preferences.menuBarTintEnabled else { return }
         let color = MenuBarTintColor.color(hex: Preferences.menuBarTintColor)
             .withAlphaComponent(CGFloat(Preferences.menuBarTintOpacity))
-        let level = NSWindow.Level(rawValue: Int(CGWindowLevelForKey(.mainMenuWindow)) - 1)
+        let menuLevel = Int(CGWindowLevelForKey(.mainMenuWindow))
         let screens = NSScreen.screens
-        let fullScreen = Self.fullScreenDisplays(screens)
-        for (index, screen) in screens.enumerated() where !fullScreen.contains(index) {
+        // A window that reaches under the menu bar (full screen, or an app that
+        // fills the whole display) makes macOS draw the bar opaque black: a tint
+        // behind it would not show. There the tint goes over the bar's background,
+        // at its level, still under the icons (a level above) and the menus.
+        let covered = Self.coveredDisplays(screens)
+        for (index, screen) in screens.enumerated() {
+            // No strip: the menu bar is hidden there (a full-screen space that hides it).
             guard let band = MenuBarTintColor.band(frame: screen.frame, visibleFrame: screen.visibleFrame) else { continue }
+            let level = NSWindow.Level(rawValue: MenuBarTintColor.level(menuBarLevel: menuLevel, barIsOpaque: covered.contains(index)))
             let window = MenuBarTintWindow(contentRect: band, styleMask: .borderless, backing: .buffered, defer: false)
             window.isReleasedWhenClosed = false
             window.isOpaque = false
             window.hasShadow = false
-            window.backgroundColor = color
+            // Over an opaque bar the tint also lies on the app's menu titles: kept light enough to read them.
+            window.backgroundColor = covered.contains(index) ? color.withAlphaComponent(min(color.alphaComponent, 0.45)) : color
             window.ignoresMouseEvents = true
             window.level = level
             window.collectionBehavior = [.canJoinAllSpaces, .stationary, .ignoresCycle]

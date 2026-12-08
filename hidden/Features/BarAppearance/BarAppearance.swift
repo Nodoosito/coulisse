@@ -96,6 +96,12 @@ enum MenuBarTintColor {
         }
     }
 
+    /// The tint's window level: just below the menu bar where the bar is see-through,
+    /// at the bar's own level (in front of its background) where macOS draws it opaque.
+    static func level(menuBarLevel: Int, barIsOpaque: Bool) -> Int {
+        barIsOpaque ? menuBarLevel : menuBarLevel - 1
+    }
+
     /// The strip of a screen the menu bar covers, nil when it is hidden there.
     static func band(frame: CGRect, visibleFrame: CGRect) -> CGRect? {
         let height = frame.maxY - visibleFrame.maxY

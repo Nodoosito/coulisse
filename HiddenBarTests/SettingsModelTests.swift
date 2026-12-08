@@ -192,4 +192,9 @@ final class FullScreenAndOverflowSearchTests: XCTestCase {
                        "a maximized window leaves the menu bar strip")
         XCTAssertFalse(MenuBarTintColor.coversDisplay([], display: display))
     }
+
+    func testTheTintGoesOverAnOpaqueBarAndBehindASeeThroughOne() {
+        XCTAssertEqual(MenuBarTintColor.level(menuBarLevel: 24, barIsOpaque: false), 23)
+        XCTAssertEqual(MenuBarTintColor.level(menuBarLevel: 24, barIsOpaque: true), 24)
+    }
 }
