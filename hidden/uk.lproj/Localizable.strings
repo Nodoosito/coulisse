@@ -419,3 +419,7 @@
 "Not opened for %d days" = "Не відкривали %d дн.";
 "Keep %@ shown" = "Залишити %@ видимою";
 "Opened %d times this week" = "Відкрито %d раз цього тижня";
+
+/* Coulisse: full bar note */
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here, the icons in macOS's « button included." = "Смуга меню заповнена навіть із прихованими значками, тож розгортання нічого більше не покаже. Тут усе, разом зі значками з кнопки « macOS.";
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here." = "Смуга меню заповнена навіть із прихованими значками, тож розгортання нічого більше не покаже. Тут усе.";

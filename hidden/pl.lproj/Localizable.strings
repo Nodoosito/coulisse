@@ -419,3 +419,7 @@ Jak wyświetlić ikony „Zawsze ukryte”:
 "Not opened for %d days" = "Nieotwierana od %d dni";
 "Keep %@ shown" = "Zostaw %@ widoczną";
 "Opened %d times this week" = "Otwarta %d razy w tym tygodniu";
+
+/* Coulisse: full bar note */
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here, the icons in macOS's « button included." = "Pasek menu jest pełny nawet z ukrytymi ikonami, więc rozwinięcie niczego więcej nie pokaże. Wszystko jest tutaj, także ikony z przycisku « systemu macOS.";
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here." = "Pasek menu jest pełny nawet z ukrytymi ikonami, więc rozwinięcie niczego więcej nie pokaże. Wszystko jest tutaj.";

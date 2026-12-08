@@ -419,3 +419,7 @@
 "Not opened for %d days" = "Nije otvorena %d dana";
 "Keep %@ shown" = "Zadrži %@ vidljivom";
 "Opened %d times this week" = "Otvorena %d puta ovaj tjedan";
+
+/* Coulisse: full bar note */
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here, the icons in macOS's « button included." = "Traka izbornika puna je i sa skrivenim ikonama pa proširivanje ne bi pokazalo ništa više. Sve je ovdje, uključujući ikone iz gumba « sustava macOS.";
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here." = "Traka izbornika puna je i sa skrivenim ikonama pa proširivanje ne bi pokazalo ništa više. Sve je ovdje.";

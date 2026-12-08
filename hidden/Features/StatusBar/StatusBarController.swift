@@ -506,6 +506,10 @@ class StatusBarController: MenuBarItemProvider {
     
     private func collapseMenuBar(userInitiated: Bool = false, automatic: Bool = false) {
         guard !isCollapsed else { return }
+        #if HIDDENBAR_NATIVE_VISIBILITY
+        // Coulisse: the read the engine checks before trusting positions.
+        if MenuBarEngineFactory.usesNativeEngine() { SystemOverflowIndicator.refreshCache() }
+        #endif
         defer { if isCollapsed { stopPointerSampling() } }
         guard menuBarEngine.isArrangementValid && menuBarEngine.state != .calibrating else {
             if automatic { autoCollapseIfNeeded() }
@@ -607,6 +611,9 @@ class StatusBarController: MenuBarItemProvider {
         #endif
         menuBarEngine.expand()
         autoCollapseAttempts = 0
+        #if HIDDENBAR_NATIVE_VISIBILITY
+        if MenuBarEngineFactory.usesNativeEngine() { SystemOverflowIndicator.refreshCache() }
+        #endif
         startPointerSampling()
         watchAppSwitches()
         if let button = btnExpandCollapse.button {
@@ -1057,7 +1064,16 @@ extension StatusBarController {
         let mode = Preferences.arrowClickMode
         if IconWindowPolicy.needsOverflowRead(mode: mode, isCollapsed: isCollapsed, usesNativeEngine: native,
                                               remembersOverflow: iconWindowOverflow.overflowed) {
-            guard !isReadingOverflowForClick else { return true }
+            // Decide at once from the last read of «, then read again for the next
+            // click: a click never waits for MenuBarAgent, and none is dropped.
+            if let cached = SystemOverflowIndicator.cachedButtons() {
+                SystemOverflowIndicator.refreshCache()
+                guard IconWindowPolicy.opensWindow(mode: mode, isCollapsed: isCollapsed, usesNativeEngine: native,
+                                                   barOverflows: !cached.isEmpty) else { return false }
+                iconWindow.show()
+                return true
+            }
+            guard !isReadingOverflowForClick else { return false }
             isReadingOverflowForClick = true
             // Ask MenuBarAgent whether its « is up: a bar that overflows while
             // collapsed has no room for the hidden icons either.
@@ -1264,6 +1280,47 @@ extension StatusBarController {
         case "dump-inventory":
             // The menu-bar app catalog as JSON in `out`, instead of the state dump.
             debugWriteInventory(to: note.userInfo?["out"] as? String)
+            return
+        case "inventory-timing":
+            let out = note.userInfo?["out"] as? String
+            DispatchQueue.global().async {
+                let started = Date()
+                let rows = AccessibilityMenuBarInventory.debugTimings()
+                let total = Int(Date().timeIntervalSince(started) * 1000)
+                if let out, let data = try? JSONSerialization.data(withJSONObject: ["totalMs": total, "apps": Array(rows.prefix(12)), "count": rows.count]) {
+                    try? data.write(to: URL(fileURLWithPath: out))
+                }
+            }
+            return
+        case "toggle-timing":
+            // Coulisse: ms from a collapse (or expand) request until the engine reports it, as JSON in `out`.
+            let out = note.userInfo?["out"] as? String
+            let wantCollapsed = argument != "expand"
+            let started = Date()
+            menuBarEngine.userChangedBar()
+            if wantCollapsed { collapseMenuBar(userInitiated: true) } else { expandMenubar(userInitiated: true) }
+            func poll() {
+                let done = wantCollapsed ? self.isCollapsed : !self.isCollapsed
+                let elapsed = Int(Date().timeIntervalSince(started) * 1000)
+                if done || elapsed > 5000 {
+                    if let out, let data = try? JSONSerialization.data(withJSONObject: ["ms": elapsed, "done": done]) {
+                        try? data.write(to: URL(fileURLWithPath: out))
+                    }
+                } else {
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.01, execute: poll)
+                }
+            }
+            poll()
+            return
+        case "overflow-timing":
+            // Coulisse: how long one read of macOS's « takes, in ms, as JSON in `out`.
+            let out = note.userInfo?["out"] as? String
+            let started = Date()
+            let syncButtons = SystemOverflowIndicator().buttons
+            let syncMs = Int(Date().timeIntervalSince(started) * 1000)
+            let json: [String: Any] = ["syncMs": syncMs, "buttons": syncButtons.count,
+                                       "itemFrames": syncButtons.map(\.itemFrames.count)]
+            if let out, let data = try? JSONSerialization.data(withJSONObject: json) { try? data.write(to: URL(fileURLWithPath: out)) }
             return
         case "overflow-probe":
             // Coulisse: what the icon window's « section would list now, as JSON in `out`.

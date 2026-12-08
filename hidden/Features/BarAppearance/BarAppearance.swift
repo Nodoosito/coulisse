@@ -87,6 +87,15 @@ enum MenuBarTintColor {
         return String(format: "#%02X%02X%02X", byte(rgb.redComponent), byte(rgb.greenComponent), byte(rgb.blueComponent))
     }
 
+    /// A window as large as the whole display (menu bar strip included) is a
+    /// full-screen app. Frames in window-list coordinates (top-left origin).
+    static func coversDisplay(_ windows: [CGRect], display: CGRect) -> Bool {
+        windows.contains { window in
+            abs(window.minX - display.minX) < 2 && abs(window.minY - display.minY) < 2
+                && abs(window.width - display.width) < 2 && abs(window.height - display.height) < 2
+        }
+    }
+
     /// The strip of a screen the menu bar covers, nil when it is hidden there.
     static func band(frame: CGRect, visibleFrame: CGRect) -> CGRect? {
         let height = frame.maxY - visibleFrame.maxY

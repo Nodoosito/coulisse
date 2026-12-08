@@ -423,7 +423,9 @@ final class IconWindowView: NSView, NSTextFieldDelegate {
         if searchField.stringValue != query { searchField.stringValue = query }
         let total = content.tileCount + overflowTiles.count
         countLabel.stringValue = total > 0 ? "\(total)" : ""
-        expandButton.isHidden = content == .accessibilityOff || content == .engineUnavailable
+        // Coulisse: the window opens on a collapsed bar; when even that overflows,
+        // expanding would only push more icons into «, so the button goes.
+        expandButton.isHidden = content == .accessibilityOff || content == .engineUnavailable || systemOverflowShown
 
         updateBanner(systemOverflowShown, listsItsIcons: !overflowTiles.isEmpty, width: width)
 
@@ -491,8 +493,8 @@ final class IconWindowView: NSView, NSTextFieldDelegate {
         let icon = NSImageView(image: NSImage(systemSymbolName: "chevron.left.2", accessibilityDescription: nil) ?? NSImage())
         icon.contentTintColor = .systemOrange
         let text = NSTextField(wrappingLabelWithString: (listsItsIcons
-            ? "Your menu bar is full. The icons macOS keeps in its « button are listed below too."
-            : "Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow.").localized)
+            ? "Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here, the icons in macOS's « button included."
+            : "Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here.").localized)
         text.font = .systemFont(ofSize: 11)
         text.preferredMaxLayoutWidth = width - 150
         let room = NSButton(title: "Make room".localized, target: self, action: #selector(makeRoomPressed))

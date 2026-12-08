@@ -419,3 +419,7 @@ Các bước xem biểu tượng luôn ẩn:
 "Not opened for %d days" = "Chưa mở trong %d ngày";
 "Keep %@ shown" = "Giữ %@ hiển thị";
 "Opened %d times this week" = "Đã mở %d lần trong tuần này";
+
+/* Coulisse: full bar note */
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here, the icons in macOS's « button included." = "Thanh menu vẫn đầy dù đã ẩn biểu tượng, nên mở rộng sẽ không hiện thêm gì. Mọi thứ đều ở đây, kể cả các biểu tượng trong nút « của macOS.";
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here." = "Thanh menu vẫn đầy dù đã ẩn biểu tượng, nên mở rộng sẽ không hiện thêm gì. Mọi thứ đều ở đây.";

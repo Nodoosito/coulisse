@@ -322,3 +322,52 @@ final class SystemOverflowShapeTests: XCTestCase {
                                                                     occlusionVisible: true, indicators: [button]))
     }
 }
+
+/// Coulisse: the « search skips what cannot hold it, and a recent read is reused.
+final class SystemOverflowSpeedTests: XCTestCase {
+    func test_skipsMenusAndFullWindows() {
+        XCTAssertTrue(SystemOverflowMatcher.skipsSubtree(role: "AXApplication", frame: nil, depth: 2))
+        XCTAssertTrue(SystemOverflowMatcher.skipsSubtree(role: "AXMenuBar", frame: nil, depth: 3))
+        XCTAssertFalse(SystemOverflowMatcher.skipsSubtree(role: "AXApplication", frame: nil, depth: 0), "MenuBarAgent itself")
+        XCTAssertFalse(SystemOverflowMatcher.skipsSubtree(role: "AXMenuBar", frame: nil, depth: 1), "its own menu bar may hold «")
+        XCTAssertTrue(SystemOverflowMatcher.skipsSubtree(role: "AXWindow", frame: CGRect(x: 0, y: 33, width: 1512, height: 882)))
+        XCTAssertFalse(SystemOverflowMatcher.skipsSubtree(role: "AXWindow", frame: CGRect(x: 0, y: 0, width: 1512, height: 33)),
+                       "the menu bar's own window holds «")
+        XCTAssertFalse(SystemOverflowMatcher.skipsSubtree(role: "AXGroup", frame: nil))
+        XCTAssertFalse(SystemOverflowMatcher.skipsSubtree(role: nil, frame: nil))
+    }
+
+    private final class RoleNode: SystemOverflowNode {
+        let identifier: String?
+        let frame: CGRect?
+        let children: [SystemOverflowNode]
+        let role: String?
+        init(role: String?, identifier: String? = nil, frame: CGRect? = nil, children: [SystemOverflowNode] = []) {
+            self.role = role; self.identifier = identifier; self.frame = frame; self.children = children
+        }
+    }
+
+    // Given MenuBarAgent's tree: the app, its menu bar window holding an unnamed «,
+    // and a full window and an app menu bar that must not be walked
+    // Then the « is found, the root application being searched though it is an app
+    func test_findsTheUnnamedButtonUnderTheApplicationRoot() {
+        let overflow = RoleNode(role: "AXButton", frame: CGRect(x: 900.5, y: 1, width: 17.5, height: 30),
+                                children: [RoleNode(role: "AXButton", frame: CGRect(x: 880, y: 4.5, width: 37.5, height: 24))])
+        let decoy = RoleNode(role: "AXButton", frame: CGRect(x: 10, y: 1, width: 17, height: 30))
+        let tree = RoleNode(role: "AXApplication", children: [
+            RoleNode(role: "AXWindow", frame: CGRect(x: 0, y: 0, width: 1512, height: 33), children: [overflow]),
+            RoleNode(role: "AXWindow", frame: CGRect(x: 0, y: 33, width: 1512, height: 882), children: [decoy]),
+            RoleNode(role: "AXApplication", children: [RoleNode(role: "AXMenuBar", children: [decoy])]),
+        ])
+        let found = SystemOverflowMatcher.findAll(in: tree)
+        XCTAssertEqual(found.count, 1)
+        XCTAssertEqual(found.first?.node.frame, overflow.frame)
+    }
+
+    func test_cacheLastsAWhile() {
+        let then = Date(timeIntervalSince1970: 1000)
+        SystemOverflowIndicator.remember([], at: then)
+        XCTAssertEqual(SystemOverflowIndicator.cachedButtons(now: then.addingTimeInterval(5)), [])
+        XCTAssertNil(SystemOverflowIndicator.cachedButtons(now: then.addingTimeInterval(SystemOverflowIndicator.cacheLifetime + 1)))
+    }
+}

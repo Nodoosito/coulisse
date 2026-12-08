@@ -4150,3 +4150,29 @@ final class ArrowInOverflowReadTests: XCTestCase {
         XCTAssertEqual(table.sections["com.hidden"], .visible)
     }
 }
+
+// Coulisse: an app that answers neither read is not waited for on the next
+// collapses, but is read fully again every few times and as soon as it answers.
+final class UnresponsiveAppsTests: XCTestCase {
+    func testSkipsTheLongWaitForAnAppThatNeverAnswers() {
+        var memory = UnresponsiveApps()
+        XCTAssertFalse(memory.skipsRetry(42), "unknown apps are retried")
+        memory.record(42, answered: false)
+        let skips = (0..<UnresponsiveApps.recheckEvery).map { _ in memory.skipsRetry(42) }
+        XCTAssertEqual(skips.filter { $0 }.count, UnresponsiveApps.recheckEvery - 1, "one read in a few retries it")
+        memory.record(42, answered: true)
+        XCTAssertFalse(memory.skipsRetry(42), "an app that answered is waited for again")
+    }
+
+    func testCollectSkipsTheRetryAndReportsTheMissing() {
+        var retried: [Int] = []
+        var missing: Set<Int> = []
+        let items = AccessibilityMenuBarInventory.collect(count: 2, read: { index, timeout in
+            if timeout > 0.2 { retried.append(index) }
+            return .timedOut
+        }, unanswered: { _ in [] }, skipsRetry: { $0 == 0 }, missing: { missing = $0 })
+        XCTAssertTrue(items.isEmpty)
+        XCTAssertEqual(retried, [1], "the app known to hang is not read twice")
+        XCTAssertEqual(missing, [0, 1])
+    }
+}

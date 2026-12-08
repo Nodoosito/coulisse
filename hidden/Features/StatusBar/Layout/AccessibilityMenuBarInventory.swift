@@ -97,22 +97,37 @@ final class AccessibilityMenuBarInventory: MenuBarInventoryProviding {
     // Each app is an independent IPC round-trip, so they run concurrently; serial
     // walking made collapse lag by the sum of every app's latency. Results keep
     // the running-app order.
+    // Coulisse: apps that answered neither read on the last collapses.
+    private static var unresponsive = UnresponsiveApps()
+    private static let unresponsiveLock = NSLock()
+
     private static func statusItems(of apps: [App]) -> [MenuBarInventoryItem] {
+        unresponsiveLock.lock()
+        let skips = apps.map { unresponsive.skipsRetry($0.pid) }
+        unresponsiveLock.unlock()
         return collect(count: apps.count,
-                       read: { index, timeout in read(apps[index], timeout: timeout) },
-                       unanswered: { index in
-                           // Unknown items stay visible, wherever they sit: an app that
-                           // never answered, or one that answers but shows Accessibility
-                           // nothing (Little Snitch, #502), which otherwise is left out of
-                           // the allow list and hidden on every collapse. Without a bundle
-                           // id nothing could be allowed anyway, and such processes are
-                           // mostly daemons.
-                           let app = apps[index]
-                           guard app.bundleIdentifier != nil else { return [] }
-                           return [MenuBarInventoryItem(bundleIdentifier: app.bundleIdentifier, frame: .zero,
-                                                        isUnreadable: true, ownerName: app.name,
-                                                        runsOutsideApplicationsFolder: app.runsOutsideApplicationsFolder)]
+                       // An app known to hang is not asked at all: its first read alone
+                       // would hold every collapse for the short timeout.
+                       read: { index, timeout in skips[index] ? .timedOut : read(apps[index], timeout: timeout) },
+                       unanswered: { index in unansweredItems(apps[index]) },
+                       skipsRetry: { skips[$0] },
+                       missing: { indices in
+                           unresponsiveLock.lock()
+                           for (index, app) in apps.enumerated() { unresponsive.record(app.pid, answered: !indices.contains(index)) }
+                           unresponsiveLock.unlock()
                        })
+    }
+
+    // Unknown items stay visible, wherever they sit: an app that never answered,
+    // or one that answers but shows Accessibility nothing (Little Snitch, #502),
+    // which otherwise is left out of the allow list and hidden on every collapse.
+    // Without a bundle id nothing could be allowed anyway, and such processes are
+    // mostly daemons.
+    private static func unansweredItems(_ app: App) -> [MenuBarInventoryItem] {
+        guard app.bundleIdentifier != nil else { return [] }
+        return [MenuBarInventoryItem(bundleIdentifier: app.bundleIdentifier, frame: .zero,
+                                     isUnreadable: true, ownerName: app.name,
+                                     runsOutsideApplicationsFolder: app.runsOutsideApplicationsFolder)]
     }
 
     // Reads every app concurrently with the short timeout, then reads the apps
@@ -121,7 +136,9 @@ final class AccessibilityMenuBarInventory: MenuBarInventoryProviding {
     // when it sits in the visible section. An app that times out twice, or that
     // refuses Accessibility, gets the items `unanswered` returns for it.
     static func collect(count: Int, read: (Int, Float) -> AppRead,
-                        unanswered: (Int) -> [MenuBarInventoryItem]) -> [MenuBarInventoryItem] {
+                        unanswered: (Int) -> [MenuBarInventoryItem],
+                        skipsRetry: (Int) -> Bool = { _ in false },
+                        missing: (Set<Int>) -> Void = { _ in }) -> [MenuBarInventoryItem] {
         var results = [AppRead](repeating: .items([]), count: count)
         let lock = NSLock()
         DispatchQueue.concurrentPerform(iterations: count) { index in
@@ -130,7 +147,9 @@ final class AccessibilityMenuBarInventory: MenuBarInventoryProviding {
             results[index] = result
             lock.unlock()
         }
-        let retry = results.indices.filter { results[$0] == .timedOut }
+        // Coulisse: an app that answered neither read last time is not waited for
+        // again (it stays visible, as an unanswered app does); see UnresponsiveApps.
+        let retry = results.indices.filter { results[$0] == .timedOut && !skipsRetry($0) }
         if !retry.isEmpty {
             DispatchQueue.concurrentPerform(iterations: retry.count) { position in
                 let index = retry[position]
@@ -142,11 +161,34 @@ final class AccessibilityMenuBarInventory: MenuBarInventoryProviding {
             let stillMissing = retry.filter { results[$0] == .timedOut }.count
             NSLog("NativeVisibility: re-read \(retry.count) apps that timed out, \(stillMissing) still missing")
         }
+        missing(Set(results.indices.filter { results[$0] == .timedOut }))
         return results.indices.flatMap { index -> [MenuBarInventoryItem] in
             if case .items(let items) = results[index] { return items }
             return unanswered(index)
         }
     }
+
+    #if DEBUG
+    /// Coulisse debug: each app's first read, its result and how long it took.
+    static func debugTimings() -> [[String: Any]] {
+        let ownPID = ProcessInfo.processInfo.processIdentifier
+        let apps: [App] = NSWorkspace.shared.runningApplications
+            .filter { $0.processIdentifier != ownPID && mayOwnStatusItems(bundleURL: $0.bundleURL, bundleIdentifier: $0.bundleIdentifier) }
+            .map { (pid: $0.processIdentifier, bundleIdentifier: $0.bundleIdentifier, name: $0.localizedName,
+                    runsOutsideApplicationsFolder: runsOutsideApplicationsFolder($0.bundleURL)) }
+        var rows = [[String: Any]](repeating: [:], count: apps.count)
+        let lock = NSLock()
+        DispatchQueue.concurrentPerform(iterations: apps.count) { index in
+            let started = Date()
+            let result = read(apps[index], timeout: messagingTimeout)
+            let ms = Int(Date().timeIntervalSince(started) * 1000)
+            lock.lock()
+            rows[index] = ["app": apps[index].bundleIdentifier ?? apps[index].name ?? "?", "ms": ms, "result": "\(result)".prefix(20)]
+            lock.unlock()
+        }
+        return rows.sorted { ($0["ms"] as? Int ?? 0) > ($1["ms"] as? Int ?? 0) }
+    }
+    #endif
 
     private static func read(_ app: App, timeout: Float) -> AppRead {
         let element = AXUIElementCreateApplication(app.pid)
@@ -209,5 +251,28 @@ final class AccessibilityMenuBarInventory: MenuBarInventoryProviding {
         AXValueGetValue(positionValue as! AXValue, .cgPoint, &position)
         AXValueGetValue(sizeValue as! AXValue, .cgSize, &size)
         return CGRect(origin: position, size: size)
+    }
+}
+
+/// Coulisse: apps that answered neither the short nor the long read on a
+/// collapse (Ollama does, every time). The next collapses skip the long wait for
+/// them, about half a second each, and read them fully again every few times.
+struct UnresponsiveApps {
+    static let recheckEvery = 10
+    private(set) var skipped: [pid_t: Int] = [:]
+
+    /// Whether this read skips the long wait for `pid`; counts the skip.
+    mutating func skipsRetry(_ pid: pid_t) -> Bool {
+        guard let count = skipped[pid] else { return false }
+        if count + 1 >= Self.recheckEvery {
+            skipped[pid] = 0
+            return false
+        }
+        skipped[pid] = count + 1
+        return true
+    }
+
+    mutating func record(_ pid: pid_t, answered: Bool) {
+        if answered { skipped[pid] = nil } else if skipped[pid] == nil { skipped[pid] = 0 }
     }
 }

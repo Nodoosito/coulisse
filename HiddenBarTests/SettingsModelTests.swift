@@ -181,3 +181,15 @@ final class BarAppearanceTests: XCTestCase {
         XCTAssertNil(MenuBarTintColor.band(frame: frame, visibleFrame: frame), "an auto-hidden menu bar has no strip")
     }
 }
+
+// Coulisse: the tint stays off a display a full-screen window fills, and « is
+// searched outside the menus and windows MenuBarAgent also hosts.
+final class FullScreenAndOverflowSearchTests: XCTestCase {
+    func testAWindowAsLargeAsTheDisplayIsFullScreen() {
+        let display = CGRect(x: 0, y: 0, width: 1512, height: 982)
+        XCTAssertTrue(MenuBarTintColor.coversDisplay([CGRect(x: 0, y: 0, width: 1512, height: 982)], display: display))
+        XCTAssertFalse(MenuBarTintColor.coversDisplay([CGRect(x: 0, y: 33, width: 1512, height: 949)], display: display),
+                       "a maximized window leaves the menu bar strip")
+        XCTAssertFalse(MenuBarTintColor.coversDisplay([], display: display))
+    }
+}

@@ -421,3 +421,7 @@ Passi per mostrare le icone sempre nascoste:
 "Not opened for %d days" = "Non aperta da %d giorni";
 "Keep %@ shown" = "Mantieni visibile %@";
 "Opened %d times this week" = "Aperta %d volte questa settimana";
+
+/* Coulisse: full bar note */
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here, the icons in macOS's « button included." = "La barra dei menu è piena anche con le icone nascoste: espanderla non mostrerebbe altro. Qui c’è tutto, comprese le icone nel pulsante « di macOS.";
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here." = "La barra dei menu è piena anche con le icone nascoste: espanderla non mostrerebbe altro. Qui c’è tutto.";

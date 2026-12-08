@@ -420,3 +420,7 @@ Her zaman gizli simgeleri görüntüleme adımları:
 "Not opened for %d days" = "%d gündür açılmadı";
 "Keep %@ shown" = "%@ görünür kalsın";
 "Opened %d times this week" = "Bu hafta %d kez açıldı";
+
+/* Coulisse: full bar note */
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here, the icons in macOS's « button included." = "Menü çubuğunuz simgeler gizliyken bile dolu, genişletmek başka bir şey göstermez. Her şey burada, macOS’un « düğmesindeki simgeler de.";
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here." = "Menü çubuğunuz simgeler gizliyken bile dolu, genişletmek başka bir şey göstermez. Her şey burada.";

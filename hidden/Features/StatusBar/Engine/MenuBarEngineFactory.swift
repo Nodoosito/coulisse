@@ -41,8 +41,10 @@ enum MenuBarEngineFactory {
                                                 arrowIsOnScreen: { [weak items] in
                                                     guard let window = items?.toggleItem.button?.window else { return true }
                                                     guard window.screen != nil, window.occlusionState.contains(.visible) else { return false }
-                                                    // macOS 27.0 can report an item in « as visible: ask the « itself.
-                                                    let buttons = SystemOverflowIndicator().buttons
+                                                    // macOS 27.0 can report an item in « as visible: ask the « itself,
+                                                    // from the read made as the bar expanded or began to collapse
+                                                    // (never a walk on the main thread here).
+                                                    let buttons = SystemOverflowIndicator.cachedButtons() ?? []
                                                     return !SystemOverflowMatcher.isItemInSystemOverflow(
                                                         windowFrame: window.frame, hasScreen: true, occlusionVisible: true, indicators: buttons)
                                                 },

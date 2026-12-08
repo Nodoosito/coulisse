@@ -418,3 +418,7 @@ Steps to view always hidden icons:
 "Not opened for %d days" = "Not opened for %d days";
 "Keep %@ shown" = "Keep %@ shown";
 "Opened %d times this week" = "Opened %d times this week";
+
+/* Coulisse: full bar note */
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here, the icons in macOS's « button included." = "Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here, the icons in macOS's « button included.";
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here." = "Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here.";

@@ -421,3 +421,7 @@ Utilisez la fonction de section toujours cachée pour garder vos icônes bien ra
 "Not opened for %d days" = "Pas ouverte depuis %d jours";
 "Keep %@ shown" = "Garder %@ visible";
 "Opened %d times this week" = "Ouverte %d fois cette semaine";
+
+/* Coulisse: full bar note */
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here, the icons in macOS's « button included." = "Votre barre des menus est pleine même avec les icônes masquées : la déplier n’afficherait rien de plus. Tout est ici, y compris les icônes du bouton « de macOS.";
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here." = "Votre barre des menus est pleine même avec les icônes masquées : la déplier n’afficherait rien de plus. Tout est ici.";

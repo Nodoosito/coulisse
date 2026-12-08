@@ -421,3 +421,7 @@
 "Not opened for %d days" = "已 %d 天未打开";
 "Keep %@ shown" = "保持 %@ 显示";
 "Opened %d times this week" = "本周打开了 %d 次";
+
+/* Coulisse: full bar note */
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here, the icons in macOS's « button included." = "即使隐藏了图标，菜单栏仍然已满，展开也不会显示更多内容。所有图标都在这里，包括 macOS « 按钮中的图标。";
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here." = "即使隐藏了图标，菜单栏仍然已满，展开也不会显示更多内容。所有图标都在这里。";

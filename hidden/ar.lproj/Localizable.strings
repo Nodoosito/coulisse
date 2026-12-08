@@ -420,3 +420,7 @@
 "Not opened for %d days" = "لم يُفتح منذ %d أيام";
 "Keep %@ shown" = "إبقاء %@ ظاهرًا";
 "Opened %d times this week" = "فُتح %d مرات هذا الأسبوع";
+
+/* Coulisse: full bar note */
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here, the icons in macOS's « button included." = "شريط القوائم ممتلئ حتى مع إخفاء الأيقونات، لذا لن يُظهر توسيعه شيئًا إضافيًا. كل شيء هنا، بما في ذلك الأيقونات في زر « الخاص بـ macOS.";
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here." = "شريط القوائم ممتلئ حتى مع إخفاء الأيقونات، لذا لن يُظهر توسيعه شيئًا إضافيًا. كل شيء هنا.";

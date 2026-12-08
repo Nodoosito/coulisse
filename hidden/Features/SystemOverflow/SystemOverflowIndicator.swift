@@ -83,8 +83,27 @@ enum SystemOverflowMatcher {
     static func findAll(in root: SystemOverflowNode, depth: Int = 0) -> [(node: SystemOverflowNode, state: SystemOverflowState)] {
         let state = state(of: root)
         if state != .absent { return [(root, state)] }
-        guard depth < maxDepth else { return [] }
+        guard depth < maxDepth, !skipsSubtree(role: root.role, frame: root.frame, depth: depth) else { return [] }
         return root.children.flatMap { findAll(in: $0, depth: depth + 1) }
+    }
+
+    /// Coulisse: MenuBarAgent also hosts every app's menus and some full windows
+    /// (more than a thousand elements); « is never inside them. Skipping them
+    /// keeps a read to a few milliseconds.
+    /// The root (MenuBarAgent itself) and its own menu bars (depth 1, where later
+    /// macOS 27 versions keep «) are always searched; deeper, an app or a menu is
+    /// another app's, hosted for the menu bar.
+    static func skipsSubtree(role: String?, frame: CGRect?, depth: Int = 2) -> Bool {
+        switch role {
+        case "AXWindow":
+            return (frame?.height ?? 0) > 60
+        case "AXApplication", "AXMenuBar":
+            return depth >= 2
+        case "AXMenu", "AXMenuBarItem", "AXMenuItem":
+            return depth >= 1
+        default:
+            return false
+        }
     }
 
     // The live tree reaches the same « through two parents. One « per identifier
@@ -174,8 +193,34 @@ final class SystemOverflowIndicator {
         let maxY = primaryScreenMaxY()
         queue.async {
             let buttons = self.read(primaryScreenMaxY: maxY)
-            DispatchQueue.main.async { completion(buttons) }
+            DispatchQueue.main.async {
+                Self.remember(buttons)
+                completion(buttons)
+            }
         }
+    }
+
+    // MARK: Coulisse: the last read, for decisions that cannot wait
+
+    /// The « buttons the last read found (main thread), and when.
+    private(set) static var lastButtons: [SystemOverflowButton]?
+    private(set) static var lastReadAt: Date?
+    static let cacheLifetime: TimeInterval = 20
+
+    static func remember(_ buttons: [SystemOverflowButton], at date: Date = Date()) {
+        lastButtons = buttons
+        lastReadAt = date
+    }
+
+    /// The last read while it is recent, nil when there is none or it is too old.
+    static func cachedButtons(now: Date = Date()) -> [SystemOverflowButton]? {
+        guard let lastButtons, let lastReadAt, now.timeIntervalSince(lastReadAt) < cacheLifetime else { return nil }
+        return lastButtons
+    }
+
+    /// Reads again in the background; the result lands in the cache.
+    static func refreshCache() {
+        SystemOverflowIndicator().readButtons { _ in }
     }
 
     static func menuBarAgentRoot() -> SystemOverflowNode? {
@@ -186,22 +231,28 @@ final class SystemOverflowIndicator {
     }
 }
 
-private struct AccessibilityNode: SystemOverflowNode {
+// A class with read-once values: the search asks a node for its role, frame and
+// identifier more than once, and each ask is a message to MenuBarAgent.
+private final class AccessibilityNode: SystemOverflowNode {
     let element: AXUIElement
 
-    var identifier: String? {
+    init(element: AXUIElement) {
+        self.element = element
+    }
+
+    lazy var identifier: String? = {
         var value: CFTypeRef?
         guard AXUIElementCopyAttributeValue(element, "AXIdentifier" as CFString, &value) == .success else { return nil }
         return value as? String
-    }
+    }()
 
-    var frame: CGRect? { AccessibilityMenuBarInventory.frame(of: element) }
+    lazy var frame: CGRect? = AccessibilityMenuBarInventory.frame(of: element)
 
-    var role: String? {
+    lazy var role: String? = {
         var value: CFTypeRef?
         guard AXUIElementCopyAttributeValue(element, kAXRoleAttribute as CFString, &value) == .success else { return nil }
         return value as? String
-    }
+    }()
 
     var children: [SystemOverflowNode] {
         var value: CFTypeRef?

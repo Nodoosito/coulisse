@@ -419,3 +419,7 @@ Zum Anzeigen der permanent ausgeblendeten Symbole:
 "Not opened for %d days" = "Seit %d Tagen nicht geöffnet";
 "Keep %@ shown" = "%@ sichtbar lassen";
 "Opened %d times this week" = "Diese Woche %d-mal geöffnet";
+
+/* Coulisse: full bar note */
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here, the icons in macOS's « button included." = "Deine Menüleiste ist auch mit ausgeblendeten Symbolen voll, Ausklappen würde nichts mehr zeigen. Hier ist alles, auch die Symbole in der «-Taste von macOS.";
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here." = "Deine Menüleiste ist auch mit ausgeblendeten Symbolen voll, Ausklappen würde nichts mehr zeigen. Hier ist alles.";

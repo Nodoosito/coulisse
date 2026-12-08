@@ -418,3 +418,7 @@
 "Not opened for %d days" = "%d日間開いていません";
 "Keep %@ shown" = "%@を表示したままにする";
 "Opened %d times this week" = "今週%d回開きました";
+
+/* Coulisse: full bar note */
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here, the icons in macOS's « button included." = "アイコンを隠してもメニューバーがいっぱいなので、展開しても何も増えません。macOSの«ボタン内のアイコンも含め、すべてここにあります。";
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here." = "アイコンを隠してもメニューバーがいっぱいなので、展開しても何も増えません。すべてここにあります。";
