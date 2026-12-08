@@ -25,12 +25,15 @@ final class MenuBarTintController {
     /// How close to the top the pointer must be to follow at full speed.
     static let pointerZone: CGFloat = 80
 
-    private var windows: [Int: NSWindow] = [:]
+    private var windows: [MenuBarTintWindow] = []
     private var observers: [NSObjectProtocol] = []
     private var workspaceObservers: [NSObjectProtocol] = []
     private var timer: Timer?
     private var timerInterval: TimeInterval = 0
-    private var lastShape: [MenuBarTintShape] = []
+    /// Right after a space switch the window list catches up within a few frames:
+    /// look at full speed until then.
+    private var burstUntil = Date.distantPast
+    static let burstAfterSwitch: TimeInterval = 1
 
     func start() {
         guard observers.isEmpty else { return }
@@ -41,9 +44,9 @@ final class MenuBarTintController {
         }
         for name in [NSWorkspace.activeSpaceDidChangeNotification, NSWorkspace.didActivateApplicationNotification] {
             workspaceObservers.append(NSWorkspace.shared.notificationCenter.addObserver(forName: name, object: nil, queue: .main) { [weak self] _ in
-                self?.sync(force: false)
-                // The new windows are listed a moment after the switch.
-                DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) { self?.sync(force: false) }
+                guard let self else { return }
+                self.burstUntil = Date().addingTimeInterval(Self.burstAfterSwitch)
+                self.sync(force: false)
             })
         }
         sync(force: true)
@@ -77,29 +80,79 @@ final class MenuBarTintController {
         }
     }
 
-    /// Rebuilds the windows when a display's shape of tint changed (or when
-    /// forced), and moves an opaque bar's tint along with the bar in between.
+    /// Each space keeps its own tint window per display (made the first time the
+    /// space is shown), so a space slides in with its tint already right, a desktop
+    /// tinted and a full-screen app bare, before macOS says the space changed. On
+    /// the active space, the window shows, hides (alpha) and moves with the bar.
+    /// `force` (a setting or the displays changed) drops every window first.
     func sync(force: Bool) {
         guard Preferences.menuBarTintEnabled else {
             schedule(nil)
             clear()
-            lastShape = []
             return
         }
+        if force { clear() }
         let screens = NSScreen.screens
         let state = Self.liveState(screens)
-        let shape = state.map(\.shape)
-        if force || shape != lastShape {
-            lastShape = shape
-            rebuild(screens: screens, state: state)
-        } else {
-            follow(screens: screens, state: state)
+        let color = MenuBarTintColor.color(hex: Preferences.menuBarTintColor)
+            .withAlphaComponent(CGFloat(Preferences.menuBarTintOpacity))
+        let menuLevel = Int(CGWindowLevelForKey(.mainMenuWindow))
+        for (screen, display) in zip(screens, state) {
+            let displayID = Self.displayID(of: screen)
+            var here = windows.filter { $0.displayID == displayID && $0.isOnActiveSpace }
+            // A space that went away hands its windows to another: keep one.
+            while here.count > 1, let extra = here.popLast() {
+                extra.orderOut(nil)
+                windows.removeAll { $0 === extra }
+            }
+            guard display.showsTint, let frame = tintFrame(screen: screen, display: display) else {
+                here.first?.alphaValue = 0
+                continue
+            }
+            let window: MenuBarTintWindow
+            var needsFront = false
+            if let existing = here.first {
+                window = existing
+            } else {
+                window = Self.makeWindow(frame: frame, displayID: displayID)
+                windows.append(window)
+                needsFront = true
+            }
+            // Over an opaque bar the tint also lies on the app's menu titles: kept light enough to read them.
+            let fill = display.covered ? color.withAlphaComponent(min(color.alphaComponent, 0.45)) : color
+            if window.backgroundColor != fill { window.backgroundColor = fill }
+            let level = NSWindow.Level(rawValue: MenuBarTintColor.level(menuBarLevel: menuLevel, barIsOpaque: display.covered))
+            if window.level != level { window.level = level; needsFront = true }
+            if window.frame != frame { window.setFrame(frame, display: true) }
+            if window.alphaValue != 1 { window.alphaValue = 1; needsFront = true }
+            // At the bar's own level, the tint must stay in front of the bar's background.
+            if needsFront || (display.covered && display.barShown) { window.orderFrontRegardless() }
         }
-        schedule(MenuBarTintColor.pollInterval(state: state, pointerNearTopOfCovered: pointerNearTopOfCovered(screens: screens, state: state),
-                                               idle: Self.idleInterval, watch: Self.watchInterval, follow: Self.followInterval))
+        let interval = MenuBarTintColor.pollInterval(state: state, pointerNearTopOfCovered: pointerNearTopOfCovered(screens: screens, state: state),
+                                                     idle: Self.idleInterval, watch: Self.watchInterval, follow: Self.followInterval)
+        schedule(Date() < burstUntil ? Self.followInterval : interval)
     }
 
     func sync() { sync(force: true) }
+
+    private static func displayID(of screen: NSScreen) -> UInt32 {
+        (screen.deviceDescription[NSDeviceDescriptionKey("NSScreenNumber")] as? NSNumber)?.uint32Value ?? 0
+    }
+
+    private static func makeWindow(frame: CGRect, displayID: UInt32) -> MenuBarTintWindow {
+        let window = MenuBarTintWindow(contentRect: frame, styleMask: .borderless, backing: .buffered, defer: false)
+        window.displayID = displayID
+        window.isReleasedWhenClosed = false
+        window.isOpaque = false
+        window.hasShadow = false
+        window.animationBehavior = .none
+        window.ignoresMouseEvents = true
+        // Belongs to the space it is made on; transient, so Mission Control and
+        // Exposé, where the menu bar is gone too, hide it.
+        window.collectionBehavior = MenuBarTintColor.windowBehavior
+        window.setFrame(frame, display: false)
+        return window
+    }
 
     private func pointerNearTopOfCovered(screens: [NSScreen], state: [MenuBarTintState]) -> Bool {
         let pointer = NSEvent.mouseLocation
@@ -119,39 +172,6 @@ final class MenuBarTintController {
         timer = next
     }
 
-    private func rebuild(screens: [NSScreen], state: [MenuBarTintState]) {
-        clear()
-        let color = MenuBarTintColor.color(hex: Preferences.menuBarTintColor)
-            .withAlphaComponent(CGFloat(Preferences.menuBarTintOpacity))
-        let menuLevel = Int(CGWindowLevelForKey(.mainMenuWindow))
-        for (index, (screen, display)) in zip(screens, state).enumerated() where display.showsTint {
-            guard let frame = tintFrame(screen: screen, display: display) else { continue }
-            let window = MenuBarTintWindow(contentRect: frame, styleMask: .borderless, backing: .buffered, defer: false)
-            window.isReleasedWhenClosed = false
-            window.isOpaque = false
-            window.hasShadow = false
-            window.animationBehavior = .none
-            // Over an opaque bar the tint also lies on the app's menu titles: kept light enough to read them.
-            window.backgroundColor = display.covered ? color.withAlphaComponent(min(color.alphaComponent, 0.45)) : color
-            window.ignoresMouseEvents = true
-            window.level = NSWindow.Level(rawValue: MenuBarTintColor.level(menuBarLevel: menuLevel, barIsOpaque: display.covered))
-            window.collectionBehavior = [.canJoinAllSpaces, .stationary, .ignoresCycle, .fullScreenAuxiliary]
-            window.setFrame(frame, display: false)
-            window.orderFrontRegardless()
-            windows[index] = window
-        }
-    }
-
-    // The bar slides: the tint moves with it, frame by frame.
-    private func follow(screens: [NSScreen], state: [MenuBarTintState]) {
-        for (index, (screen, display)) in zip(screens, state).enumerated() where display.covered {
-            guard let window = windows[index], let frame = tintFrame(screen: screen, display: display),
-                  window.frame != frame else { continue }
-            window.setFrame(frame, display: true)
-            window.orderFrontRegardless()
-        }
-    }
-
     /// Where the tint goes on a display, in AppKit coordinates.
     private func tintFrame(screen: NSScreen, display: MenuBarTintState) -> CGRect? {
         if display.covered, let bar = display.barFrame, let top = NSScreen.screens.first?.frame.maxY {
@@ -161,12 +181,13 @@ final class MenuBarTintController {
     }
 
     private func clear() {
-        windows.values.forEach { $0.orderOut(nil) }
+        windows.forEach { $0.orderOut(nil) }
         windows.removeAll()
     }
 }
 
 /// AppKit moves a window out from under the menu bar; this one belongs there.
 private final class MenuBarTintWindow: NSWindow {
+    var displayID: UInt32 = 0
     override func constrainFrameRect(_ frameRect: NSRect, to screen: NSScreen?) -> NSRect { frameRect }
 }

@@ -209,6 +209,12 @@ final class FullScreenAndOverflowSearchTests: XCTestCase {
                        MenuBarTintState(covered: true, barFrame: bar.offsetBy(dx: 0, dy: -10)).shape, "a slide moves, it does not rebuild")
     }
 
+    func testTheTintLeavesMissionControlAlone() {
+        XCTAssertTrue(MenuBarTintColor.windowBehavior.contains(.transient), "hidden by Mission Control")
+        XCTAssertFalse(MenuBarTintColor.windowBehavior.contains(.stationary), "stationary stays over the spaces strip")
+        XCTAssertFalse(MenuBarTintColor.windowBehavior.contains(.canJoinAllSpaces), "each space has its own tint")
+    }
+
     func testPollsFrameByFrameOnlyWhereTheBarMaySlide() {
         let desk = MenuBarTintState(covered: false, barFrame: nil)
         let full = MenuBarTintState(covered: true, barFrame: nil)

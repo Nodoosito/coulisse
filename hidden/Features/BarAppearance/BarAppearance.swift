@@ -146,6 +146,11 @@ enum MenuBarTintColor {
         return watch
     }
 
+    /// One window per space (not on all of them: a space slides in with its own
+    /// tint), allowed beside full-screen apps, out of the window cycle, and hidden
+    /// by Mission Control and Exposé, where the menu bar is gone as well.
+    static let windowBehavior: NSWindow.CollectionBehavior = [.transient, .ignoresCycle, .fullScreenAuxiliary]
+
     /// The tint's window level: just below the menu bar where the bar is see-through,
     /// at the bar's own level (in front of its background) where macOS draws it opaque.
     static func level(menuBarLevel: Int, barIsOpaque: Bool) -> Int {
