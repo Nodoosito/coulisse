@@ -75,12 +75,23 @@ struct MenuBarTintState: Equatable {
     /// An app window reaches under the menu bar (full screen): macOS draws the bar
     /// opaque and, by default, slides it in only when the pointer reaches the top.
     var covered: Bool
-    /// macOS's menu bar window is on screen there now.
-    var barShown: Bool
+    /// macOS's menu bar window on that display, as the window list has it now
+    /// (top-left origin), nil when it is not on screen. It moves as the bar slides.
+    var barFrame: CGRect?
+
+    var barShown: Bool { barFrame != nil }
 
     /// A see-through bar always shows the tint; over an app that reaches under the
     /// bar, only while macOS draws the bar, so no strip is left over the app.
     var showsTint: Bool { !covered || barShown }
+
+    /// What changes the windows the tint needs (as opposed to where they sit).
+    var shape: MenuBarTintShape { MenuBarTintShape(covered: covered, showsTint: showsTint) }
+}
+
+struct MenuBarTintShape: Equatable {
+    var covered: Bool
+    var showsTint: Bool
 }
 
 /// A color drawn behind the menu bar, from a stored "#RRGGBB" string.
@@ -109,13 +120,30 @@ enum MenuBarTintColor {
         }
     }
 
-    /// macOS's own menu bar window is on screen across the top of the display.
-    /// Frames in window-list coordinates (top-left origin).
-    static func barDrawn(_ windows: [CGRect], display: CGRect) -> Bool {
-        windows.contains { window in
-            abs(window.minX - display.minX) < 2 && abs(window.minY - display.minY) < 2
-                && abs(window.width - display.width) < 2 && window.height >= 18 && window.height <= 60
+    /// macOS's own menu bar window across the top of the display, also while it
+    /// slides in or out above the top edge. Frames in window-list coordinates.
+    static func barFrame(_ windows: [CGRect], display: CGRect) -> CGRect? {
+        windows.first { window in
+            abs(window.minX - display.minX) < 2 && abs(window.width - display.width) < 2
+                && window.height >= 18 && window.height <= 60
+                && window.minY >= display.minY - window.height && window.minY <= display.minY + 2
+                && window.maxY > display.minY
         }
+    }
+
+    static func barDrawn(_ windows: [CGRect], display: CGRect) -> Bool {
+        barFrame(windows, display: display) != nil
+    }
+
+    /// How often to look again: frame by frame while a full-screen bar may be
+    /// sliding (pointer near the top, or the bar on screen), a few times a second
+    /// while an app fills a display, slowly otherwise.
+    static func pollInterval(state: [MenuBarTintState], pointerNearTopOfCovered: Bool,
+                             idle: TimeInterval, watch: TimeInterval, follow: TimeInterval) -> TimeInterval {
+        let covered = state.filter(\.covered)
+        if covered.isEmpty { return idle }
+        if pointerNearTopOfCovered || covered.contains(where: \.barShown) { return follow }
+        return watch
     }
 
     /// The tint's window level: just below the menu bar where the bar is see-through,

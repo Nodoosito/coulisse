@@ -198,9 +198,28 @@ final class FullScreenAndOverflowSearchTests: XCTestCase {
         XCTAssertTrue(MenuBarTintColor.barDrawn([CGRect(x: 0, y: 0, width: 1920, height: 30)], display: display))
         XCTAssertFalse(MenuBarTintColor.barDrawn([], display: display), "a hidden full-screen bar has no window")
         XCTAssertFalse(MenuBarTintColor.barDrawn([CGRect(x: 0, y: 0, width: 1920, height: 1080)], display: display))
-        XCTAssertTrue(MenuBarTintState(covered: false, barShown: false).showsTint, "a desktop bar always has its tint")
-        XCTAssertTrue(MenuBarTintState(covered: true, barShown: true).showsTint, "the full-screen bar as it slides in")
-        XCTAssertFalse(MenuBarTintState(covered: true, barShown: false).showsTint, "no strip left over a full-screen app")
+        XCTAssertEqual(MenuBarTintColor.barFrame([CGRect(x: 0, y: -12, width: 1920, height: 30)], display: display),
+                       CGRect(x: 0, y: -12, width: 1920, height: 30), "a bar halfway through its slide")
+        XCTAssertNil(MenuBarTintColor.barFrame([CGRect(x: 0, y: -30, width: 1920, height: 30)], display: display), "fully above the screen")
+        let bar = CGRect(x: 0, y: 0, width: 1920, height: 30)
+        XCTAssertTrue(MenuBarTintState(covered: false, barFrame: nil).showsTint, "a desktop bar always has its tint")
+        XCTAssertTrue(MenuBarTintState(covered: true, barFrame: bar).showsTint, "the full-screen bar as it slides in")
+        XCTAssertFalse(MenuBarTintState(covered: true, barFrame: nil).showsTint, "no strip left over a full-screen app")
+        XCTAssertEqual(MenuBarTintState(covered: true, barFrame: bar).shape,
+                       MenuBarTintState(covered: true, barFrame: bar.offsetBy(dx: 0, dy: -10)).shape, "a slide moves, it does not rebuild")
+    }
+
+    func testPollsFrameByFrameOnlyWhereTheBarMaySlide() {
+        let desk = MenuBarTintState(covered: false, barFrame: nil)
+        let full = MenuBarTintState(covered: true, barFrame: nil)
+        let shown = MenuBarTintState(covered: true, barFrame: CGRect(x: 0, y: 0, width: 1920, height: 30))
+        func interval(_ state: [MenuBarTintState], near: Bool) -> TimeInterval {
+            MenuBarTintColor.pollInterval(state: state, pointerNearTopOfCovered: near, idle: 0.5, watch: 0.12, follow: 1.0 / 60)
+        }
+        XCTAssertEqual(interval([desk], near: false), 0.5)
+        XCTAssertEqual(interval([full], near: false), 0.12)
+        XCTAssertEqual(interval([full], near: true), 1.0 / 60)
+        XCTAssertEqual(interval([shown], near: false), 1.0 / 60)
     }
 
     func testTheTintGoesOverAnOpaqueBarAndBehindASeeThroughOne() {
