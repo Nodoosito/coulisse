@@ -27,6 +27,8 @@ Coulisse range les icônes de la barre des menus de macOS : ce qui ne sert pas p
 3. Accordez l'accès **Accessibilité** quand Coulisse le demande (obligatoire sur macOS 27).
 4. Quittez Hidden Bar s'il tourne encore : deux gestionnaires de barre des menus en même temps se gênent.
 
+Une question ? [Assistance](https://nodoo.studio/coulisse/assistance/) · [Confidentialité](https://nodoo.studio/coulisse/confidentialite/) · [Conditions d'utilisation](https://nodoo.studio/coulisse/conditions/) · contact@nodoo.studio
+
 ## Compiler soi-même
 
 Xcode 27 ou plus récent, macOS 13 minimum.
