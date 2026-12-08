@@ -193,6 +193,16 @@ final class FullScreenAndOverflowSearchTests: XCTestCase {
         XCTAssertFalse(MenuBarTintColor.coversDisplay([], display: display))
     }
 
+    func testFullScreenShowsTheTintOnlyWhileTheBarIsDrawn() {
+        let display = CGRect(x: 0, y: 0, width: 1920, height: 1080)
+        XCTAssertTrue(MenuBarTintColor.barDrawn([CGRect(x: 0, y: 0, width: 1920, height: 30)], display: display))
+        XCTAssertFalse(MenuBarTintColor.barDrawn([], display: display), "a hidden full-screen bar has no window")
+        XCTAssertFalse(MenuBarTintColor.barDrawn([CGRect(x: 0, y: 0, width: 1920, height: 1080)], display: display))
+        XCTAssertTrue(MenuBarTintState(covered: false, barShown: false).showsTint, "a desktop bar always has its tint")
+        XCTAssertTrue(MenuBarTintState(covered: true, barShown: true).showsTint, "the full-screen bar as it slides in")
+        XCTAssertFalse(MenuBarTintState(covered: true, barShown: false).showsTint, "no strip left over a full-screen app")
+    }
+
     func testTheTintGoesOverAnOpaqueBarAndBehindASeeThroughOne() {
         XCTAssertEqual(MenuBarTintColor.level(menuBarLevel: 24, barIsOpaque: false), 23)
         XCTAssertEqual(MenuBarTintColor.level(menuBarLevel: 24, barIsOpaque: true), 24)

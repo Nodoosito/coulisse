@@ -70,6 +70,19 @@ enum SystemIconSpacing {
 
 // MARK: - Tint
 
+/// What one display needs for the tint.
+struct MenuBarTintState: Equatable {
+    /// An app window reaches under the menu bar (full screen): macOS draws the bar
+    /// opaque and, by default, slides it in only when the pointer reaches the top.
+    var covered: Bool
+    /// macOS's menu bar window is on screen there now.
+    var barShown: Bool
+
+    /// A see-through bar always shows the tint; over an app that reaches under the
+    /// bar, only while macOS draws the bar, so no strip is left over the app.
+    var showsTint: Bool { !covered || barShown }
+}
+
 /// A color drawn behind the menu bar, from a stored "#RRGGBB" string.
 enum MenuBarTintColor {
     static let defaultHex = "#5B21B6"
@@ -93,6 +106,15 @@ enum MenuBarTintColor {
         windows.contains { window in
             abs(window.minX - display.minX) < 2 && abs(window.minY - display.minY) < 2
                 && abs(window.width - display.width) < 2 && abs(window.height - display.height) < 2
+        }
+    }
+
+    /// macOS's own menu bar window is on screen across the top of the display.
+    /// Frames in window-list coordinates (top-left origin).
+    static func barDrawn(_ windows: [CGRect], display: CGRect) -> Bool {
+        windows.contains { window in
+            abs(window.minX - display.minX) < 2 && abs(window.minY - display.minY) < 2
+                && abs(window.width - display.width) < 2 && window.height >= 18 && window.height <= 60
         }
     }
 
