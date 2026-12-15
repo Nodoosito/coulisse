@@ -1,21 +1,18 @@
 name: CI
 
-# Docs-only changes skip the build. CHANGELOG.md is skipped too: nothing in the
-# project reads it at build or test time. Caveat: if this check ever becomes a
+# Docs-only changes skip the build. Caveat: if this check ever becomes a
 # required status check, a skipped workflow leaves it pending; drop paths-ignore then.
 on:
   pull_request:
-    branches: [develop]
+    branches: [main]
     paths-ignore:
       - "docs/**"
-      - "img/**"
       - "**/*.md"
       - "LICENSE"
   push:
-    branches: [develop]
+    branches: [main]
     paths-ignore:
       - "docs/**"
-      - "img/**"
       - "**/*.md"
       - "LICENSE"
   workflow_dispatch:
@@ -38,12 +35,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { scheme: "Hidden Bar", key: direct }
-          - { scheme: "Hidden Bar App Store", key: appstore }
+          - { scheme: "Coulisse", key: direct }
+          - { scheme: "Coulisse App Store", key: appstore }
     env:
-      HIDDEN_TEST_DD: ${{ github.workspace }}/.ci-dd
+      COULISSE_TEST_DD: ${{ github.workspace }}/.ci-dd
       # Nothing reads the index store or dSYMs in CI; skipping both shortens the build.
-      HIDDEN_TEST_EXTRA_SETTINGS: COMPILER_INDEX_STORE_ENABLE=NO DEBUG_INFORMATION_FORMAT=dwarf
+      COULISSE_TEST_EXTRA_SETTINGS: COMPILER_INDEX_STORE_ENABLE=NO DEBUG_INFORMATION_FORMAT=dwarf
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
@@ -62,7 +59,7 @@ jobs:
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .ci-dd/${{ matrix.key }}
-          key: dd-${{ matrix.key }}-${{ env.XCODE_VERSION }}-${{ hashFiles('Hidden Bar.xcodeproj/project.pbxproj', '**/Package.resolved') }}
+          key: dd-${{ matrix.key }}-${{ env.XCODE_VERSION }}-${{ hashFiles('Coulisse.xcodeproj/project.pbxproj', '**/Package.resolved') }}
           restore-keys: |
             dd-${{ matrix.key }}-${{ env.XCODE_VERSION }}-
 

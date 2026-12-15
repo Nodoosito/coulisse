@@ -1,0 +1,425 @@
+/* 
+  Localizable.strings
+  Coulisse
+
+  Created by Licardo on 2020/3/9.
+  Copyright © 2020 Console Labs. All rights reserved.
+*/
+
+"Preferences..." = "Voreinstellungen…";
+"Toggle Auto Collapse" = "Automatisch einklappen";
+"Enable Auto Collapse" = "Automatisch einklappen einschalten";
+"Disable Auto Collapse" = "Automatisch einklappen ausschalten";
+"Quit" = "Beenden";
+"Set Shortcut" = "Shortcut einstellen";
+"Show Notch Items" = "Symbole hinter der Notch einblenden";
+"Notch Overflow" = "Notch-Überlauf";
+"Hidden Behind Notch (%d)" = "Hinter der Notch verborgen (%d)";
+"Visible (%d)" = "Sichtbar (%d)";
+"No items found (grant Accessibility permission)" = "Keine Symbole gefunden (Bedienungshilfen-Zugriff erlauben)";
+"Enable Notch Overflow (right-click ‹ to access hidden icons)" = "Notch-Überlauf aktivieren (Rechtsklick auf ‹ zeigt ausgeblendete Symbole)";
+"Tutorial text" = "
+Verwende die “permanent ausgeblendet“ Funktion um deine Menüleistensymbole aufgeräumt zu halten.. Und so funktioniert es..
+Zum einschalten:
+1. Aktiviere permanent ausgeblendet “|” (transluzenter Farbstreifen)
+2. Halte  ⌘ und ziehe es auf die linke Seite der normalen Leiste, verschiebe dann die Symbole die ausgeblendet werden sollen auf die linke Seite dieser Leiste.
+3. Abschließend klicke mit gedrückter ⌥ Wahltaste auf das Einklappen Symbol “<” um sie auszublenden.
+Zum Anzeigen der permanent ausgeblendeten Symbole:
+1. Klicke mit gedrückter ⌥ Wahltaste nochmals auf das Einklappen Symbol “<” um sie anzuzeigen und wiederhole den Schritt um die Funktion zu aktivieren. Viel Spaß 😉!
+";
+"Show all icons while macOS would also hide one right of the arrow" = "Alle Symbole anzeigen, wenn macOS rechts vom Coulisse-Symbol ebenfalls eines ausblenden würde";
+"Check for Updates..." = "Nach Updates suchen...";
+"Automatically check for updates" = "Automatisch nach Updates suchen";
+"Arrow style" = "Symbolstil";
+"Arrow" = "Pfeil";
+"Chevron" = "Winkel";
+"Dot" = "Punkt";
+"Line" = "Linie";
+"Coulisse needs Accessibility access to hide icons." = "Coulisse benötigt Bedienungshilfen-Zugriff, um Symbole auszublenden.";
+"Open Settings…" = "Einstellungen öffnen…";
+"Expand the bar when the pointer rests on the menu bar" = "Leiste erweitern, wenn der Zeiger auf der Menüleiste ruht";
+"Show the whole bar when the microphone or camera turns on" = "Ganze Leiste anzeigen, wenn Mikrofon oder Kamera eingeschaltet wird";
+"Tutorial text (arrow boundary)" = "
+Verwende die Funktion „permanent ausgeblendet“, um deine Symbole aufgeräumt zu halten. So richtest du sie ein.
+Zum Einschalten:
+1. Aktiviere das permanent ausgeblendete „|“ (transluzenter Farbstreifen)
+2. Halte ⌘ gedrückt und ziehe ihn links neben das Coulisse-Symbol, verschiebe dann alle Symbole, die verschwinden sollen, links von diesem Streifen.
+3. Halte abschließend die ⌥ Wahltaste gedrückt und klicke auf das Einklappen-Symbol „<“, damit sie verschwinden.
+Zum Anzeigen der permanent ausgeblendeten Symbole:
+1. Klicke nochmals mit gedrückter ⌥ Wahltaste auf das Symbol „<“, um sie anzuzeigen, und wiederhole den Schritt, um die Funktion zu aktivieren. Viel Spaß 😉!
+";
+
+/* Settings window (1.12) */
+"General" = "Allgemein";
+"Icons" = "Symbole";
+"Appearance" = "Erscheinungsbild";
+"Advanced" = "Erweitert";
+"About" = "Info";
+"Coulisse is working" = "Coulisse läuft";
+"Click the arrow in the menu bar, or press %@, to show hidden icons." = "Klicke auf das Coulisse-Symbol in der Menüleiste oder drücke %@, um ausgeblendete Symbole anzuzeigen.";
+"Click the arrow in the menu bar to show hidden icons." = "Klicke auf das Coulisse-Symbol in der Menüleiste, um ausgeblendete Symbole anzuzeigen.";
+"Coulisse needs Accessibility access" = "Coulisse benötigt Bedienungshilfen-Zugriff";
+"macOS 27 lets Coulisse hide icons only with this permission. Nothing is hidden until you turn it on." = "macOS 27 erlaubt Coulisse das Ausblenden von Symbolen nur mit dieser Berechtigung. Solange du sie nicht einschaltest, wird nichts ausgeblendet.";
+"Open System Settings" = "Systemeinstellungen öffnen";
+"Move Coulisse to Applications" = "Coulisse in „Programme“ bewegen";
+"It is running from %@. macOS 27 hides icons only for apps in the Applications folder, so nothing is hidden yet." = "Die App läuft aus %@. macOS 27 blendet Symbole nur für Apps im Ordner „Programme“ aus, daher wird noch nichts ausgeblendet.";
+"This App Store version can't hide icons on macOS 27" = "Diese App-Store-Version kann unter macOS 27 keine Symbole ausblenden";
+"Apple's sandbox blocks hiding on macOS 27. Your settings below are kept." = "Apples Sandbox verhindert das Ausblenden unter macOS 27. Deine Einstellungen unten bleiben erhalten.";
+"Learn More…" = "Mehr erfahren…";
+"Your menu bar" = "Deine Menüleiste";
+"Always hidden" = "Permanent ausgeblendet";
+"Translucent bar" = "Transluzenter Streifen";
+"Hidden" = "Ausgeblendet";
+"Separator" = "Trenner";
+"Always shown" = "Immer sichtbar";
+"Hold ⌘ and drag an icon left of the arrow to hide it." = "Halte ⌘ gedrückt und ziehe ein Symbol links vom Coulisse-Symbol, um es auszublenden.";
+"Hold ⌘ and drag an icon left of the | separator to hide it." = "Halte ⌘ gedrückt und ziehe ein Symbol links vom Trenner |, um es auszublenden.";
+"Option-click the arrow to see always-hidden icons." = "Klicke mit gedrückter Wahltaste auf das Coulisse-Symbol, um permanent ausgeblendete Symbole zu sehen.";
+"Open Coulisse at login" = "Coulisse beim Anmelden öffnen";
+"Could not update the login item" = "Anmeldeobjekt konnte nicht aktualisiert werden";
+"Check System Settings > General > Login Items and make sure Coulisse is allowed." = "Prüfe unter Systemeinstellungen > Allgemein > Anmeldeobjekte, ob Coulisse erlaubt ist.";
+"Hide icons again" = "Symbole wieder ausblenden";
+"Never" = "Nie";
+"After %d seconds" = "Nach %d Sekunden";
+"After 1 minute" = "Nach 1 Minute";
+"Always-hidden section" = "Permanent ausgeblendete Sektion";
+"A second group, left of the hidden icons, that stays hidden when you click the arrow." = "Eine zweite Gruppe links von den ausgeblendeten Symbolen, die ausgeblendet bleibt, wenn du auf das Coulisse-Symbol klickst.";
+"Keyboard shortcut" = "Tastatur-Shortcut";
+"Type a Shortcut…" = "Shortcut eingeben…";
+"Clear" = "Löschen";
+"Also show hidden icons when you" = "Ausgeblendete Symbole auch anzeigen durch";
+"Rest the pointer on the menu bar" = "Zeiger auf der Menüleiste ruhen lassen";
+"Scroll down on the menu bar" = "In der Menüleiste nach unten scrollen";
+"Scroll up to hide them again." = "Nach oben scrollen, um sie wieder auszublenden.";
+"Click empty space in the menu bar" = "Auf eine freie Stelle der Menüleiste klicken";
+"Shake the pointer at the top of the screen" = "Zeiger oben am Bildschirm schütteln";
+"Three quick side-to-side moves." = "Drei schnelle Bewegungen von einer Seite zur anderen.";
+"Clicking anywhere off the menu bar hides them again." = "Ein Klick irgendwo außerhalb der Menüleiste blendet sie wieder aus.";
+"Privacy and permissions" = "Datenschutz und Berechtigungen";
+"Accessibility" = "Bedienungshilfen";
+"Allowed" = "Erlaubt";
+"Off" = "Aus";
+"Show all icons when the microphone or camera turns on" = "Alle Symbole anzeigen, wenn Mikrofon oder Kamera eingeschaltet wird";
+"So you see which app is using it. Click the arrow to hide again." = "Damit du siehst, welche App sie verwendet. Klicke auf das Coulisse-Symbol, um wieder auszublenden.";
+"Fade the arrow when icons are hidden" = "Coulisse-Symbol abblenden, wenn Symbole ausgeblendet sind";
+"The arrow turns almost invisible until you need it. It is still there to click." = "Das Coulisse-Symbol wird fast unsichtbar, bis du es brauchst. Es ist weiterhin anklickbar.";
+"Each preview shows the arrow with icons hidden, then shown." = "Jede Vorschau zeigt das Coulisse-Symbol bei ausgeblendeten und dann bei angezeigten Symbolen.";
+"Show this window when Coulisse opens" = "Dieses Fenster beim Öffnen von Coulisse anzeigen";
+"Make room for icons while they are shown" = "Platz für Symbole schaffen, solange sie angezeigt werden";
+"Hides the menus of the app you are using while hidden icons are shown, so more icons fit." = "Blendet die Menüs der aktiven App aus, solange ausgeblendete Symbole angezeigt werden, damit mehr Symbole Platz haben.";
+"Reach icons behind the camera notch" = "Symbole hinter der Kamera-Notch erreichen";
+"Right-click the arrow to list icons the notch covers." = "Klicke mit der rechten Maustaste auf das Coulisse-Symbol, um die von der Notch verdeckten Symbole aufzulisten.";
+"Pause hiding while macOS shows Now Playing, Focus and similar items" = "Ausblenden pausieren, solange macOS „Aktuelle Wiedergabe“, „Fokus“ und ähnliche Objekte anzeigt";
+"macOS 27 hides these items whenever an app hides icons. While one shows, Coulisse hides nothing." = "macOS 27 blendet diese Objekte immer aus, wenn eine App Symbole ausblendet. Solange eines angezeigt wird, blendet Coulisse nichts aus.";
+"Seen on this Mac: %@." = "Auf diesem Mac gesehen: %@.";
+"Hiding method" = "Ausblendmethode";
+"macOS 27 visibility" = "Sichtbarkeit unter macOS 27";
+"The arrow is the edge. Picked for your macOS version." = "Das Coulisse-Symbol ist die Grenze. Passend zu deiner macOS-Version gewählt.";
+"The | separator is the edge. Picked for your macOS version." = "Der Trenner | ist die Grenze. Passend zu deiner macOS-Version gewählt.";
+"Version" = "Version";
+"Direct download" = "Direkter Download";
+"Mac App Store" = "Mac App Store";
+"Keeps your menu bar tidy." = "Hält deine Menüleiste aufgeräumt.";
+"Check for updates automatically" = "Automatisch nach Updates suchen";
+"Last checked %@." = "Zuletzt geprüft: %@.";
+"Check for Updates…" = "Nach Updates suchen…";
+"What's new" = "Neuigkeiten";
+"Updates come from the Mac App Store." = "Updates kommen aus dem Mac App Store.";
+"Help and feedback" = "Hilfe und Feedback";
+"Report a problem" = "Problem melden";
+"On GitHub. Please say your macOS version and which Coulisse you use." = "Auf GitHub. Gib bitte deine macOS-Version und die verwendete Coulisse-Version an.";
+"Email" = "E-Mail";
+"Source code" = "Quellcode";
+"Free and open source, MIT license." = "Kostenlos und Open Source, MIT-Lizenz.";
+"Made by Console Labs" = "Entwickelt von Console Labs";
+
+/* Pinned sections (beta), Icons */
+"Pinned sections (beta)" = "Angeheftete Sektionen (Beta)";
+"Keeps each app in the section you pick in Icons, also after it restarts. Applies at the next collapse." = "Hält jede App in der Sektion, die du unter „Symbole“ wählst, auch nach einem Neustart. Gilt ab dem nächsten Einklappen.";
+"Turn On" = "Einschalten";
+"Pinned sections is off" = "Angeheftete Sektionen sind aus";
+"Icons follow where macOS puts them. Turn on Pinned sections (beta) in Advanced to choose a section for each app." = "Symbole folgen der Position, die macOS ihnen gibt. Schalte unter „Erweitert“ die „Angehefteten Sektionen (Beta)“ ein, um für jede App eine Sektion zu wählen.";
+"Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar)." = "Jede App bleibt in der gewählten Sektion, auch nach einem Neustart. Auch ein Symbol mit gedrückter ⌘-Taste über das Coulisse-Symbol zu ziehen, verschiebt es. „Ziehen ignorieren“ hält eine App in ihrer Sektion, auch wenn sich ihr Symbol von selbst bewegt (SwiftBar, BitBar).";
+"No apps yet" = "Noch keine Apps";
+"Apps with a menu bar icon appear here after the bar collapses once." = "Apps mit einem Symbol in der Menüleiste erscheinen hier, nachdem die Leiste einmal eingeklappt wurde.";
+
+/* Icons pane: names of macOS services and the "macOS" caption */
+"Widgets and Live Activities" = "Widgets und Live-Aktivitäten";
+"Calendar" = "Kalender";
+"AirDrop and Sharing" = "AirDrop und Teilen";
+"Shortcuts" = "Kurzbefehle";
+"Photos" = "Fotos";
+"Printing" = "Drucken";
+"Screen Sharing" = "Bildschirmfreigabe";
+"iPhone and iPad Apps" = "iPhone- und iPad-Apps";
+"Background Items" = "Hintergrundobjekte";
+"Wi-Fi" = "Wi-Fi";
+"macOS" = "macOS";
+"Reset" = "Zurücksetzen";
+"Reset all to visible" = "Alle auf sichtbar zurücksetzen";
+"Shows every app, including ones that are not running now." = "Zeigt jede App an, auch solche, die gerade nicht laufen.";
+"Ignore drags" = "Ziehen ignorieren";
+"Ignore drags keeps this app in its section even when its icon moves on its own (SwiftBar, BitBar). Dragging then changes nothing; the popup still does." = "„Ziehen ignorieren“ hält diese App in ihrer Sektion, auch wenn sich ihr Symbol von selbst bewegt (SwiftBar, BitBar). Ziehen bewirkt dann nichts; das Einblendmenü funktioniert weiterhin.";
+"Remove" = "Entfernen";
+"Not running" = "Läuft nicht";
+"Visible" = "Sichtbar";
+"Show Everything" = "Alles anzeigen";
+"Your menu bar is full" = "Deine Menüleiste ist voll";
+"macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow." = "macOS hat das Coulisse-Symbol in die Taste « verschoben. Klicke auf «, um es zu erreichen, oder verwende den Coulisse-Shortcut. Damit das Coulisse-Symbol sichtbar bleibt, verschiebe einige Symbole links vom Coulisse-Symbol.";
+"Some icons are in the « button" = "Einige Symbole befinden sich in der Taste «";
+"Some icons do not fit in the menu bar, so macOS moved them into its own « button. Click « to see them. To make room, move icons you rarely use to the always-hidden section." = "Einige Symbole passen nicht in die Menüleiste, daher hat macOS sie in eine eigene Taste « verschoben. Klicke auf «, um sie zu sehen. Um Platz zu schaffen, verschiebe selten genutzte Symbole in die permanent ausgeblendete Sektion.";
+"Also used by %@" = "Auch verwendet von %@";
+"Show or hide icons" = "Symbole ein- oder ausblenden";
+"Ask Me" = "Nachfragen";
+"Show It" = "Anzeigen";
+"Hide It" = "Ausblenden";
+"When an app adds a new icon" = "Wenn eine App ein neues Symbol hinzufügt";
+"Ask puts a dot on the arrow and keeps the icon shown until you choose." = "Nachfragen setzt einen Punkt auf das Coulisse-Symbol und lässt das Symbol angezeigt, bis du dich entscheidest.";
+"NEW" = "NEU";
+"Not chosen yet" = "Noch nicht gewählt";
+"Not chosen yet. Not running now." = "Noch nicht gewählt. Läuft gerade nicht.";
+"New in your menu bar" = "Neu in deiner Menüleiste";
+"%d new apps in your menu bar" = "%d neue Apps in deiner Menüleiste";
+"Choose once. Coulisse remembers, also after the app or your Mac restarts." = "Einmal wählen. Coulisse merkt sich das, auch nach einem Neustart der App oder deines Macs.";
+"Not running now. It stays shown until you choose." = "Läuft gerade nicht. Bleibt sichtbar, bis du dich entscheidest.";
+"Added %d icons. They show or hide together." = "%d Symbole hinzugefügt. Sie werden zusammen ein- oder ausgeblendet.";
+"Added an icon %@" = "Symbol hinzugefügt %@";
+"just now" = "gerade eben";
+"Show" = "Anzeigen";
+"Hide" = "Ausblenden";
+"More" = "Mehr";
+"Always hide" = "Immer ausblenden";
+"Kept" = "Beibehalten";
+"OK" = "OK";
+"Not sure? It stays shown until you choose." = "Unsicher? Es bleibt sichtbar, bis du dich entscheidest.";
+"Settings…" = "Einstellungen…";
+"and %d more" = "und %d weitere";
+"Hide All" = "Alle ausblenden";
+"Show All" = "Alle anzeigen";
+"Show leaves a new icon where macOS puts it. Nothing is asked." = "Anzeigen lässt ein neues Symbol dort, wo macOS es platziert. Es wird nichts gefragt.";
+"Hide moves a new icon to Hidden at once. Nothing is asked." = "Ausblenden verschiebt ein neues Symbol sofort zu „Ausgeblendet“. Es wird nichts gefragt.";
+"Find a hidden icon" = "Ausgeblendetes Symbol finden";
+"Opens a search under the arrow. Type a few letters, then press Return to open that app's menu." = "Öffnet eine Suche unter dem Coulisse-Symbol. Gib ein paar Buchstaben ein und drücke dann die Eingabetaste, um das Menü dieser App zu öffnen.";
+"Find a Hidden Icon..." = "Ausgeblendetes Symbol finden...";
+"Open" = "Öffnen";
+"Opening…" = "Wird geöffnet…";
+"Open its menu" = "Menü öffnen";
+"Keep shown" = "Sichtbar lassen";
+"Always hide" = "Immer ausblenden";
+"Close" = "Schließen";
+"%@ is shown in the menu bar now." = "%@ wird jetzt in der Menüleiste angezeigt.";
+"%@ is not running." = "%@ läuft nicht.";
+"Only hidden icons are listed. Shown icons are already one click away." = "Es werden nur ausgeblendete Symbole aufgelistet. Angezeigte Symbole sind schon einen Klick entfernt.";
+"No hidden icon matches \"%@\"" = "Kein ausgeblendetes Symbol passt zu \"%@\"";
+"Nothing is hidden right now" = "Gerade ist nichts ausgeblendet";
+"Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings." = "Halte ⌘ gedrückt und ziehe ein Symbol links vom Coulisse-Symbol, oder wähle Sektionen in den Einstellungen.";
+"Open Menu Bar Apps" = "Menüleisten-Apps öffnen";
+"It reads which apps are in the menu bar and opens their menus. It never reads what is on your screen." = "Es liest, welche Apps in der Menüleiste sind, und öffnet deren Menüs. Es liest nie, was auf deinem Bildschirm zu sehen ist.";
+"%@ can't be opened from here" = "%@ kann von hier aus nicht geöffnet werden";
+"macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything." = "macOS blendet „Fokus“, Siri und „Aktuelle Wiedergabe“ immer aus, wenn Coulisse Symbole ausblendet. Klicke auf das Coulisse-Symbol, um alles anzuzeigen.";
+"Coulisse is not hiding icons right now" = "Coulisse blendet gerade keine Symbole aus";
+"Every icon is already in the menu bar, so there is nothing to find. Open Settings to see why." = "Alle Symbole sind schon in der Menüleiste, es gibt also nichts zu finden. Öffne die Einstellungen, um den Grund zu sehen.";
+"Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon." = "Das Symbol der App reagiert nicht auf die Bedienungshilfen. Klicke auf das Coulisse-Symbol, um alles anzuzeigen, und klicke dann auf das Symbol.";
+"Presenting" = "Präsentiert";
+"Paused" = "Pausiert";
+"Couldn't hide" = "Ausblenden nicht möglich";
+"+%d more" = "+%d weitere";
+"Presentation mode is on" = "Präsentationsmodus ist aktiv";
+"Started because \"%@\" is mirrored. Ends when mirroring stops." = "Gestartet, weil \"%@\" gespiegelt wird. Endet, wenn die Bildschirmspiegelung endet.";
+"Started because a display is mirrored. Ends when mirroring stops." = "Gestartet, weil ein Bildschirm gespiegelt wird. Endet, wenn die Bildschirmspiegelung endet.";
+"Started by you. It stays on until you stop it." = "Von dir gestartet. Bleibt aktiv, bis du ihn beendest.";
+"Hidden now: 1 app" = "Jetzt ausgeblendet: 1 App";
+"Hidden now: %d apps" = "Jetzt ausgeblendet: %d Apps";
+"1 sensitive app stays hidden even if you click the arrow" = "1 sensible App bleibt ausgeblendet, auch wenn du auf das Coulisse-Symbol klickst";
+"%d sensitive apps stay hidden even if you click the arrow" = "%d sensible Apps bleiben ausgeblendet, auch wenn du auf das Coulisse-Symbol klickst";
+"Stop Presenting" = "Präsentation beenden";
+"macOS's own items stay." = "Die eigenen Objekte von macOS bleiben.";
+"Hiding paused: camera or microphone in use" = "Ausblenden pausiert: Kamera oder Mikrofon in Gebrauch";
+"Nothing is hidden right now, sensitive apps included. macOS 27 hides the capsule that names the app using your camera or microphone along with other icons, so Coulisse shows every icon when one turns on." = "Gerade ist nichts ausgeblendet, auch keine sensiblen Apps. macOS 27 blendet die Kapsel, die die App nennt, die Kamera oder Mikrofon verwendet, zusammen mit anderen Symbolen aus, daher zeigt Coulisse alle Symbole an, sobald eines von beiden eingeschaltet wird.";
+"To keep apps out of a shared screen during a call:" = "So hältst du Apps während eines Anrufs aus einem geteilten Bildschirm heraus:";
+"Share one window, not the whole screen" = "Teile ein Fenster, nicht den ganzen Bildschirm";
+"The menu bar is not in the picture." = "Die Menüleiste ist nicht im Bild.";
+"Quit sensitive apps before the call" = "Beende sensible Apps vor dem Anruf";
+"Coulisse will not quit apps for you." = "Coulisse beendet keine Apps für dich.";
+"OK" = "OK";
+"Resumes on its own." = "Setzt sich von selbst fort.";
+"Hide again" = "Wieder ausblenden";
+"Coulisse could not hide your icons" = "Coulisse konnte deine Symbole nicht ausblenden";
+"macOS did not accept the request, so every icon is showing. Stop presentation mode and start it again, or quit the sensitive apps first." = "macOS hat die Anfrage nicht angenommen, daher werden alle Symbole angezeigt. Beende den Präsentationsmodus und starte ihn erneut, oder beende zuerst die sensiblen Apps.";
+"1 app stays hidden" = "1 App bleibt ausgeblendet";
+"%d apps stay hidden" = "%d Apps bleiben ausgeblendet";
+"Stop Presentation Mode" = "Präsentationsmodus beenden";
+"Start Presentation Mode" = "Präsentationsmodus starten";
+"Presentation mode" = "Präsentationsmodus";
+"Turn on automatically" = "Automatisch einschalten";
+"When a display is mirrored." = "Wenn ein Bildschirm gespiegelt wird.";
+"Sensitive apps" = "Sensible Apps";
+"Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Bleiben während der Präsentation ausgeblendet, auch wenn du auf das Coulisse-Symbol klickst, außer solange das Ausblenden für Kamera oder Mikrofon pausiert ist.";
+"Every third-party app icon is hidden. macOS's own items stay." = "Alle Symbole von Drittanbieter-Apps werden ausgeblendet. Die eigenen Objekte von macOS bleiben.";
+"Click Presenting to see how many apps are hidden, or to stop." = "Klicke auf „Präsentiert“, um zu sehen, wie viele Apps ausgeblendet sind, oder um zu beenden.";
+"If the camera or microphone turns on, hiding pauses once so macOS can show which app uses it." = "Wenn Kamera oder Mikrofon eingeschaltet wird, pausiert das Ausblenden einmal, damit macOS anzeigen kann, welche App sie verwendet.";
+"Hiding keeps going when the camera or microphone turns on, as set in Settings." = "Das Ausblenden läuft weiter, wenn Kamera oder Mikrofon eingeschaltet wird, wie in den Einstellungen festgelegt.";
+"Got it" = "Verstanden";
+"How it works" = "So funktioniert es";
+"Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored." = "Starte ihn mit dem Shortcut oben, dem Rechtsklickmenü des Coulisse-Symbols oder automatisch, wenn ein Bildschirm gespiegelt wird.";
+"While it is on, every third-party app icon is hidden. macOS's own items stay. Reveal gestures and the new-app question wait." = "Solange er aktiv ist, werden alle Symbole von Drittanbieter-Apps ausgeblendet. Die eigenen Objekte von macOS bleiben. Anzeigegesten und die Frage zu neuen Apps warten.";
+"\"Find a hidden icon\" leaves sensitive apps out of its list too." = "\"Ausgeblendetes Symbol finden\" lässt sensible Apps ebenfalls aus seiner Liste weg.";
+"If \"Show all icons when the microphone or camera turns on\" is on, a camera or microphone that turns on while you present pauses hiding once, so macOS can show which app uses it. Nothing is hidden meanwhile, sensitive apps included. Hiding resumes when you click Hide again or collapse the bar, or when the camera and microphone turn off. A camera or microphone already on when you start does not pause it. With the switch off, hiding never pauses." = "Wenn \"Alle Symbole anzeigen, wenn Mikrofon oder Kamera eingeschaltet wird\" aktiviert ist, pausiert das Ausblenden einmal, sobald sich Kamera oder Mikrofon während deiner Präsentation einschaltet, damit macOS anzeigen kann, welche App sie verwendet. Währenddessen wird nichts ausgeblendet, auch keine sensiblen Apps. Das Ausblenden wird fortgesetzt, wenn du auf „Wieder ausblenden“ klickst oder die Leiste einklappst, oder wenn Kamera und Mikrofon ausgeschaltet werden. Eine Kamera oder ein Mikrofon, die beim Start schon eingeschaltet sind, pausieren es nicht. Bei ausgeschaltetem Schalter pausiert das Ausblenden nie.";
+"Stop it from the Presenting capsule, the shortcut, or the right-click menu. An automatic start also ends when mirroring stops." = "Beende ihn über die Kapsel „Präsentiert“, den Shortcut oder das Rechtsklickmenü. Ein automatischer Start endet auch, wenn die Spiegelung endet.";
+"Edit..." = "Bearbeiten...";
+"None" = "Keine";
+"Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Wähle die Apps, die während der Präsentation ausgeblendet bleiben, auch wenn du auf das Coulisse-Symbol klickst, außer solange das Ausblenden für Kamera oder Mikrofon pausiert ist.";
+"Apps with a menu bar icon appear here once Coulisse has seen them." = "Apps mit einem Symbol in der Menüleiste erscheinen hier, sobald Coulisse sie gesehen hat.";
+"Right-click on the arrow" = "Rechtsklick auf das Coulisse-Symbol";
+"Show menu" = "Menü anzeigen";
+"Show always-hidden icons" = "Permanent ausgeblendete Symbole anzeigen";
+"Option-right-click the arrow to open the menu." = "Mit gedrückter Wahltaste auf das Coulisse-Symbol rechtsklicken, um das Menü zu öffnen.";
+"Coulisse from the App Store is running. Quit it and switch to this version?" = "Coulisse aus dem App Store läuft gerade. Beenden und zu dieser Version wechseln?";
+"Only one Coulisse can run at a time. The App Store version stays installed until you choose otherwise." = "Coulisse kann nur einmal gleichzeitig laufen. Die App-Store-Version bleibt installiert, bis du etwas anderes wählst.";
+"Coulisse %@ is running. Quit it and switch to this version?" = "Coulisse %@ läuft gerade. Beenden und zu dieser Version wechseln?";
+"Only one Coulisse can run at a time. The older version stays where it is until you choose otherwise." = "Coulisse kann nur einmal gleichzeitig laufen. Die ältere Version bleibt, wo sie ist, bis du etwas anderes wählst.";
+"Quit and Switch" = "Beenden und wechseln";
+"Cancel" = "Abbrechen";
+"Import your settings from the App Store version?" = "Einstellungen aus der App-Store-Version importieren?";
+"Coulisse from the App Store keeps its settings in a separate place. Import them so this version starts the way you set it up." = "Coulisse aus dem App Store speichert seine Einstellungen an einem anderen Ort. Importiere sie, damit diese Version so startet, wie du sie eingerichtet hast.";
+"Import" = "Importieren";
+"Not now" = "Nicht jetzt";
+"Move the App Store copy to the Trash?" = "Die App-Store-Kopie in den Papierkorb legen?";
+"The App Store version of Coulisse is still installed:\n%@\nYou can restore it from the Trash later." = "Die App-Store-Version von Coulisse ist noch installiert:\n%@\nDu kannst sie später aus dem Papierkorb wiederherstellen.";
+"Move to Trash" = "In den Papierkorb legen";
+"Coulisse could not move the App Store copy to the Trash" = "Coulisse konnte die App-Store-Kopie nicht in den Papierkorb legen";
+"Drag it to the Trash in Finder instead:\n%@" = "Ziehe sie stattdessen im Finder in den Papierkorb:\n%@";
+"The App Store copy is in /Applications. Quit Coulisse, move /Applications/Coulisse.app to the Trash, drag this copy into Applications, then open it from there." = "Die App-Store-Kopie befindet sich in /Applications. Beende Coulisse, lege /Applications/Coulisse.app in den Papierkorb, ziehe diese Kopie in den Ordner „Programme“ und öffne sie dann von dort.";
+"This account can't add apps to /Applications. Ask an administrator to drag Coulisse into /Applications, then open it from there." = "Dieses Konto kann keine Apps zu /Applications hinzufügen. Bitte einen Administrator, Coulisse in /Applications zu ziehen, und öffne die App dann von dort.";
+"Coulisse is running from outside Applications. The copy already in Applications goes to the Trash, then Coulisse relaunches from there." = "Coulisse läuft außerhalb des Ordners „Programme“. Die bereits dort vorhandene Kopie wird in den Papierkorb gelegt, danach startet Coulisse von dort neu.";
+"Coulisse is running from outside Applications. Move it there so it keeps working after you empty Downloads, then relaunch." = "Coulisse läuft außerhalb des Ordners „Programme“. Bewege die App dorthin, damit sie auch nach dem Leeren von „Downloads“ weiter funktioniert, und starte sie dann neu.";
+"Move Coulisse to the Applications folder?" = "Coulisse in den Ordner „Programme“ bewegen?";
+"Move to Applications" = "In „Programme“ bewegen";
+"Coulisse can hide icons only from /Applications" = "Coulisse kann Symbole nur aus /Applications ausblenden";
+"a temporary folder" = "einem temporären Ordner";
+"Coulisse cannot hide icons on macOS 27" = "Coulisse kann unter macOS 27 keine Symbole ausblenden";
+"macOS 27 no longer lets App Store apps hide menu-bar icons. Coulisse from github.com/Nodoosito/coulisse (free, open source) works on macOS 27." = "macOS 27 erlaubt App-Store-Apps nicht mehr, Symbole in der Menüleiste auszublenden. Coulisse von github.com/Nodoosito/coulisse (kostenlos, Open Source) funktioniert unter macOS 27.";
+"Open github.com/Nodoosito/coulisse" = "github.com/Nodoosito/coulisse öffnen";
+"Don't show again" = "Nicht erneut zeigen";
+"Coulisse on macOS 27" = "Coulisse unter macOS 27";
+"macOS 27: get the working version..." = "macOS 27: Funktionierende Version laden...";
+"Or install it with Homebrew:" = "Oder installiere sie mit Homebrew:";
+"Quit this App Store version and move it to the Trash first. Homebrew does not install over it." = "Beende zuerst diese App-Store-Version und lege sie in den Papierkorb. Homebrew installiert nicht darüber.";
+"Hiding is paused" = "Ausblenden pausiert";
+"macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there." = "macOS blendet diese Symbole aus, was auch immer Coulisse erlaubt: %@. Sie liegen rechts vom Coulisse-Symbol, daher hält der Schalter zum Pausieren unter „Erweitert“ alles sichtbar, solange sie dort sind.";
+"icons with no name" = "Symbole ohne Namen";
+"Nothing to hide" = "Nichts zum Ausblenden";
+"Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide." = "Alle Symbole liegen rechts vom Coulisse-Symbol, daher gibt es nichts auszublenden. Halte die Befehlstaste gedrückt und ziehe das Coulisse-Symbol rechts neben die Symbole, die du ausblenden möchtest.";
+
+"Based on Hidden Bar" = "Basiert auf Hidden Bar";
+
+/* Coulisse: icon window */
+"Click on the arrow" = "Klick auf das Coulisse-Symbol";
+"Automatic" = "Automatisch";
+"Open the icon window" = "Symbolfenster öffnen";
+"Expand the bar" = "Leiste ausklappen";
+"Opens the icon window when the menu bar has no room for every icon, else expands the bar." = "Öffnet das Symbolfenster, wenn die Menüleiste nicht für alle Symbole Platz hat, sonst wird die Leiste ausgeklappt.";
+"Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar." = "Ausgeblendete Symbole öffnen sich in einem kleinen Fenster unter dem Coulisse-Symbol. Umschalt-Klick auf das Coulisse-Symbol klappt die Leiste aus.";
+"Hidden icons come back in the menu bar. Right-click the arrow for the icon window." = "Ausgeblendete Symbole kehren in die Menüleiste zurück. Rechtsklick auf das Coulisse-Symbol öffnet das Symbolfenster.";
+"Show Icon Window" = "Symbolfenster anzeigen";
+"Hidden icons" = "Ausgeblendete Symbole";
+"Click an icon to open its menu." = "Klicke auf ein Symbol, um sein Menü zu öffnen.";
+"macOS found no room for %@ in the menu bar. Expand the bar, or move an icon you rarely use to Always hidden." = "macOS hat in der Menüleiste keinen Platz für %@ gefunden. Klappe die Leiste aus oder verschiebe ein selten genutztes Symbol nach „Immer ausgeblendet“.";
+
+/* Coulisse: profiles */
+"Profiles" = "Profile";
+"Save several icon layouts and let Coulisse switch between them, for example when an external display is connected or the Mac runs on battery." = "Speichere mehrere Symbolanordnungen und lass Coulisse zwischen ihnen wechseln, etwa wenn ein externer Bildschirm angeschlossen ist oder der Mac mit Batterie läuft.";
+"Create Profiles" = "Profile erstellen";
+"Add a Profile" = "Profil hinzufügen";
+"Default" = "Standard";
+"Profile %d" = "Profil %d";
+"Manual" = "Manuell";
+"Any external display connected" = "Beliebiger externer Bildschirm angeschlossen";
+"Display “%@” connected" = "Bildschirm „%@“ angeschlossen";
+"No external display" = "Kein externer Bildschirm";
+"On battery" = "Mit Batterie";
+"On power adapter" = "Mit Netzteil";
+"Use" = "Verwenden";
+"Active" = "Aktiv";
+"Profile" = "Profil";
+"The list below edits the active profile. Coulisse picks the profile whose rule fits best; with none, the one you used last by hand." = "Die Liste unten bearbeitet das aktive Profil. Coulisse wählt das Profil, dessen Regel am besten passt; sonst das zuletzt von Hand gewählte.";
+
+/* Coulisse: per-app rules */
+"Per-app rules" = "Regeln pro App";
+"Show a hidden icon while you use an app. When you switch to another app, it hides again." = "Zeige ein ausgeblendetes Symbol, während du eine App benutzt. Wechselst du zu einer anderen App, wird es wieder ausgeblendet.";
+"Hide an icon first to add a rule for it." = "Blende zuerst ein Symbol aus, um eine Regel dafür hinzuzufügen.";
+"Add a Rule" = "Regel hinzufügen";
+"when it is in front" = "wenn sie im Vordergrund ist";
+"when %@ is in front" = "wenn %@ im Vordergrund ist";
+
+/* Coulisse: finer auto-hide */
+"After %d minutes" = "Nach %d Minuten";
+"Count from when the pointer leaves the menu bar" = "Ab dem Verlassen der Menüleiste zählen";
+"The delay starts again each time you move the pointer through the menu bar." = "Die Wartezeit beginnt neu, sobald der Zeiger durch die Menüleiste fährt.";
+"Also when you switch apps" = "Auch beim App-Wechsel";
+"Hides the icons again as soon as another app comes to the front." = "Blendet die Symbole wieder aus, sobald eine andere App in den Vordergrund kommt.";
+
+/* Coulisse: displays */
+"Show every icon" = "Alle Symbole zeigen";
+"When an external display is connected" = "Wenn ein externer Bildschirm angeschlossen ist";
+"When the Mac is closed on an external display" = "Wenn der Mac zugeklappt an einem externen Bildschirm läuft";
+"macOS hides an icon on every display at once. A large display has room for all of them, so Coulisse can keep them shown and hide them again when it is gone." = "macOS blendet ein Symbol auf allen Bildschirmen zugleich aus. Ein großer Bildschirm hat Platz für alle, daher kann Coulisse sie zeigen und wieder ausblenden, wenn er getrennt wird.";
+
+/* Coulisse: menu bar appearance */
+"Menu bar" = "Menüleiste";
+"Icon spacing" = "Symbolabstand";
+"Normal" = "Normal (macOS)";
+"Compact" = "Kompakt";
+"Tighter" = "Enger";
+"A macOS setting for every app. Each app uses it once it starts again; log out and back in to see it everywhere." = "Eine macOS-Einstellung für alle Apps. Jede App übernimmt sie nach einem Neustart; melde dich ab und wieder an, um sie überall zu sehen.";
+"Tint" = "Färbung";
+"Draws a color behind the menu bar, on every display." = "Zeichnet eine Farbe hinter die Menüleiste, auf jedem Bildschirm.";
+"Intensity" = "Stärke";
+
+/* Coulisse: search */
+"Also find shown icons" = "Auch sichtbare Symbole finden";
+"Lists every menu bar icon, shown ones after the hidden ones. Command-1 to Command-9 open a result." = "Listet alle Symbole der Menüleiste, sichtbare nach den ausgeblendeten. Befehl-1 bis Befehl-9 öffnen ein Ergebnis.";
+"Click an icon to open its menu, or type a few letters to find one." = "Klicke auf ein Symbol, um sein Menü zu öffnen, oder tippe ein paar Buchstaben, um eines zu finden.";
+"No hidden icon matches “%@”" = "Kein ausgeblendetes Symbol passt zu „%@“";
+
+/* Coulisse: settings file */
+"Settings file" = "Einstellungsdatei";
+"Keeps your settings, profiles and per-app rules in a file, for another Mac or after a reinstall." = "Sichert Einstellungen, Profile und Regeln pro App in einer Datei, für einen anderen Mac oder nach einer Neuinstallation.";
+"Export…" = "Exportieren …";
+"Import…" = "Importieren …";
+"Import these settings?" = "Diese Einstellungen importieren?";
+"They replace your current settings, profiles and rules. Coulisse then restarts." = "Sie ersetzen deine aktuellen Einstellungen, Profile und Regeln. Coulisse startet danach neu.";
+"This file does not hold Coulisse settings." = "Diese Datei enthält keine Coulisse-Einstellungen.";
+
+/* Coulisse: icon window v2 */
+"Curtain" = "Vorhang";
+"Search hidden icons" = "Ausgeblendete Symbole suchen";
+"Right-click: section" = "Rechtsklick: Bereich";
+"Shift-click the arrow does the same." = "Umschalt-Klick auf das Coulisse-Symbol tut dasselbe.";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Deine Menüleiste ist voll: macOS legt einige Symbole in seine eigene «-Taste neben dem Coulisse-Symbol.";
+"Make room" = "Platz schaffen";
+
+/* Coulisse: keep the arrow visible */
+"Keep the arrow visible" = "Coulisse-Symbol sichtbar halten";
+"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "Ist die Menüleiste voll, legt macOS das Coulisse-Symbol in seine «-Taste. Coulisse blendet dann das sichtbare Symbol neben dem Coulisse-Symbol aus, bis das Coulisse-Symbol wieder da ist.";
+"Coulisse made room for its arrow" = "Coulisse hat Platz für sein Symbol geschaffen";
+"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "Deine Menüleiste war voll, daher hatte macOS das Coulisse-Symbol in seine «-Taste gelegt. Diese Symbole sind jetzt ausgeblendet: %@. Klicke auf das Coulisse-Symbol, um sie zu erreichen.";
+
+/* Coulisse: the icon replaces the arrow in Settings */
+"Coulisse icon" = "Coulisse-Symbol";
+
+/* Coulisse: macOS « icons, icon changes, suggestions */
+"In macOS's « button" = "In der «-Taste von macOS";
+"Your menu bar is full. The icons macOS keeps in its « button are listed below too." = "Deine Menüleiste ist voll. Die Symbole, die macOS in seiner «-Taste aufbewahrt, stehen unten ebenfalls.";
+"when its icon changes" = "wenn sich das Symbol ändert";
+"A change of text or size, such as a timer or a counter. A badge drawn on the icon cannot be seen." = "Eine Änderung von Text oder Größe, etwa ein Timer oder Zähler. Ein auf das Symbol gezeichnetes Abzeichen ist nicht erkennbar.";
+"Suggestions" = "Vorschläge";
+"From the icons you click in the menu bar. Coulisse keeps only which app and when, on this Mac." = "Anhand der Symbole, die du in der Menüleiste anklickst. Coulisse speichert nur App und Zeitpunkt, auf diesem Mac.";
+"Hide %@" = "%@ ausblenden";
+"Not opened for %d days" = "Seit %d Tagen nicht geöffnet";
+"Keep %@ shown" = "%@ sichtbar lassen";
+"Opened %d times this week" = "Diese Woche %d-mal geöffnet";
+
+/* Coulisse: full bar note */
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here, the icons in macOS's « button included." = "Deine Menüleiste ist auch mit ausgeblendeten Symbolen voll, Ausklappen würde nichts mehr zeigen. Hier ist alles, auch die Symbole in der «-Taste von macOS.";
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here." = "Deine Menüleiste ist auch mit ausgeblendeten Symbolen voll, Ausklappen würde nichts mehr zeigen. Hier ist alles.";

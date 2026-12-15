@@ -3,7 +3,7 @@ reference file already in it. Coulisse adds its sources this way (the project
 lists every file by hand).
 
 Usage:
-  python3 -I scripts/pbx_add.py "Hidden Bar.xcodeproj/project.pbxproj" <group> <sibling group> <file> <reference file> [<file> <reference> ...]
+  python3 -I scripts/pbx_add.py "Coulisse.xcodeproj/project.pbxproj" <group> <sibling group> <file> <reference file> [<file> <reference> ...]
 
 <group> is created next to <sibling group> when it does not exist (its path is
 the group name); an existing group is reused. A file already listed is skipped.

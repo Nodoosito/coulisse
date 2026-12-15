@@ -1,0 +1,425 @@
+/* 
+  Localizable.strings
+  Coulisse
+
+  Created by Licardo on 2020/3/9.
+  Copyright © 2020 Console Labs. All rights reserved.
+*/
+
+"Preferences..." = "Tuỳ chọn...";
+"Toggle Auto Collapse" = "Đổi trạng thái tự động ẩn";
+"Enable Auto Collapse" = "Bật tự động ẩn";
+"Disable Auto Collapse" = "Tắt tự động ẩn";
+"Quit" = "Thoát";
+"Set Shortcut" = "Cài phím tắt";
+"Show Notch Items" = "Hiện mục bị phần khuyết che";
+"Notch Overflow" = "Tràn phần khuyết";
+"Hidden Behind Notch (%d)" = "Bị phần khuyết che (%d)";
+"Visible (%d)" = "Đang hiển thị (%d)";
+"No items found (grant Accessibility permission)" = "Không tìm thấy mục nào (hãy cấp quyền Trợ năng)";
+"Enable Notch Overflow (right-click ‹ to access hidden icons)" = "Bật Tràn phần khuyết (nhấp chuột phải vào ‹ để mở biểu tượng ẩn)";
+"Tutorial text" = "
+Dùng tính năng luôn ẩn để làm thanh menu gọn gàng hơn bằng cách luôn ẩn những icons bạn không thích. Để bật tính năng này
+Các bước thực hiện:
+1. Bật tính năng luôn ẩn “|” (thanh dọc có màu hơi mờ sẽ xuất hiện)
+2. Giữ phím ⌘ và kéo thanh mờ này về phía bên tay trái của thanh không mờ, di chuyển icons của ứng dụng mà bạn không muốn hiện kể cả khi đang mở rộng (hiện ẩn).
+3. Sau cùng, giữ phím ⌥ Option và click vào icon “<” để luôn ẩn những icon này.
+Để hiện lại những icon luôn ẩn:
+1. Giữ phím ⌥ Option và click vào nút “<” 😉!
+";
+"Show all icons while macOS would also hide one right of the arrow" = "Hiện tất cả biểu tượng khi macOS cũng ẩn một biểu tượng ở bên phải biểu tượng Coulisse";
+"Check for Updates..." = "Kiểm tra bản cập nhật...";
+"Automatically check for updates" = "Tự động kiểm tra bản cập nhật";
+"Arrow style" = "Kiểu biểu tượng Coulisse";
+"Arrow" = "Mũi tên";
+"Chevron" = "Chữ V";
+"Dot" = "Chấm";
+"Line" = "Gạch";
+"Coulisse needs Accessibility access to hide icons." = "Coulisse cần quyền Trợ năng để ẩn biểu tượng.";
+"Open Settings…" = "Mở Cài đặt…";
+"Expand the bar when the pointer rests on the menu bar" = "Mở rộng thanh khi con trỏ dừng trên thanh menu";
+"Show the whole bar when the microphone or camera turns on" = "Hiện toàn bộ thanh khi micrô hoặc camera được bật";
+"Tutorial text (arrow boundary)" = "
+Dùng tính năng luôn ẩn để giữ các biểu tượng gọn gàng. Cách thiết lập như sau
+Các bước bật:
+1. Bật mục luôn ẩn “|” (thanh màu mờ)
+2. Giữ phím ⌘ và kéo nó sang bên trái biểu tượng Coulisse, rồi chuyển các biểu tượng bạn muốn ẩn sang bên trái thanh đó.
+3. Cuối cùng, giữ phím ⌥ Option và nhấp vào biểu tượng thu gọn “<” để chúng biến mất.
+Các bước xem biểu tượng luôn ẩn:
+1. Giữ phím ⌥ Option và nhấp lại vào biểu tượng “<” để xem, rồi lặp lại thao tác để bật tính năng. Chúc bạn dùng vui vẻ 😉!
+";
+
+/* Settings window (1.12) */
+"General" = "Chung";
+"Icons" = "Biểu tượng";
+"Appearance" = "Giao diện";
+"Advanced" = "Nâng cao";
+"About" = "Giới thiệu";
+"Coulisse is working" = "Coulisse đang hoạt động";
+"Click the arrow in the menu bar, or press %@, to show hidden icons." = "Nhấp vào biểu tượng Coulisse trên thanh menu hoặc nhấn %@ để hiện các biểu tượng ẩn.";
+"Click the arrow in the menu bar to show hidden icons." = "Nhấp vào biểu tượng Coulisse trên thanh menu để hiện các biểu tượng ẩn.";
+"Coulisse needs Accessibility access" = "Coulisse cần quyền Trợ năng";
+"macOS 27 lets Coulisse hide icons only with this permission. Nothing is hidden until you turn it on." = "macOS 27 chỉ cho phép Coulisse ẩn biểu tượng khi có quyền này. Chưa có gì bị ẩn cho đến khi bạn bật nó.";
+"Open System Settings" = "Mở Cài đặt Hệ thống";
+"Move Coulisse to Applications" = "Chuyển Coulisse vào Ứng dụng";
+"It is running from %@. macOS 27 hides icons only for apps in the Applications folder, so nothing is hidden yet." = "Nó đang chạy từ %@. macOS 27 chỉ ẩn biểu tượng của ứng dụng nằm trong thư mục Ứng dụng, nên chưa có gì bị ẩn.";
+"This App Store version can't hide icons on macOS 27" = "Bản App Store này không thể ẩn biểu tượng trên macOS 27";
+"Apple's sandbox blocks hiding on macOS 27. Your settings below are kept." = "Hộp cát (sandbox) của Apple chặn việc ẩn trên macOS 27. Các cài đặt bên dưới vẫn được giữ lại.";
+"Learn More…" = "Tìm hiểu thêm…";
+"Your menu bar" = "Thanh menu của bạn";
+"Always hidden" = "Luôn ẩn";
+"Translucent bar" = "Thanh mờ";
+"Hidden" = "Ẩn";
+"Separator" = "Dấu phân cách";
+"Always shown" = "Luôn hiện";
+"Hold ⌘ and drag an icon left of the arrow to hide it." = "Giữ ⌘ và kéo một biểu tượng sang bên trái biểu tượng Coulisse để ẩn nó.";
+"Hold ⌘ and drag an icon left of the | separator to hide it." = "Giữ ⌘ và kéo một biểu tượng sang bên trái dấu phân cách | để ẩn nó.";
+"Option-click the arrow to see always-hidden icons." = "Nhấp vào biểu tượng Coulisse trong khi giữ Option để xem các biểu tượng luôn ẩn.";
+"Open Coulisse at login" = "Mở Coulisse khi đăng nhập";
+"Could not update the login item" = "Không thể cập nhật mục đăng nhập";
+"Check System Settings > General > Login Items and make sure Coulisse is allowed." = "Hãy kiểm tra Cài đặt Hệ thống > Cài đặt chung > Mục đăng nhập và đảm bảo Coulisse được cho phép.";
+"Hide icons again" = "Ẩn lại biểu tượng";
+"Never" = "Không bao giờ";
+"After %d seconds" = "Sau %d giây";
+"After 1 minute" = "Sau 1 phút";
+"Always-hidden section" = "Vùng luôn ẩn";
+"A second group, left of the hidden icons, that stays hidden when you click the arrow." = "Nhóm thứ hai, nằm bên trái các biểu tượng ẩn, vẫn ẩn khi bạn nhấp vào biểu tượng Coulisse.";
+"Keyboard shortcut" = "Phím tắt bàn phím";
+"Type a Shortcut…" = "Nhập phím tắt…";
+"Clear" = "Xóa";
+"Also show hidden icons when you" = "Cũng hiện biểu tượng ẩn khi bạn";
+"Rest the pointer on the menu bar" = "Để con trỏ dừng trên thanh menu";
+"Scroll down on the menu bar" = "Cuộn xuống trên thanh menu";
+"Scroll up to hide them again." = "Cuộn lên để ẩn chúng lại.";
+"Click empty space in the menu bar" = "Nhấp vào khoảng trống trên thanh menu";
+"Shake the pointer at the top of the screen" = "Lắc con trỏ ở đầu màn hình";
+"Three quick side-to-side moves." = "Ba lần di chuyển nhanh sang hai bên.";
+"Clicking anywhere off the menu bar hides them again." = "Nhấp vào bất kỳ đâu ngoài thanh menu sẽ ẩn chúng lại.";
+"Privacy and permissions" = "Quyền riêng tư và quyền truy cập";
+"Accessibility" = "Trợ năng";
+"Allowed" = "Được cho phép";
+"Off" = "Tắt";
+"Show all icons when the microphone or camera turns on" = "Hiện tất cả biểu tượng khi micrô hoặc camera được bật";
+"So you see which app is using it. Click the arrow to hide again." = "Để bạn biết ứng dụng nào đang dùng. Nhấp vào biểu tượng Coulisse để ẩn lại.";
+"Fade the arrow when icons are hidden" = "Làm mờ biểu tượng Coulisse khi biểu tượng đang ẩn";
+"The arrow turns almost invisible until you need it. It is still there to click." = "Biểu tượng Coulisse gần như vô hình cho đến khi bạn cần. Bạn vẫn có thể nhấp vào nó.";
+"Each preview shows the arrow with icons hidden, then shown." = "Mỗi bản xem trước cho thấy biểu tượng Coulisse khi biểu tượng đang ẩn, rồi khi đang hiện.";
+"Show this window when Coulisse opens" = "Hiện cửa sổ này khi Coulisse mở";
+"Make room for icons while they are shown" = "Dành chỗ cho biểu tượng khi chúng đang hiện";
+"Hides the menus of the app you are using while hidden icons are shown, so more icons fit." = "Ẩn các menu của ứng dụng bạn đang dùng khi biểu tượng ẩn đang hiện, để chứa được nhiều biểu tượng hơn.";
+"Reach icons behind the camera notch" = "Truy cập biểu tượng sau phần khuyết camera";
+"Right-click the arrow to list icons the notch covers." = "Nhấp chuột phải vào biểu tượng Coulisse để xem danh sách biểu tượng bị phần khuyết che.";
+"Pause hiding while macOS shows Now Playing, Focus and similar items" = "Tạm dừng ẩn khi macOS hiển thị Đang phát, Tập trung và các mục tương tự";
+"macOS 27 hides these items whenever an app hides icons. While one shows, Coulisse hides nothing." = "macOS 27 ẩn các mục này mỗi khi một ứng dụng ẩn biểu tượng. Khi một mục đang hiện, Coulisse không ẩn gì cả.";
+"Seen on this Mac: %@." = "Đã thấy trên máy Mac này: %@.";
+"Hiding method" = "Cách ẩn";
+"macOS 27 visibility" = "Hiển thị trên macOS 27";
+"The arrow is the edge. Picked for your macOS version." = "Biểu tượng Coulisse là ranh giới. Được chọn theo phiên bản macOS của bạn.";
+"The | separator is the edge. Picked for your macOS version." = "Dấu phân cách | là ranh giới. Được chọn theo phiên bản macOS của bạn.";
+"Version" = "Phiên bản";
+"Direct download" = "Tải trực tiếp";
+"Mac App Store" = "Mac App Store";
+"Keeps your menu bar tidy." = "Giữ thanh menu của bạn gọn gàng.";
+"Check for updates automatically" = "Tự động kiểm tra bản cập nhật";
+"Last checked %@." = "Kiểm tra lần cuối: %@.";
+"Check for Updates…" = "Kiểm tra bản cập nhật…";
+"What's new" = "Có gì mới";
+"Updates come from the Mac App Store." = "Bản cập nhật đến từ Mac App Store.";
+"Help and feedback" = "Trợ giúp và phản hồi";
+"Report a problem" = "Báo cáo sự cố";
+"On GitHub. Please say your macOS version and which Coulisse you use." = "Trên GitHub. Vui lòng cho biết phiên bản macOS và bản Coulisse bạn đang dùng.";
+"Email" = "Email";
+"Source code" = "Mã nguồn";
+"Free and open source, MIT license." = "Miễn phí và mã nguồn mở, giấy phép MIT.";
+"Made by Console Labs" = "Được tạo bởi Console Labs";
+
+/* Pinned sections (beta), Icons */
+"Pinned sections (beta)" = "Vùng đã ghim (beta)";
+"Keeps each app in the section you pick in Icons, also after it restarts. Applies at the next collapse." = "Giữ mỗi ứng dụng trong vùng bạn chọn ở mục Biểu tượng, kể cả sau khi khởi động lại. Áp dụng ở lần thu gọn tiếp theo.";
+"Turn On" = "Bật";
+"Pinned sections is off" = "Vùng đã ghim đang tắt";
+"Icons follow where macOS puts them. Turn on Pinned sections (beta) in Advanced to choose a section for each app." = "Biểu tượng nằm ở nơi macOS đặt chúng. Hãy bật Vùng đã ghim (beta) trong Nâng cao để chọn vùng cho từng ứng dụng.";
+"Each app stays in the section you pick, also after it restarts. ⌘-dragging an icon across the arrow moves it too. Ignore drags keeps an app in its section even when its icon moves on its own (SwiftBar, BitBar)." = "Mỗi ứng dụng ở lại trong vùng bạn chọn, kể cả sau khi khởi động lại. Kéo biểu tượng qua biểu tượng Coulisse bằng ⌘ cũng sẽ chuyển nó. Bỏ qua kéo thả giữ một ứng dụng trong vùng của nó ngay cả khi biểu tượng tự di chuyển (SwiftBar, BitBar).";
+"No apps yet" = "Chưa có ứng dụng nào";
+"Apps with a menu bar icon appear here after the bar collapses once." = "Các ứng dụng có biểu tượng trên thanh menu sẽ xuất hiện ở đây sau khi thanh thu gọn một lần.";
+
+/* Icons pane: names of macOS services and the "macOS" caption */
+"Widgets and Live Activities" = "Tiện ích và Hoạt động trực tiếp";
+"Calendar" = "Lịch";
+"AirDrop and Sharing" = "AirDrop và Chia sẻ";
+"Shortcuts" = "Phím tắt";
+"Photos" = "Ảnh";
+"Printing" = "In";
+"Screen Sharing" = "Chia sẻ màn hình";
+"iPhone and iPad Apps" = "Ứng dụng iPhone và iPad";
+"Background Items" = "Mục chạy nền";
+"Wi-Fi" = "Wi-Fi";
+"macOS" = "macOS";
+"Reset" = "Đặt lại";
+"Reset all to visible" = "Đặt lại tất cả về hiện";
+"Shows every app, including ones that are not running now." = "Hiện mọi ứng dụng, kể cả những ứng dụng đang không chạy.";
+"Ignore drags" = "Bỏ qua kéo thả";
+"Ignore drags keeps this app in its section even when its icon moves on its own (SwiftBar, BitBar). Dragging then changes nothing; the popup still does." = "Bỏ qua kéo thả giữ ứng dụng này trong vùng của nó ngay cả khi biểu tượng tự di chuyển (SwiftBar, BitBar). Khi đó kéo thả không thay đổi gì; menu bật lên vẫn có tác dụng.";
+"Remove" = "Xóa";
+"Not running" = "Không chạy";
+"Visible" = "Hiển thị";
+"Show Everything" = "Hiện mọi thứ";
+"Your menu bar is full" = "Thanh menu của bạn đã đầy";
+"macOS moved the Coulisse arrow into the « button. Click « to reach it, or use the Coulisse hotkey. To keep the arrow in view, move some icons to the left of the arrow." = "macOS đã chuyển biểu tượng Coulisse vào nút «. Nhấp vào « để mở nó, hoặc dùng phím tắt Coulisse. Để giữ biểu tượng Coulisse luôn hiển thị, hãy chuyển bớt biểu tượng sang bên trái biểu tượng Coulisse.";
+"Some icons are in the « button" = "Một số biểu tượng nằm trong nút «";
+"Some icons do not fit in the menu bar, so macOS moved them into its own « button. Click « to see them. To make room, move icons you rarely use to the always-hidden section." = "Một số biểu tượng không vừa trên thanh menu nên macOS đã chuyển chúng vào nút « của riêng nó. Nhấp vào « để xem. Để tạo thêm chỗ, hãy chuyển các biểu tượng bạn ít dùng vào vùng luôn ẩn.";
+"Also used by %@" = "Cũng được dùng bởi %@";
+"Show or hide icons" = "Hiện hoặc ẩn biểu tượng";
+"Ask Me" = "Hỏi tôi";
+"Show It" = "Hiện nó";
+"Hide It" = "Ẩn nó";
+"When an app adds a new icon" = "Khi một ứng dụng thêm biểu tượng mới";
+"Ask puts a dot on the arrow and keeps the icon shown until you choose." = "Hỏi sẽ đặt một chấm trên biểu tượng Coulisse và giữ biểu tượng hiện cho đến khi bạn chọn.";
+"NEW" = "MỚI";
+"Not chosen yet" = "Chưa chọn";
+"Not chosen yet. Not running now." = "Chưa chọn. Hiện không chạy.";
+"New in your menu bar" = "Mới trên thanh menu của bạn";
+"%d new apps in your menu bar" = "%d ứng dụng mới trên thanh menu của bạn";
+"Choose once. Coulisse remembers, also after the app or your Mac restarts." = "Chỉ cần chọn một lần. Coulisse sẽ nhớ, kể cả sau khi ứng dụng hoặc máy Mac khởi động lại.";
+"Not running now. It stays shown until you choose." = "Hiện không chạy. Biểu tượng vẫn hiện cho đến khi bạn chọn.";
+"Added %d icons. They show or hide together." = "Đã thêm %d biểu tượng. Chúng hiện hoặc ẩn cùng nhau.";
+"Added an icon %@" = "Đã thêm một biểu tượng %@";
+"just now" = "vừa xong";
+"Show" = "Hiện";
+"Hide" = "Ẩn";
+"More" = "Thêm";
+"Always hide" = "Luôn ẩn";
+"Kept" = "Đã giữ";
+"OK" = "OK";
+"Not sure? It stays shown until you choose." = "Chưa chắc? Biểu tượng vẫn hiện cho đến khi bạn chọn.";
+"Settings…" = "Cài đặt…";
+"and %d more" = "và %d mục khác";
+"Hide All" = "Ẩn tất cả";
+"Show All" = "Hiện tất cả";
+"Show leaves a new icon where macOS puts it. Nothing is asked." = "Hiện sẽ để biểu tượng mới ở nơi macOS đặt nó. Không hỏi gì cả.";
+"Hide moves a new icon to Hidden at once. Nothing is asked." = "Ẩn sẽ chuyển biểu tượng mới vào mục Ẩn ngay lập tức. Không hỏi gì cả.";
+"Find a hidden icon" = "Tìm biểu tượng ẩn";
+"Opens a search under the arrow. Type a few letters, then press Return to open that app's menu." = "Mở ô tìm kiếm bên dưới biểu tượng Coulisse. Nhập vài chữ cái, rồi nhấn Return để mở menu của ứng dụng đó.";
+"Find a Hidden Icon..." = "Tìm biểu tượng ẩn...";
+"Open" = "Mở";
+"Opening…" = "Đang mở…";
+"Open its menu" = "Mở menu của nó";
+"Keep shown" = "Giữ hiện";
+"Always hide" = "Luôn ẩn";
+"Close" = "Đóng";
+"%@ is shown in the menu bar now." = "%@ hiện đang hiển thị trên thanh menu.";
+"%@ is not running." = "%@ không chạy.";
+"Only hidden icons are listed. Shown icons are already one click away." = "Chỉ liệt kê các biểu tượng ẩn. Biểu tượng đang hiện chỉ cách một lần nhấp.";
+"No hidden icon matches \"%@\"" = "Không có biểu tượng ẩn nào khớp với \"%@\"";
+"Nothing is hidden right now" = "Hiện không có gì bị ẩn";
+"Hold ⌘ and drag an icon left of the arrow, or pick sections in Settings." = "Giữ ⌘ và kéo một biểu tượng sang bên trái biểu tượng Coulisse, hoặc chọn vùng trong Cài đặt.";
+"Open Menu Bar Apps" = "Mở ứng dụng trên thanh menu";
+"It reads which apps are in the menu bar and opens their menus. It never reads what is on your screen." = "Nó đọc xem ứng dụng nào đang có trên thanh menu và mở menu của chúng. Nó không bao giờ đọc nội dung trên màn hình của bạn.";
+"%@ can't be opened from here" = "Không thể mở %@ từ đây";
+"macOS hides Focus, Siri and Now Playing whenever Coulisse hides icons. Click the arrow to show everything." = "macOS ẩn Tập trung, Siri và Đang phát mỗi khi Coulisse ẩn biểu tượng. Nhấp vào biểu tượng Coulisse để hiện tất cả.";
+"Coulisse is not hiding icons right now" = "Coulisse hiện không ẩn biểu tượng";
+"Every icon is already in the menu bar, so there is nothing to find. Open Settings to see why." = "Mọi biểu tượng đều đã nằm trên thanh menu nên không có gì để tìm. Mở Cài đặt để xem lý do.";
+"Its icon does not answer Accessibility. Click the arrow to show everything, then click its icon." = "Biểu tượng của nó không phản hồi Trợ năng. Nhấp vào biểu tượng Coulisse để hiện tất cả, rồi nhấp vào biểu tượng của nó.";
+"Presenting" = "Đang trình chiếu";
+"Paused" = "Đã tạm dừng";
+"Couldn't hide" = "Không thể ẩn";
+"+%d more" = "+%d mục khác";
+"Presentation mode is on" = "Chế độ trình chiếu đang bật";
+"Started because \"%@\" is mirrored. Ends when mirroring stops." = "Bắt đầu vì \"%@\" đang được phản chiếu. Kết thúc khi ngừng phản chiếu.";
+"Started because a display is mirrored. Ends when mirroring stops." = "Bắt đầu vì một màn hình đang được phản chiếu. Kết thúc khi ngừng phản chiếu.";
+"Started by you. It stays on until you stop it." = "Do bạn bắt đầu. Chế độ này giữ bật cho đến khi bạn dừng.";
+"Hidden now: 1 app" = "Đang ẩn: 1 ứng dụng";
+"Hidden now: %d apps" = "Đang ẩn: %d ứng dụng";
+"1 sensitive app stays hidden even if you click the arrow" = "1 ứng dụng nhạy cảm vẫn bị ẩn dù bạn nhấp vào biểu tượng Coulisse";
+"%d sensitive apps stay hidden even if you click the arrow" = "%d ứng dụng nhạy cảm vẫn bị ẩn dù bạn nhấp vào biểu tượng Coulisse";
+"Stop Presenting" = "Dừng trình chiếu";
+"macOS's own items stay." = "Các mục của macOS vẫn giữ nguyên.";
+"Hiding paused: camera or microphone in use" = "Đã tạm dừng ẩn: camera hoặc micrô đang dùng";
+"Nothing is hidden right now, sensitive apps included. macOS 27 hides the capsule that names the app using your camera or microphone along with other icons, so Coulisse shows every icon when one turns on." = "Hiện không có gì bị ẩn, kể cả ứng dụng nhạy cảm. macOS 27 ẩn biểu tượng viên thuốc cho biết ứng dụng đang dùng camera hoặc micrô cùng với các biểu tượng khác, nên Coulisse hiện mọi biểu tượng khi một trong hai bật.";
+"To keep apps out of a shared screen during a call:" = "Để giữ ứng dụng không xuất hiện trên màn hình chia sẻ trong cuộc gọi:";
+"Share one window, not the whole screen" = "Chia sẻ một cửa sổ, không chia sẻ toàn bộ màn hình";
+"The menu bar is not in the picture." = "Thanh menu không nằm trong hình.";
+"Quit sensitive apps before the call" = "Thoát các ứng dụng nhạy cảm trước cuộc gọi";
+"Coulisse will not quit apps for you." = "Coulisse sẽ không thoát ứng dụng thay bạn.";
+"OK" = "OK";
+"Resumes on its own." = "Tự tiếp tục.";
+"Hide again" = "Ẩn lại";
+"Coulisse could not hide your icons" = "Coulisse không thể ẩn biểu tượng của bạn";
+"macOS did not accept the request, so every icon is showing. Stop presentation mode and start it again, or quit the sensitive apps first." = "macOS không chấp nhận yêu cầu nên mọi biểu tượng đang hiện. Hãy dừng chế độ trình chiếu và bật lại, hoặc thoát các ứng dụng nhạy cảm trước.";
+"1 app stays hidden" = "1 ứng dụng vẫn bị ẩn";
+"%d apps stay hidden" = "%d ứng dụng vẫn bị ẩn";
+"Stop Presentation Mode" = "Dừng chế độ trình chiếu";
+"Start Presentation Mode" = "Bắt đầu chế độ trình chiếu";
+"Presentation mode" = "Chế độ trình chiếu";
+"Turn on automatically" = "Tự động bật";
+"When a display is mirrored." = "Khi một màn hình được phản chiếu.";
+"Sensitive apps" = "Ứng dụng nhạy cảm";
+"Stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Vẫn bị ẩn khi trình chiếu, kể cả khi bạn nhấp vào biểu tượng Coulisse, trừ khi việc ẩn bị tạm dừng do camera hoặc micrô.";
+"Every third-party app icon is hidden. macOS's own items stay." = "Mọi biểu tượng ứng dụng bên thứ ba đều bị ẩn. Các mục của macOS vẫn giữ nguyên.";
+"Click Presenting to see how many apps are hidden, or to stop." = "Nhấp vào Đang trình chiếu để xem bao nhiêu ứng dụng đang bị ẩn, hoặc để dừng.";
+"If the camera or microphone turns on, hiding pauses once so macOS can show which app uses it." = "Nếu camera hoặc micrô bật, việc ẩn sẽ tạm dừng một lần để macOS có thể cho biết ứng dụng nào đang dùng.";
+"Hiding keeps going when the camera or microphone turns on, as set in Settings." = "Việc ẩn vẫn tiếp tục khi camera hoặc micrô bật, theo thiết lập trong Cài đặt.";
+"Got it" = "Đã hiểu";
+"How it works" = "Cách hoạt động";
+"Start it with the shortcut above, the arrow's right-click menu, or automatically when a display is mirrored." = "Bắt đầu bằng phím tắt ở trên, menu chuột phải của biểu tượng Coulisse, hoặc tự động khi một màn hình được phản chiếu.";
+"While it is on, every third-party app icon is hidden. macOS's own items stay. Reveal gestures and the new-app question wait." = "Khi bật, mọi biểu tượng ứng dụng bên thứ ba đều bị ẩn. Các mục của macOS vẫn giữ nguyên. Cử chỉ hiện biểu tượng và câu hỏi về ứng dụng mới tạm dừng.";
+"\"Find a hidden icon\" leaves sensitive apps out of its list too." = "\"Tìm biểu tượng ẩn\" cũng không liệt kê các ứng dụng nhạy cảm.";
+"If \"Show all icons when the microphone or camera turns on\" is on, a camera or microphone that turns on while you present pauses hiding once, so macOS can show which app uses it. Nothing is hidden meanwhile, sensitive apps included. Hiding resumes when you click Hide again or collapse the bar, or when the camera and microphone turn off. A camera or microphone already on when you start does not pause it. With the switch off, hiding never pauses." = "Nếu \"Hiện tất cả biểu tượng khi micrô hoặc camera được bật\" đang bật, khi camera hoặc micrô bật lên lúc bạn trình chiếu, việc ẩn sẽ tạm dừng một lần để macOS có thể cho biết ứng dụng nào đang dùng. Trong lúc đó không có gì bị ẩn, kể cả ứng dụng nhạy cảm. Việc ẩn tiếp tục khi bạn nhấp Ẩn lại hoặc thu gọn thanh, hoặc khi camera và micrô tắt. Camera hoặc micrô đã bật sẵn khi bạn bắt đầu sẽ không làm tạm dừng. Khi tắt công tắc này, việc ẩn không bao giờ tạm dừng.";
+"Stop it from the Presenting capsule, the shortcut, or the right-click menu. An automatic start also ends when mirroring stops." = "Dừng từ viên Đang trình chiếu, phím tắt hoặc menu chuột phải. Chế độ bắt đầu tự động cũng kết thúc khi ngừng phản chiếu.";
+"Edit..." = "Sửa...";
+"None" = "Không có";
+"Choose the apps that stay hidden while presenting, even when you click the arrow, except while hiding is paused for the camera or microphone." = "Chọn các ứng dụng vẫn bị ẩn khi trình chiếu, kể cả khi bạn nhấp vào biểu tượng Coulisse, trừ khi việc ẩn bị tạm dừng do camera hoặc micrô.";
+"Apps with a menu bar icon appear here once Coulisse has seen them." = "Các ứng dụng có biểu tượng trên thanh menu sẽ xuất hiện ở đây khi Coulisse đã thấy chúng.";
+"Right-click on the arrow" = "Nhấp chuột phải vào biểu tượng Coulisse";
+"Show menu" = "Hiện menu";
+"Show always-hidden icons" = "Hiện biểu tượng luôn ẩn";
+"Option-right-click the arrow to open the menu." = "Nhấp chuột phải vào biểu tượng Coulisse trong khi giữ Option để mở menu.";
+"Coulisse from the App Store is running. Quit it and switch to this version?" = "Coulisse từ App Store đang chạy. Thoát nó và chuyển sang phiên bản này?";
+"Only one Coulisse can run at a time. The App Store version stays installed until you choose otherwise." = "Chỉ một Coulisse có thể chạy tại một thời điểm. Phiên bản App Store vẫn được cài đặt cho đến khi bạn chọn khác.";
+"Coulisse %@ is running. Quit it and switch to this version?" = "Coulisse %@ đang chạy. Thoát nó và chuyển sang phiên bản này?";
+"Only one Coulisse can run at a time. The older version stays where it is until you choose otherwise." = "Chỉ một Coulisse có thể chạy tại một thời điểm. Phiên bản cũ hơn vẫn giữ nguyên vị trí cho đến khi bạn chọn khác.";
+"Quit and Switch" = "Thoát và chuyển";
+"Cancel" = "Hủy";
+"Import your settings from the App Store version?" = "Nhập cài đặt từ phiên bản App Store?";
+"Coulisse from the App Store keeps its settings in a separate place. Import them so this version starts the way you set it up." = "Coulisse từ App Store lưu cài đặt ở một nơi riêng. Hãy nhập chúng để phiên bản này khởi động đúng như bạn đã thiết lập.";
+"Import" = "Nhập";
+"Not now" = "Không phải bây giờ";
+"Move the App Store copy to the Trash?" = "Chuyển bản sao App Store vào Thùng rác?";
+"The App Store version of Coulisse is still installed:\n%@\nYou can restore it from the Trash later." = "Phiên bản App Store của Coulisse vẫn còn được cài đặt:\n%@\nBạn có thể khôi phục nó từ Thùng rác sau.";
+"Move to Trash" = "Chuyển vào Thùng rác";
+"Coulisse could not move the App Store copy to the Trash" = "Coulisse không thể chuyển bản sao App Store vào Thùng rác";
+"Drag it to the Trash in Finder instead:\n%@" = "Hãy kéo nó vào Thùng rác trong Finder:\n%@";
+"The App Store copy is in /Applications. Quit Coulisse, move /Applications/Coulisse.app to the Trash, drag this copy into Applications, then open it from there." = "Bản sao App Store nằm trong /Applications. Hãy thoát Coulisse, chuyển /Applications/Coulisse.app vào Thùng rác, kéo bản sao này vào thư mục Ứng dụng, rồi mở nó từ đó.";
+"This account can't add apps to /Applications. Ask an administrator to drag Coulisse into /Applications, then open it from there." = "Tài khoản này không thể thêm ứng dụng vào /Applications. Hãy nhờ quản trị viên kéo Coulisse vào /Applications, rồi mở nó từ đó.";
+"Coulisse is running from outside Applications. The copy already in Applications goes to the Trash, then Coulisse relaunches from there." = "Coulisse đang chạy từ bên ngoài thư mục Ứng dụng. Bản sao đã có trong Ứng dụng sẽ được chuyển vào Thùng rác, sau đó Coulisse khởi chạy lại từ đó.";
+"Coulisse is running from outside Applications. Move it there so it keeps working after you empty Downloads, then relaunch." = "Coulisse đang chạy từ bên ngoài thư mục Ứng dụng. Hãy chuyển nó vào đó để tiếp tục hoạt động sau khi bạn dọn thư mục Tải về, rồi mở lại.";
+"Move Coulisse to the Applications folder?" = "Chuyển Coulisse vào thư mục Ứng dụng?";
+"Move to Applications" = "Chuyển vào Ứng dụng";
+"Coulisse can hide icons only from /Applications" = "Coulisse chỉ có thể ẩn biểu tượng khi chạy từ /Applications";
+"a temporary folder" = "một thư mục tạm";
+"Coulisse cannot hide icons on macOS 27" = "Coulisse không thể ẩn biểu tượng trên macOS 27";
+"macOS 27 no longer lets App Store apps hide menu-bar icons. Coulisse from github.com/Nodoosito/coulisse (free, open source) works on macOS 27." = "macOS 27 không còn cho phép ứng dụng App Store ẩn biểu tượng trên thanh menu. Coulisse từ github.com/Nodoosito/coulisse (miễn phí, mã nguồn mở) hoạt động trên macOS 27.";
+"Open github.com/Nodoosito/coulisse" = "Mở github.com/Nodoosito/coulisse";
+"Don't show again" = "Không hiển thị lại";
+"Coulisse on macOS 27" = "Coulisse trên macOS 27";
+"macOS 27: get the working version..." = "macOS 27: tải phiên bản hoạt động được...";
+"Or install it with Homebrew:" = "Hoặc cài bằng Homebrew:";
+"Quit this App Store version and move it to the Trash first. Homebrew does not install over it." = "Hãy thoát phiên bản App Store này và chuyển nó vào Thùng rác trước. Homebrew không cài đè lên nó.";
+"Hiding is paused" = "Đã tạm dừng ẩn";
+"macOS hides these icons whatever Coulisse allows: %@. They sit right of the arrow, so the pause switch in Advanced keeps everything visible while they are there." = "macOS ẩn các biểu tượng này dù Coulisse cho phép: %@. Chúng nằm bên phải biểu tượng Coulisse, nên công tắc tạm dừng trong Nâng cao giữ mọi thứ hiển thị khi chúng còn ở đó.";
+"icons with no name" = "biểu tượng không có tên";
+"Nothing to hide" = "Không có gì để ẩn";
+"Every icon is right of the arrow, so there is nothing to hide. Hold Command and drag the arrow to the right of the icons you want to hide." = "Mọi biểu tượng đều nằm bên phải biểu tượng Coulisse nên không có gì để ẩn. Giữ Command và kéo biểu tượng Coulisse sang bên phải các biểu tượng bạn muốn ẩn.";
+
+"Based on Hidden Bar" = "Dựa trên Hidden Bar";
+
+/* Coulisse: icon window */
+"Click on the arrow" = "Nhấp vào biểu tượng Coulisse";
+"Automatic" = "Tự động";
+"Open the icon window" = "Mở cửa sổ biểu tượng";
+"Expand the bar" = "Mở rộng thanh";
+"Opens the icon window when the menu bar has no room for every icon, else expands the bar." = "Mở cửa sổ biểu tượng khi thanh menu không đủ chỗ cho mọi biểu tượng, nếu không thì mở rộng thanh.";
+"Hidden icons open in a small window under the arrow. Shift-click the arrow to expand the bar." = "Biểu tượng ẩn mở trong một cửa sổ nhỏ dưới biểu tượng Coulisse. Shift-nhấp vào biểu tượng Coulisse để mở rộng thanh.";
+"Hidden icons come back in the menu bar. Right-click the arrow for the icon window." = "Biểu tượng ẩn trở lại thanh menu. Nhấp chuột phải vào biểu tượng Coulisse để mở cửa sổ biểu tượng.";
+"Show Icon Window" = "Hiện cửa sổ biểu tượng";
+"Hidden icons" = "Biểu tượng ẩn";
+"Click an icon to open its menu." = "Nhấp vào một biểu tượng để mở menu của nó.";
+"macOS found no room for %@ in the menu bar. Expand the bar, or move an icon you rarely use to Always hidden." = "macOS không tìm được chỗ cho %@ trên thanh menu. Hãy mở rộng thanh, hoặc chuyển một biểu tượng ít dùng sang Luôn ẩn.";
+
+/* Coulisse: profiles */
+"Profiles" = "Hồ sơ";
+"Save several icon layouts and let Coulisse switch between them, for example when an external display is connected or the Mac runs on battery." = "Lưu nhiều cách sắp xếp biểu tượng và để Coulisse chuyển đổi giữa chúng, ví dụ khi cắm màn hình ngoài hoặc khi Mac chạy bằng pin.";
+"Create Profiles" = "Tạo hồ sơ";
+"Add a Profile" = "Thêm hồ sơ";
+"Default" = "Mặc định";
+"Profile %d" = "Hồ sơ %d";
+"Manual" = "Thủ công";
+"Any external display connected" = "Cắm bất kỳ màn hình ngoài nào";
+"Display “%@” connected" = "Đã cắm màn hình “%@”";
+"No external display" = "Không có màn hình ngoài";
+"On battery" = "Dùng pin";
+"On power adapter" = "Dùng bộ sạc";
+"Use" = "Dùng";
+"Active" = "Đang dùng";
+"Profile" = "Hồ sơ";
+"The list below edits the active profile. Coulisse picks the profile whose rule fits best; with none, the one you used last by hand." = "Danh sách bên dưới chỉnh hồ sơ đang dùng. Coulisse chọn hồ sơ có quy tắc phù hợp nhất; nếu không có, chọn hồ sơ bạn chọn tay gần nhất.";
+
+/* Coulisse: per-app rules */
+"Per-app rules" = "Quy tắc theo ứng dụng";
+"Show a hidden icon while you use an app. When you switch to another app, it hides again." = "Hiện một biểu tượng ẩn khi bạn dùng một ứng dụng. Khi bạn chuyển sang ứng dụng khác, nó lại ẩn đi.";
+"Hide an icon first to add a rule for it." = "Hãy ẩn một biểu tượng trước để thêm quy tắc cho nó.";
+"Add a Rule" = "Thêm quy tắc";
+"when it is in front" = "khi nó ở phía trước";
+"when %@ is in front" = "khi %@ ở phía trước";
+
+/* Coulisse: finer auto-hide */
+"After %d minutes" = "Sau %d phút";
+"Count from when the pointer leaves the menu bar" = "Tính từ khi con trỏ rời thanh menu";
+"The delay starts again each time you move the pointer through the menu bar." = "Thời gian chờ bắt đầu lại mỗi khi con trỏ đi qua thanh menu.";
+"Also when you switch apps" = "Cả khi bạn chuyển ứng dụng";
+"Hides the icons again as soon as another app comes to the front." = "Ẩn lại các biểu tượng ngay khi một ứng dụng khác ra phía trước.";
+
+/* Coulisse: displays */
+"Show every icon" = "Hiện mọi biểu tượng";
+"When an external display is connected" = "Khi cắm màn hình ngoài";
+"When the Mac is closed on an external display" = "Khi Mac gập lại và dùng màn hình ngoài";
+"macOS hides an icon on every display at once. A large display has room for all of them, so Coulisse can keep them shown and hide them again when it is gone." = "macOS ẩn một biểu tượng trên mọi màn hình cùng lúc. Màn hình lớn đủ chỗ cho tất cả, nên Coulisse có thể hiện chúng và ẩn lại khi màn hình được rút ra.";
+
+/* Coulisse: menu bar appearance */
+"Menu bar" = "Thanh menu";
+"Icon spacing" = "Khoảng cách biểu tượng";
+"Normal" = "Bình thường";
+"Compact" = "Gọn";
+"Tighter" = "Gọn hơn";
+"A macOS setting for every app. Each app uses it once it starts again; log out and back in to see it everywhere." = "Một thiết lập macOS cho mọi ứng dụng. Mỗi ứng dụng dùng nó khi khởi động lại; đăng xuất rồi đăng nhập lại để thấy ở mọi nơi.";
+"Tint" = "Tông màu";
+"Draws a color behind the menu bar, on every display." = "Vẽ một màu phía sau thanh menu, trên mọi màn hình.";
+"Intensity" = "Cường độ";
+
+/* Coulisse: search */
+"Also find shown icons" = "Tìm cả biểu tượng đang hiện";
+"Lists every menu bar icon, shown ones after the hidden ones. Command-1 to Command-9 open a result." = "Liệt kê mọi biểu tượng trên thanh menu, biểu tượng đang hiện xếp sau biểu tượng ẩn. Command-1 đến Command-9 mở một kết quả.";
+"Click an icon to open its menu, or type a few letters to find one." = "Nhấp vào một biểu tượng để mở menu, hoặc gõ vài chữ cái để tìm.";
+"No hidden icon matches “%@”" = "Không có biểu tượng ẩn nào khớp với “%@”";
+
+/* Coulisse: settings file */
+"Settings file" = "Tệp cài đặt";
+"Keeps your settings, profiles and per-app rules in a file, for another Mac or after a reinstall." = "Lưu cài đặt, hồ sơ và quy tắc theo ứng dụng vào một tệp, cho máy Mac khác hoặc sau khi cài lại.";
+"Export…" = "Xuất…";
+"Import…" = "Nhập…";
+"Import these settings?" = "Nhập các cài đặt này?";
+"They replace your current settings, profiles and rules. Coulisse then restarts." = "Chúng sẽ thay thế cài đặt, hồ sơ và quy tắc hiện tại. Sau đó Coulisse khởi động lại.";
+"This file does not hold Coulisse settings." = "Tệp này không chứa cài đặt của Coulisse.";
+
+/* Coulisse: icon window v2 */
+"Curtain" = "Rèm";
+"Search hidden icons" = "Tìm biểu tượng ẩn";
+"Right-click: section" = "Nhấp phải: mục";
+"Shift-click the arrow does the same." = "Shift-nhấp vào biểu tượng Coulisse cũng vậy.";
+"Your menu bar is full: macOS keeps some icons in its own « button, next to the Coulisse arrow." = "Thanh menu đã đầy: macOS đặt một số biểu tượng vào nút « riêng của nó, cạnh biểu tượng Coulisse.";
+"Make room" = "Dọn chỗ";
+
+/* Coulisse: keep the arrow visible */
+"Keep the arrow visible" = "Giữ biểu tượng Coulisse luôn hiện";
+"When the menu bar is full, macOS puts the arrow in its « button. Coulisse then hides the shown icon next to the arrow until the arrow is back." = "Khi thanh menu đầy, macOS đưa biểu tượng Coulisse vào nút « của nó. Coulisse sẽ ẩn biểu tượng đang hiện cạnh biểu tượng Coulisse cho đến khi biểu tượng Coulisse hiện lại.";
+"Coulisse made room for its arrow" = "Coulisse đã dọn chỗ cho biểu tượng Coulisse";
+"Your menu bar was full, so macOS had put the Coulisse arrow in its « button. These icons are hidden now: %@. Click the arrow to reach them." = "Thanh menu đã đầy nên macOS đã đưa biểu tượng Coulisse vào nút «. Các biểu tượng này giờ đã ẩn: %@. Nhấp vào biểu tượng Coulisse để mở chúng.";
+
+/* Coulisse: the icon replaces the arrow in Settings */
+"Coulisse icon" = "Biểu tượng Coulisse";
+
+/* Coulisse: macOS « icons, icon changes, suggestions */
+"In macOS's « button" = "Trong nút « của macOS";
+"Your menu bar is full. The icons macOS keeps in its « button are listed below too." = "Thanh menu đã đầy. Các biểu tượng macOS giữ trong nút « cũng được liệt kê bên dưới.";
+"when its icon changes" = "khi biểu tượng của nó thay đổi";
+"A change of text or size, such as a timer or a counter. A badge drawn on the icon cannot be seen." = "Thay đổi về chữ hoặc kích thước, như bộ hẹn giờ hay bộ đếm. Huy hiệu vẽ trên biểu tượng thì không thấy được.";
+"Suggestions" = "Gợi ý";
+"From the icons you click in the menu bar. Coulisse keeps only which app and when, on this Mac." = "Dựa trên các biểu tượng bạn nhấp trên thanh menu. Coulisse chỉ lưu ứng dụng và thời gian, trên máy Mac này.";
+"Hide %@" = "Ẩn %@";
+"Not opened for %d days" = "Chưa mở trong %d ngày";
+"Keep %@ shown" = "Giữ %@ hiển thị";
+"Opened %d times this week" = "Đã mở %d lần trong tuần này";
+
+/* Coulisse: full bar note */
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here, the icons in macOS's « button included." = "Thanh menu vẫn đầy dù đã ẩn biểu tượng, nên mở rộng sẽ không hiện thêm gì. Mọi thứ đều ở đây, kể cả các biểu tượng trong nút « của macOS.";
+"Your menu bar is full even with icons hidden, so expanding it would show nothing more. Everything is here." = "Thanh menu vẫn đầy dù đã ẩn biểu tượng, nên mở rộng sẽ không hiện thêm gì. Mọi thứ đều ở đây.";

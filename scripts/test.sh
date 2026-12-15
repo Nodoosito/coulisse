@@ -1,16 +1,16 @@
 #!/bin/bash
-# scripts/test.sh : run both Hidden Bar test schemes fast.
+# scripts/test.sh : run both Coulisse test schemes fast.
 #
 #   scripts/test.sh                      full suite, both schemes in parallel
 #   scripts/test.sh --changed [BASE]     only the test classes mapped from files changed vs BASE
 #                                        (default origin/develop); full suite when the mapping is unsure
 #   scripts/test.sh --no-parallel-testing   turn off -parallel-testing-enabled
 #   scripts/test.sh --serial             run the two schemes one after the other
-#   scripts/test.sh --dd DIR             derived-data root (default $HIDDEN_TEST_DD or ~/.cache/hidden-bar/dd)
-#   scripts/test.sh --scheme KEY         run one scheme only: direct ("Hidden Bar", Debug-Direct)
-#                                        or appstore ("Hidden Bar App Store", Debug); default both
+#   scripts/test.sh --dd DIR             derived-data root (default $COULISSE_TEST_DD or ~/.cache/coulisse/dd)
+#   scripts/test.sh --scheme KEY         run one scheme only: direct ("Coulisse", Debug-Direct)
+#                                        or appstore ("Coulisse App Store", Debug); default both
 #
-# Env: HIDDEN_TEST_EXTRA_SETTINGS  extra xcodebuild build settings, space separated
+# Env: COULISSE_TEST_EXTRA_SETTINGS  extra xcodebuild build settings, space separated
 #                                  (CI sets COMPILER_INDEX_STORE_ENABLE=NO DEBUG_INFORMATION_FORMAT=dwarf).
 #
 # How it is fast:
@@ -19,7 +19,7 @@
 #     incremental).
 #   - the two schemes run at the same time. Each gets its own derived-data
 #     subdir (direct/, appstore/): two xcodebuilds on one dir lock each other.
-#   - parallel testing from the schemes (HiddenBarTests parallel, HiddenTests one process).
+#   - parallel testing from the schemes (CoulisseTests parallel, CoulisseAppTests one process).
 #   - separate result bundles per scheme: <dd>/results/<timestamp>/<scheme>.xcresult.
 #
 # Exit code: 0 only when every selected scheme built, ran at least one test and
@@ -29,14 +29,14 @@ set -u
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT" || exit 2
 
-DD_ROOT="${HIDDEN_TEST_DD:-$HOME/.cache/hidden-bar/dd}"
+DD_ROOT="${COULISSE_TEST_DD:-$HOME/.cache/coulisse/dd}"
 CHANGED=0
 BASE_REF="origin/develop"
 PARALLEL_TESTING=YES
 PARALLEL_ARGS=()
 SERIAL=0
 ONLY_SCHEME=""
-read -r -a EXTRA_SETTINGS <<< "${HIDDEN_TEST_EXTRA_SETTINGS:-}"
+read -r -a EXTRA_SETTINGS <<< "${COULISSE_TEST_EXTRA_SETTINGS:-}"
 while [ $# -gt 0 ]; do
   case "$1" in
     --changed) CHANGED=1; case "${2:-}" in ""|--*) ;; *) BASE_REF="$2"; shift ;; esac ;;
@@ -51,7 +51,7 @@ while [ $# -gt 0 ]; do
   shift
 done
 
-# The shared schemes mark HiddenBarTests parallelizable and HiddenTests not (its
+# The shared schemes mark CoulisseTests parallelizable and CoulisseAppTests not (its
 # classes write the real UserDefaults domain, so clones would race). A
 # -parallel-testing-enabled YES flag would override that and parallelize both,
 # so only the off switch goes on the command line.
@@ -62,7 +62,7 @@ elapsed() { perl -e 'printf "%.1f\n", $ARGV[1] - $ARGV[0]' "$1" "$2"; }
 
 # ---- --changed: changed files -> -only-testing selectors -------------------
 
-TEST_DIRS="HiddenBarTests HiddenTests"
+TEST_DIRS="CoulisseTests CoulisseAppTests"
 
 classes_in() { # classes_in TESTFILE : XCTestCase subclasses declared in it
   grep -hE '^[[:space:]]*(final )?class [A-Za-z0-9_]+[[:space:]]*:[[:space:]]*XCTestCase' "$1" \
@@ -80,14 +80,14 @@ tests_for_source() { # tests_for_source STEM : print test file paths, nothing wh
   local stem=$1 d f found=0
   case "$stem" in
     MenuBarEngine|MenuBarEngineFactory|NativeVisibilityEngine|NativeVisibilityBridge|LegacyLengthEngine|AccessibilityMenuBarInventory|MenuBarLayout)
-      echo HiddenBarTests/MenuBarEngineTests.swift
-      echo HiddenTests/MenuBarLayoutResolverTests.swift
-      echo HiddenTests/MenuBarExtraClassifierTests.swift
+      echo CoulisseTests/MenuBarEngineTests.swift
+      echo CoulisseAppTests/MenuBarLayoutResolverTests.swift
+      echo CoulisseAppTests/MenuBarExtraClassifierTests.swift
       return ;;
     NotchOverflowController)
-      echo HiddenTests/NotchOverflowPreferencesTests.swift
-      echo HiddenTests/NotchOverflowMenuBuilderTests.swift
-      echo HiddenTests/NotchGeometryTests.swift
+      echo CoulisseAppTests/NotchOverflowPreferencesTests.swift
+      echo CoulisseAppTests/NotchOverflowMenuBuilderTests.swift
+      echo CoulisseAppTests/NotchGeometryTests.swift
       return ;;
   esac
   for d in $TEST_DIRS; do
@@ -108,9 +108,9 @@ if [ "$CHANGED" = 1 ]; then
     selectors=""
     for f in $files; do
       case "$f" in
-        HiddenBarTests/*.swift|HiddenTests/*.swift)
+        CoulisseTests/*.swift|CoulisseAppTests/*.swift)
           [ -f "$f" ] && selectors="$selectors"$'\n'"$(select_file "$f")" ;;
-        hidden/*.swift)
+        Coulisse/*.swift)
           stem=$(basename "$f" .swift)
           t=$(tests_for_source "$stem")
           if [ -z "$t" ]; then unsure="no test mapped for $f"; break; fi
@@ -142,11 +142,11 @@ run_scheme() { # run_scheme KEY SCHEME CONFIG
   local key=$1 scheme=$2 config=$3 dd="$DD_ROOT/$1" t0 t1 t2 rc_b=0 rc_t=0 passed=0 failed=0
   mkdir -p "$dd"
   t0=$(now)
-  xcodebuild build-for-testing -project "Hidden Bar.xcodeproj" -scheme "$scheme" -configuration "$config" \
+  xcodebuild build-for-testing -project "Coulisse.xcodeproj" -scheme "$scheme" -configuration "$config" \
     -derivedDataPath "$dd" CODE_SIGNING_ALLOWED=NO ${EXTRA_SETTINGS[@]+"${EXTRA_SETTINGS[@]}"} > "$RUN/$key-build.log" 2>&1 || rc_b=$?
   t1=$(now)
   if [ "$rc_b" = 0 ]; then
-    xcodebuild test-without-building -project "Hidden Bar.xcodeproj" -scheme "$scheme" -configuration "$config" \
+    xcodebuild test-without-building -project "Coulisse.xcodeproj" -scheme "$scheme" -configuration "$config" \
       -derivedDataPath "$dd" CODE_SIGNING_ALLOWED=NO ${EXTRA_SETTINGS[@]+"${EXTRA_SETTINGS[@]}"} \
       ${PARALLEL_ARGS[@]+"${PARALLEL_ARGS[@]}"} \
       -resultBundlePath "$RUN/$key.xcresult" ${ONLY_ARGS[@]+"${ONLY_ARGS[@]}"} > "$RUN/$key-test.log" 2>&1 || rc_t=$?
@@ -166,8 +166,8 @@ if [ "$ONLY_SCHEME" != appstore ]; then KEYS="direct"; fi
 if [ "$ONLY_SCHEME" != direct ]; then KEYS="$KEYS appstore"; fi
 for key in $KEYS; do
   case "$key" in
-    direct)   args=(direct "Hidden Bar" Debug-Direct) ;;
-    appstore) args=(appstore "Hidden Bar App Store" Debug) ;;
+    direct)   args=(direct "Coulisse" Debug-Direct) ;;
+    appstore) args=(appstore "Coulisse App Store" Debug) ;;
   esac
   if [ "$SERIAL" = 1 ]; then run_scheme "${args[@]}"; else run_scheme "${args[@]}" & fi
 done

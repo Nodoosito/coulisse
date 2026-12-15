@@ -34,7 +34,7 @@ Une question ? [Assistance](https://nodoo.studio/coulisse/assistance/) · [Confi
 Xcode 27 ou plus récent, macOS 13 minimum.
 
 ```sh
-xcodebuild -project 'Hidden Bar.xcodeproj' -scheme 'Hidden Bar' -configuration Release-Direct build
+xcodebuild -project Coulisse.xcodeproj -scheme Coulisse -configuration Release-Direct build
 ```
 
 Pour signer avec votre propre compte, remplacez `DEVELOPMENT_TEAM` dans le projet par votre identifiant d'équipe Apple.
