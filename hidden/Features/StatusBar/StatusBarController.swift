@@ -1237,6 +1237,19 @@ extension StatusBarController {
             // Shows Settings on a tab without activating the app: "<tab>[,light|dark][,<bundle id>]",
             // the bundle's Menu Bar Apps row scrolled into view; "close" closes it.
             debugShowSettings(argument ?? "")
+        case "snapshot":
+            // Coulisse: draws "settings" or "icon-window" at 2x into `out` (PNG), for the
+            // product page visuals: a 1x display would give blurry screenshots.
+            let window: NSWindow?
+            #if HIDDENBAR_NATIVE_VISIBILITY
+            window = argument == "icon-window" ? iconWindowStorage?.panel : PreferencesWindowController.shared.window
+            #else
+            window = PreferencesWindowController.shared.window
+            #endif
+            if let window, let out = note.userInfo?["out"] as? String {
+                Self.debugSnapshot(window, to: out)
+            }
+            return
         case "show-everything":
             // What the arrow menu's "Show Everything" runs.
             showEverything()
@@ -1427,6 +1440,18 @@ extension StatusBarController {
             row.scrollToVisible(row.bounds)
         }
         window.display()
+    }
+
+    static func debugSnapshot(_ window: NSWindow, to path: String, scale: CGFloat = 2) {
+        guard let frameView = window.contentView?.superview else { return }
+        let bounds = frameView.bounds
+        guard let rep = NSBitmapImageRep(bitmapDataPlanes: nil, pixelsWide: Int(bounds.width * scale),
+                                         pixelsHigh: Int(bounds.height * scale), bitsPerSample: 8,
+                                         samplesPerPixel: 4, hasAlpha: true, isPlanar: false,
+                                         colorSpaceName: .deviceRGB, bytesPerRow: 0, bitsPerPixel: 0) else { return }
+        rep.size = bounds.size
+        frameView.cacheDisplay(in: bounds, to: rep)
+        try? rep.representation(using: .png, properties: [:])?.write(to: URL(fileURLWithPath: path))
     }
 
     static func debugView(in view: NSView?, identifier: String) -> NSView? {
